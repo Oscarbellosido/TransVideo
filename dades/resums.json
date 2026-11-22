@@ -1,6 +1,115 @@
 {
  "videos": [
   {
+   "id": "lGtAw5aS2Is",
+   "titol": "¿Mintió Feijóo en el debate? Las trampas de los verificadores",
+   "data": "2026-11-22T11:00:08+00:00",
+   "canal": "rallo",
+   "durada": 2501,
+   "idioma": "es",
+   "resum": "Rallo revisa un per un els 'fact-checkings' que diversos mitjans van fer de les dades econòmiques que Feijóo va donar contra Sánchez en el debat. Conclou que la majoria de dades qualificades de 'bulo' són certes o defensables, i que els verificadors sovint confonen discrepar amb la metodologia amb acusar de mentida.",
+   "punts": [
+    {
+     "text": "Verificadors: Rallo analitza els fact-checkers que, en el post-debat, van acusar Feijóo de mentir constantment davant Pedro Sánchez.",
+     "t": 63
+    },
+    {
+     "text": "Impostos: sobre la pressió fiscal, un verificador qualifica de fals l'argument de Feijóo tot i que la pujada de 0,9 punts el 2025 és la tercera més gran de la UE i, per tant, certa.",
+     "t": 155
+    },
+    {
+     "text": "Recaptació: els 220.000 milions més de recaptació que diu Feijóo són certs si es compten impostos i cotitzacions de totes les administracions (218.000 milions des de 2018).",
+     "t": 343
+    },
+    {
+     "text": "Pujades d'impostos: l'informe de l'Institut Juan de Mariana en compta més de 100; segons Rallo, amb una metodologia més prudent la xifra real se situa entre 65 i 100, no és un bulo.",
+     "t": 557
+    },
+    {
+     "text": "Lloguer: han desaparegut 400.000 pisos de lloguer segons Idealista; un diari ho qualifica de fals, però la dada és correcta encara que la causa (ocupació o controls de preus) sigui discutible.",
+     "t": 1205
+    },
+    {
+     "text": "Habitatge públic: Sánchez va prometre 184.000 habitatges de lloguer assequible i n'ha entregat 540 segons Moncloa; els 47.000 pisos protegits que cita un diari són obligació dels promotors privats, no de l'Estat.",
+     "t": 1511
+    },
+    {
+     "text": "Pensions: l'únic bulo clar és dir que el vicepresident Cuerpo va advertir que el sistema de pensions estava a punt de petar; Cuerpo va dir el contrari, tot i reconèixer que calen reformes per garantir-ne la sostenibilitat.",
+     "t": 2192
+    }
+   ],
+   "dades": [
+    "220.000 M€ més de recaptació (218.000 M€ comptant totes les administracions)",
+    "100 pujades d'impostos atribuïdes a Feijóo (65-100 segons metodologia)",
+    "184.000 habitatges promesos vs. 540 entregats",
+    "80.000 M€ de fons Next Generation a fons perdut"
+   ],
+   "conclusio": "Conclou que Feijóo va cometre errors i alguna mentida puntual (la de les pensions), però que la majoria de 'bulos' assenyalats pels verificadors són dades certes interpretades de manera esbiaixada per desacreditar-lo i protegir Sánchez.",
+   "temes": [
+    "política",
+    "fact-checking",
+    "fiscalitat",
+    "habitatge",
+    "pensions",
+    "debat electoral"
+   ],
+   "lot": "2026-11-22"
+  },
+  {
+   "id": "-SCbFNbvtqI",
+   "titol": "Bitcoin iniciando un rebote hacia los 66.532. Intentaremos buscar fecha para el siguiente pico.",
+   "data": "2026-11-22T10:12:54+00:00",
+   "canal": "btcdia",
+   "durada": 1437,
+   "idioma": "es",
+   "resum": "Bitcoin rebota des dels 55.000 cap als 60.000 dòlars després d'una forta caiguda. L'autor defensa que el cicle de 4 anys ja està trencat i que Bitcoin ha entrat en una fase madura de consolidació on el risc real és la seguretat de la xarxa, no el límit de 21 milions de monedes.",
+   "punts": [
+    {
+     "text": "Rebot: Bitcoin puja de la zona dels 55.000 als 60.000 dòlars després de la forta baixada, amb molta audiència interessada arran de la caiguda.",
+     "t": 6
+    },
+    {
+     "text": "Cicle: per a l'autor, el cicle de 4 anys de Bitcoin ja està trencat, perquè la caiguda de principi d'any no va coincidir amb pujades de tipus d'interès ni amb correccions de borsa, com passava en ocasions anteriors.",
+     "t": 98
+    },
+    {
+     "text": "Maduresa: Bitcoin ha entrat en una fase adulta de creixement lent i consolidació, en què els repunts troben venedors perquè els inversors no veuen potencial a curt termini per superar màxims.",
+     "t": 251
+    },
+    {
+     "text": "Xarxa: el punt feble real de Bitcoin no és el límit de 21 milions de monedes sinó la seguretat de la xarxa (hash rate), que depèn d'incentius com el preu i les comissions als miners.",
+     "t": 342
+    },
+    {
+     "text": "Halving: de cara al halving del 2028, si els preus es mantenen baixos hi haurà menys mineria rendible i la xarxa es farà més petita.",
+     "t": 590
+    },
+    {
+     "text": "Nivells: la resistència clau és als 66.532 dòlars, la que va desencadenar la pujada d'agost; per sobre no hi ha resistència fins als 74.000.",
+     "t": 1088
+    },
+    {
+     "text": "Borsa: necessita que el rebot de les borses sigui gradual i no brusc en un sol dia, perquè Bitcoin pugui recuperar-se en paral·lel sense quedar-se enrere.",
+     "t": 1337
+    }
+   ],
+   "dades": [
+    "55.000-60.000 $ rang del rebot",
+    "66.532 $ resistència clau",
+    "halving previst el 2028"
+   ],
+   "conclusio": "Recomana no donar per garantit cap nivell de preu: cal vigilar la salut de la xarxa (hash rate) i com reboten les borses, ja que la recuperació de Bitcoin dependrà de si els mercats es mouen de manera ordenada.",
+   "temes": [
+    "bitcoin",
+    "mercat cripto",
+    "cicles",
+    "mineria",
+    "halving",
+    "altcoins"
+   ],
+   "lot": "2026-11-22"
+  },
+  {
    "id": "EU97uedvn-I",
    "titol": "Bitcoin. Recuerdos del año 2000 me vienen a la cabeza. Mercado peligroso.",
    "data": "2026-11-21T10:36:44+00:00",
@@ -10874,9 +10983,17 @@
     "Paral·lelisme amb l'any 2000. Tant Rallo (amb la fibra òptica i les .com) com Bitcoin al día (amb la sortida a borsa de Telefónica Móviles) comparen el moment actual amb l'esclat de la bombolla tecnològica de fa 25 anys.",
     "Bitcoin, en zona crítica. Bitcoin al día situa el suport actual (uns 55.000-58.000 dòlars) com un dels pocs que queden abans d'una zona molt més feble entre 25.000 i 35.000 dòlars, i marca el tancament mensual de desembre com a clau."
    ]
+  },
+  "2026-11-22": {
+   "titular": "Rallo desmunta els verificadors del debat Feijóo-Sánchez mentre Bitcoin al día veu un rebot cap als 66.532 dòlars",
+   "punts": [
+    "Fact-checking: Juan Ramón Rallo revisa els 'bulos' econòmics atribuïts a Feijóo en el debat i conclou que la majoria de dades qualificades de fals pels verificadors eren certes o defensables, amb l'excepció clara del cas de les pensions.",
+    "Habitatge: segons Rallo, els 400.000 pisos de lloguer desapareguts i els 540 habitatges públics entregats (d'un total de 184.000 promesos) són dades reals, encara que la seva causa i interpretació siguin discutibles.",
+    "Mercats: Bitcoin al día situa el rebot actual entre els 55.000 i els 60.000 dòlars, amb la resistència clau als 66.532, i avisa que el punt feble real de Bitcoin és la seguretat de la xarxa, no el límit de 21 milions de monedes."
+   ]
   }
  },
- "actualitzat": "2026-11-21T11:47:01.851Z",
+ "actualitzat": "2026-11-22T11:49:17.290Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
@@ -11108,6 +11225,32 @@
     "29 de novembre: eleccions generals a Espanya i també data límit per treure els fons de Binance (Espanya, França, Itàlia i Polònia) sense comissions.",
     "Decisions de la nova direcció de Nvidia (Colette Kress, consellera delegada interina) sobre inversions arriscades com les de Grok o Anthropic, i sobre l'embargament de xips a la Xina.",
     "Reunió de la Fed al desembre, amb alta probabilitat de pujada de tipus que podria allunyar encara més la recuperació de Bitcoin."
+   ]
+  },
+  "2026-11-22": {
+   "des_de": "2026-11-16",
+   "titular": "L'esclat de la bombolla de la IA a borsa arrossega Bitcoin cap a mínims, mentre a Espanya el debat Feijóo-Sánchez marca la precampanya del 29-N",
+   "punts": [
+    "Bitcoin: tota la setmana, Bitcoin al día repeteix que Bitcoin es comporta pitjor que les borses i cau des de la zona dels 65.600 fins als 55.000-61.000 dòlars, amb la resistència clau sempre als 66.532.",
+    "Bombolla IA: Rallo analitza com Nvidia i l'índex SOX s'acosten als llindars que Polymarket associa amb l''esclat' de la bombolla de la IA, i com Anthropic ha sortit a borsa amb una valoració d'1,5 bilions de dòlars malgrat riscos seriosos.",
+    "Caos tecnològic i vigilància: Vidal repassa una cadena de fallades (Microsoft, control aeri, JP Morgan, NSA) i avisa que serveixen per justificar més control sobre identitat digital i moneda digital a la UE.",
+    "Debat electoral: Rallo dedica dos vídeos (20 i 22 de novembre) a defensar que Feijóo va guanyar clarament el debat contra Sánchez i que molts dels 'bulos' que li atribueixen els verificadors són en realitat dades certes.",
+    "Habitatge i fiscalitat a Espanya: Rallo documenta la caiguda d'oferta de lloguer pels decrets Mari Carmen, la pujada d'impostos encoberta per la no deflactació de l'IRPF, i la proposta del Frente Amplio de gravar herències i patrimonis grans."
+   ],
+   "coincideixen": [
+    "Bombolla de la IA: Rallo (mercats financers, Nvidia i Anthropic) i Vidal (fallades tecnològiques en cadena) coincideixen que l'eufòria de la IA s'està posant a prova, encara que des d'angles diferents.",
+    "Bitcoin al día repeteix cada dia que la resistència clau per confirmar qualsevol rebot és als 66.532 dòlars, nivell que no s'ha superat en tota la setmana."
+   ],
+   "discrepen": [
+    "Sobre la causa de la feblesa de Bitcoin: Bitcoin al día l'atribueix sobretot al seu comportament pitjor que la borsa i a la caiguda del hashrate (mineres que es passen a la IA), mentre Rallo ho relaciona més amb la correcció general de la bombolla d'IA a Wall Street (Nvidia, SOX).",
+    "Rallo i Vidal es centren en riscos diferents: Rallo posa l'accent en riscos financers i fiscals (estructura d'Anthropic, pujada d'impostos a Espanya), mentre Vidal posa l'accent en riscos geopolítics i de control (identitat digital, compra xinesa de MediaMarkt)."
+   ],
+   "a_vigilar": [
+    "El tancament de la vela mensual de desembre en Bitcoin, que Bitcoin al día considera clau per saber si el suport als 55.000-57.000 dòlars aguanta o s'obre una caiguda més gran.",
+    "Si Bitcoin recupera els 66.532 dòlars, nivell que Bitcoin al día repeteix com a condició per parlar d'un rebot seriós.",
+    "El compliment de les condicions de Polymarket sobre l''esclat' de la bombolla de la IA abans del 31 de desembre de 2026, especialment Nvidia i el SOX (Rallo).",
+    "Les eleccions espanyoles del 29 de novembre, després d'un debat que Rallo descriu com un possible 'final de cicle' per a Pedro Sánchez.",
+    "El termini del 24 de desembre per implantar la identitat digital a la Unió Europea (Vidal)."
    ]
   }
  }
