@@ -1,6 +1,166 @@
 {
  "videos": [
   {
+   "id": "ySTVnTr2A6Q",
+   "titol": "Bitcoin. Nuevas fechas que pueden ser importantes. Estamos en rebote.",
+   "data": "2026-11-23T10:13:51+00:00",
+   "canal": "btcdia",
+   "durada": 902,
+   "idioma": "es",
+   "resum": "El canal avisa que queden pocs dies per retirar actius de Binance a Espanya, Polònia, Itàlia i França, i repassa l'anàlisi tècnic de Bitcoin: estem en un rebot que creu que s'allargarà fins el 15 de desembre, amb una correcció posterior i un nou repunt previst cap al 25 de gener.",
+   "punts": [
+    {
+     "text": "Binance deixarà d'operar a Espanya, Polònia, Itàlia i França: a partir del 29 de novembre començarà a cobrar comissions i els actius es podran retirar fins el 31 de desembre, data a partir de la qual serà molt més difícil fer-ho i podrien arribar a convertir els actius (per exemple, Bitcoin a dòlars). Recomana retirar-los abans del 29 de novembre cap a altres exchanges com Kraken o Backpack.",
+     "t": 6
+    },
+    {
+     "text": "Avís de seguretat: uns anuncis detectats a iPhone poden robar les frases de recuperació de les carteres de criptomonedes. Recomana no tenir res relacionat amb criptomonedes ni exchanges al mòbil i fer servir un ordinador exclusiu per a això, sense obrir enllaços estranys.",
+     "t": 98
+    },
+    {
+     "text": "Calendari que es marca per al mercat: creu que el rebot actual (iniciat des del mínim del dia 21) acabarà cap al 15 de desembre, seguit d'una correcció que no hauria de perdre aquest mínim, i després un nou repunt fins al 25 de gener per sobre del nivell assolit el 15 de desembre. Insisteix que són dates aproximades i probabilístiques, no prediccions de preu.",
+     "t": 194
+    },
+    {
+     "text": "En el gràfic mensual, Bitcoin s'estreny entre dues línies de tendència i haurà de definir-se cap amunt o cap avall abans d'agost de l'any vinent, probablement uns mesos abans; si manté la línia de suport de llarg termini podria quedar-se uns anys en una zona de preus raonable al voltant dels 55.000.",
+     "t": 473
+    },
+    {
+     "text": "Nivells tècnics a curt termini: resistència horària als 62.270 $ i, un cop superada, el següent objectiu són els 64.100 $; per sota, suports als 60.550 $ i 59.270 $. Bitcoin cotitza ara mateix al voltant dels 61.440 $.",
+     "t": 653
+    },
+    {
+     "text": "Repàs d'altcoins: Backpack rebotant cap a la zona de 110-115; Ethereum i BNB encara en correcció; Zcash en zona perillosa, amb risc de caiguda ràpida cap als 0,0155 si es confirma una vela baixista.",
+     "t": 752
+    }
+   ],
+   "dades": [
+    "Bitcoin ~61.440 $",
+    "Properes dates clau: 15 de desembre i 25 de gener",
+    "Resistència 62.270 $ / suport 60.550 $",
+    "Binance deixa d'operar a Espanya, Polònia, Itàlia i França el 29/11"
+   ],
+   "conclusio": "El canal recomana retirar els actius de Binance abans del 29 de novembre i espera que Bitcoin continuï recuperant-se de manera irregular fins al 15 de desembre, amb una nova correcció després i un repunt més important cap al 25 de gener, sense aventurar preus concrets.",
+   "temes": [
+    "bitcoin",
+    "criptomonedes",
+    "binance",
+    "seguretat",
+    "anàlisi tècnica"
+   ],
+   "lot": "2026-11-23"
+  },
+  {
+   "id": "XjUGxJo9EYU",
+   "titol": "¿Qué pasó el pasado viernes negro en Wall Street? ¿fue el inicio de un crash o de un fuerte ajuste?",
+   "data": "2026-11-22T19:49:03+00:00",
+   "canal": "vidal",
+   "durada": 1059,
+   "idioma": "es",
+   "resum": "Marc Vidal analitza la forta caiguda de borsa del divendres negre i defensa que el problema no és la tecnologia de la IA sinó com s'ha finançat: amb deute creixentment car entre empreses que es compren i es financen entre elles (Nvidia, OpenAI, Oracle, CoreWeave, Anthropic). Avisa que el mercat de bons, no la borsa, és on es veuen les primeres esquerdes.",
+   "punts": [
+    {
+     "text": "El divendres el Nasdaq va caure un 3,6% (es va menjar tot el guany de l'any) i l'S&P 500 un 2,2%, amb set sessions consecutives a la baixa, cosa que no passava des de febrer de 2020; Nvidia ja val un 40% menys que al seu màxim d'octubre, amb uns 2,5 bilions $ esborrats en sis setmanes.",
+     "t": 125
+    },
+    {
+     "text": "Anthropic va debutar en borsa dijous amb la major OPV de la història (81.300 milions $ a 83 $/acció), va obrir un 34% per sobre, però divendres va arribar a caure gairebé un 13% i es va quedar a pocs dòlars del preu de sortida.",
+     "t": 156
+    },
+    {
+     "text": "CoreWeave, una «Neocloud» que no fabrica xips sinó que els compra i els lloga, ja veu com els seus bons es paguen com deute d'una empresa en apurs: va emetre'ls a un 9-9,75% d'interès i el mercat ja n'exigeix un 15-16%.",
+     "t": 249
+    },
+    {
+     "text": "A diferència de la bombolla puntocom del 2000 (tecnològiques a 70 vegades beneficis), avui el mercat cotitza a unes 21 vegades i Nvidia a unes 11, així que l'ajust no ve d'una sobrevaloració clàssica sinó del cost del deute.",
+     "t": 311
+    },
+    {
+     "text": "Explica el «cercle» de finançament: Nvidia inverteix a OpenAI, OpenAI signa un contracte de núvol de 300.000 milions $ amb Oracle, Oracle construeix centres de dades amb xips de Nvidia, i Nvidia alhora és proveïdora, accionista i compradora de capacitat de CoreWeave.",
+     "t": 538
+    },
+    {
+     "text": "Anthropic també forma part del cercle: deu 30.000 milions $ al núvol de Microsoft, compra xips a Nvidia, usa Amazon com a núvol principal i té Google com a accionista; s'ha compromès a gastar més de 500.000 milions $ en infraestructura la pròxima dècada, un 80% no cancel·lable.",
+     "t": 589
+    },
+    {
+     "text": "Compara la situació amb la bombolla de la fibra òptica del 2002 (fallida de Global Crossing amb 12.400 milions $ de deute): la infraestructura va seguir funcionant, però amb altres propietaris que la van comprar molt més barata.",
+     "t": 714
+    }
+   ],
+   "dades": [
+    "Nasdaq -3,6%, S&P 500 -2,2% (7 sessions a la baixa)",
+    "Nvidia -40% des del màxim d'octubre, ~2,5 bilions $ esborrats en 6 setmanes",
+    "Bons de CoreWeave: del 9-9,75% al 15-16% d'interès exigit",
+    "Bo dels EUA a 10 anys per sobre del 5,3% a l'octubre"
+   ],
+   "conclusio": "Marc Vidal conclou que si cauen els «Neoclouds» com CoreWeave, els seus creditors assumiran les pèrdues i els grans gegants amb caixa compraran barats els centres de dades, concentrant encara més la intel·ligència artificial en mans de molt pocs actors.",
+   "temes": [
+    "borsa",
+    "intel·ligència artificial",
+    "deute",
+    "nvidia",
+    "anthropic",
+    "crac borsari"
+   ],
+   "lot": "2026-11-23"
+  },
+  {
+   "id": "-oKt4VaiEMM",
+   "titol": "ANTHROPIC sale a bolsa: ¿OPORTUNIDAD histórica O BURBUJA de la IA?",
+   "data": "2026-11-22T17:00:39+00:00",
+   "canal": "pablogil",
+   "durada": 1678,
+   "idioma": "es",
+   "resum": "Pablo Gil analitza la sortida a borsa d'Anthropic (creadora de Claude) i es pregunta quant hauria de créixer el negoci per justificar el preu que es paga avui. Repassa xifres de la col·locació, fa un exercici de valoració a 10 anys i detalla els riscos: finançament circular, dependència de Nvidia, govern corporatiu i regulació.",
+   "punts": [
+    {
+     "text": "L'OPV es fixa a 83 $/acció, per sobre del rang inicial de 70-78 $. La col·locació pública ronda els 81.300 milions $ i la privada 26.000 milions $, uns 107.300 milions en total; la valoració totalment diluïda és d'aproximadament 1,5 bilions $.",
+     "t": 91
+    },
+    {
+     "text": "Ingressos anualitzats d'uns 81.000 milions $ a l'octubre: adverteix que és una extrapolació del ritme actual, no la facturació real dels últims 12 mesos.",
+     "t": 275
+    },
+    {
+     "text": "Exercici de rendibilitat: per guanyar un 10% anual durant 10 anys, Anthropic hauria de valer uns 3,9 bilions $ el 2036, el que exigiria ingressos d'entre 780.000 milions i 1,3 bilions $ anuals segons el marge net (15-25%).",
+     "t": 523
+    },
+    {
+     "text": "Tres escenaris a 10 anys: pessimista (400.000 M$ ingressos, marge 10%) acabaria valent menys que avui; central (800.000 M$, marge 18%) donaria ~2,88 bilions $ (6,7% anual); optimista (1,2 bilions, marge 25%) donaria ~6,6 bilions $ (16% anual).",
+     "t": 740
+    },
+    {
+     "text": "Anthropic té compromisos d'infraestructura i computació propers als 900.000 milions $: no és deute exigible immediat, però sí capacitat ja compromesa que pesa si la demanda s'alenteix.",
+     "t": 892
+    },
+    {
+     "text": "La dimissió de Jensen Huang a Nvidia (entre informacions sobre relacions personals i possibles implicacions amb la Xina) introdueix incertesa per a tota la cadena de valor de la IA de la qual depèn Anthropic; Colette Kress és consellera delegada interina.",
+     "t": 1058
+    },
+    {
+     "text": "Risc de «finançament circular»: entre els inversors de la col·locació privada hi ha grans tecnològiques i fabricants de xips que alhora subministren infraestructura al sector, el que dificulta saber quant de creixement ve de clients finals reals.",
+     "t": 1139
+    }
+   ],
+   "dades": [
+    "83 $/acció a l'OPV",
+    "~1,5 bilions $ de valoració totalment diluïda",
+    "~81.000 milions $ d'ingressos anualitzats (octubre)",
+    "~900.000 milions $ en compromisos d'infraestructura"
+   ],
+   "conclusio": "Pablo Gil no afirma que Anthropic sigui una compra obligada ni que hi hagi una bombolla garantida: el mercat posa un preu molt exigent a una empresa amb grans reptes de rendibilitat, finançament i competència, i com més alt és el preu d'entrada, menor és el marge d'error.",
+   "temes": [
+    "borsa",
+    "anthropic",
+    "intel·ligència artificial",
+    "nvidia",
+    "inversió",
+    "valoracions"
+   ],
+   "lot": "2026-11-23"
+  },
+  {
    "id": "lGtAw5aS2Is",
    "titol": "¿Mintió Feijóo en el debate? Las trampas de los verificadores",
    "data": "2026-11-22T11:00:08+00:00",
@@ -10991,9 +11151,19 @@
     "Habitatge: segons Rallo, els 400.000 pisos de lloguer desapareguts i els 540 habitatges públics entregats (d'un total de 184.000 promesos) són dades reals, encara que la seva causa i interpretació siguin discutibles.",
     "Mercats: Bitcoin al día situa el rebot actual entre els 55.000 i els 60.000 dòlars, amb la resistència clau als 66.532, i avisa que el punt feble real de Bitcoin és la seguretat de la xarxa, no el límit de 21 milions de monedes."
    ]
+  },
+  "2026-11-23": {
+   "titular": "L'OPV d'Anthropic i la caiguda del divendres negre marquen el dia: discrepància entre si és un ajust de valoració o una esquerda de deute",
+   "punts": [
+    "Anthropic a borsa: Pablo Gil i Marc Vidal coincideixen en les xifres de la sortida a borsa d'Anthropic (81.300 milions $ a 83 $/acció, valoració ~1,5 bilions $) però enfoquen el risc de manera diferent: Gil posa el focus en si els ingressos futurs justifiquen el preu pagat avui, mentre que Vidal posa el focus en com s'ha finançat tota la cursa de la IA.",
+    "Finançament circular: tots dos parlen del mateix fenomen amb paraules diferents. Gil l'anomena «finançament circular» entre proveïdors i inversors del sector; Vidal el descriu com un «cercle» concret (Nvidia-OpenAI-Oracle-CoreWeave-Anthropic) on els qui posen el capital també venen la nube o els xips.",
+    "Mercat de deute: Marc Vidal situa l'origen de la caiguda del divendres negre al mercat de bons (CoreWeave, Oracle) i no a la borsa, amb els bons de CoreWeave passant d'un 9% a un 15-16% d'interès exigit.",
+    "Nvidia: comú als dos vídeos. Gil assenyala la dimissió de Jensen Huang com a font d'incertesa geopolítica; Vidal se centra en el seu paper central com a inversora, proveïdora i clienta dins el cercle de finançament.",
+    "Bitcoin: Bitcoin al día manté l'anàlisi tècnica a part, sense relació directa amb la IA, assenyalant un rebot fins al 15 de desembre i avisant de la data límit del 29 de novembre per retirar actius de Binance a Espanya."
+   ]
   }
  },
- "actualitzat": "2026-11-22T11:49:17.290Z",
+ "actualitzat": "2026-11-23T11:47:35.727Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
