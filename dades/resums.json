@@ -1,6 +1,223 @@
 {
  "videos": [
   {
+   "id": "_91gohUObZA",
+   "titol": "Bitcoin. Seguiremos en el rebote, pero con mucha volatilidad y niveles objetivo inciertos.",
+   "data": "2026-11-24T08:59:17+00:00",
+   "canal": "btcdia",
+   "durada": 885,
+   "idioma": "es",
+   "resum": "Bitcoin cotitza a 60.210 $ i intenta mantenir un rebot fins a mitjans de desembre, mentre els ETF segueixen patint sortides rècord i Strategy prioritza reduir deute en lloc de comprar més bitcoins. El canal recorda també el tancament de Binance a diversos països europeus.",
+   "punts": [
+    {
+     "text": "Binance deixarà d'operar a Espanya, Polònia, Itàlia i França el 31 de desembre; recomana retirar els fons abans del 29 de novembre.",
+     "t": 6
+    },
+    {
+     "text": "Strategy va comprar 457 bitcoins la setmana passada, però destina la major part dels diners captats (176,7 milions de dòlars per venda d'accions ordinàries) a reduir deute: només 29,6 milions van a Bitcoin, i 147 milions més 64,8 milions addicionals a recomprar accions preferents STRC; el consell ha ampliat el límit de recompra de 3.000 a 4.000 milions de dòlars.",
+     "t": 67
+    },
+    {
+     "text": "Els ETF de Bitcoin segueixen desangrant-se: l'ETF de BlackRock va tenir sortides d'1,7 milions ahir malgrat la pujada de preu i acumula 569,7 milions de dòlars de sortides, el que porta el total de novembre a 4.710 milions, superant el rècord de juny (4.510 milions) i convertint-se en el pitjor mes des que es van llançar els ETF el gener de 2024.",
+     "t": 160
+    },
+    {
+     "text": "El preu no va aconseguir sostenir el repunt d'ahir, a diferència dels índexs borsaris; cal superar la resistència dels 66.532 $ perquè el rebot continuï fins cap al 15 de desembre, amb objectiu possible a la zona de 70.000-71.100 $.",
+     "t": 253
+    },
+    {
+     "text": "En gràfic setmanal, aquesta seria la vuitena setmana consecutiva en negatiu, una de les pitjors ratxes dels últims temps (la pitjor anterior havia estat de sis setmanes).",
+     "t": 378
+    },
+    {
+     "text": "Entre les altcoins, backpack, Cardano, BGB, BNB, Solana, Tron i XRP reboten, mentre Ethereum encara no supera els 0,02838 i Z cau un 25% i mostra debilitat important.",
+     "t": 536
+    },
+    {
+     "text": "La propera data clau a vigilar és el 25 de gener: segons com es comporti el mercat en arribar a la resistència dels 66.532 $ o als 71.000 $, es sabrà si hi haurà més caigudes per sota dels mínims del 21 de novembre o si el mercat s'estabilitza.",
+     "t": 757
+    }
+   ],
+   "dades": [
+    "Bitcoin a 60.210 $",
+    "sortides d'ETF el novembre: 4.710 milions $ (rècord)",
+    "Strategy va comprar 457 bitcoins",
+    "vuitena setmana consecutiva en negatiu"
+   ],
+   "conclusio": "El rebot de Bitcoin pot continuar fins mitjans de desembre si supera els 66.532 $, però la volatilitat és alta i caldrà esperar fins al 25 de gener per saber si el mercat s'estabilitza o cauen nous mínims.",
+   "temes": [
+    "bitcoin",
+    "criptomonedes",
+    "etf",
+    "strategy",
+    "mercats"
+   ],
+   "lot": "2026-11-24"
+  },
+  {
+   "id": "F2aQmu8hOWw",
+   "titol": "Huang vuelve a Nvidia por la puerta grande: por qué la IA depende tanto de él",
+   "data": "2026-11-24T08:45:50+00:00",
+   "canal": "rallo",
+   "durada": 1280,
+   "idioma": "es",
+   "resum": "Les tecnològiques nord-americanes van guanyar 2,7 bilions de dòlars en una sola sessió quan Jensen Huang va tornar a posar-se al capdavant de Nvidia. Juan Ramón Rallo explica, amb una infografia de Bloomberg, com Nvidia s'ha convertit en el node central de tot l'ecosistema de la IA i per què això el fa alhora molt eficient i molt fràgil.",
+   "punts": [
+    {
+     "text": "El Nasdaq va pujar un 6,5% dilluns, el seu millor dia des d'abril de 2025, després que Jensen Huang tornés a liderar Nvidia; l'empresa va revaloritzar-se un 31,5% (el seu millor dia des de 2003) i va recuperar gairebé un bilió de dòlars de valor en una sola sessió.",
+     "t": 1
+    },
+    {
+     "text": "Una infografia de Bloomberg situa Nvidia al centre d'un ecosistema de 12 grans empreses (Microsoft, Broadcom, Google, OpenAI, Anthropic, AMD, SpaceX, Amazon, Intel, Meta, Oracle i Nvidia) valorades en conjunt en més de 24 bilions de dòlars.",
+     "t": 378
+    },
+    {
+     "text": "Aigües amunt, Nvidia depèn de proveïdors com TSMC (fabricació), SK Hynix, Samsung o Micron (memòria) i Foxconn o Quanta (muntatge); té compromeses compres per gairebé 400.000 milions de dòlars, més de 100.000 milions en contractes plurianuals de memòria.",
+     "t": 438
+    },
+    {
+     "text": "Els hiperescaladors (Microsoft, Amazon, Google, Meta, Oracle) compren prop del 50% de les vendes de Nvidia i inversion uns 650.000 milions de dòlars en capex aquest any (≈2% del PIB dels EUA); el seu valor borsari depèn de l'avenç tecnològic de Nvidia (els nous armaris Vera Rubin renden fins a 10 vegades més per vati) i del finançament que Nvidia dona als laboratoris que lloguen aquesta capacitat.",
+     "t": 625
+    },
+    {
+     "text": "Les neoclouds (CoreWeave, Nebius, Lambda) s'endeuten per comprar equips de Nvidia i els lloguen; Nvidia n'és accionista, els avala davant els propietaris dels centres de dades (si deixen de pagar, paga Nvidia) i els ha compromès 32.000 milions d'euros de finançament, a més de ser-ne clienta per 102.000 milions de dòlars en serveis de núvol.",
+     "t": 779
+    },
+    {
+     "text": "Els laboratoris d'IA (OpenAI, Anthropic, SpaceX) necessiten còmput i diners: OpenAI preveu gastar uns 750.000 milions de dòlars en còmput fins al 2030; Nvidia ha invertit 30.000 milions en OpenAI i uns 10.000 milions en Anthropic, i ha avalat amb més de 100.000 milions el campus de centres de dades que SoftBank construeix a Ohio per a OpenAI.",
+     "t": 933
+    },
+    {
+     "text": "Conclusió: Nvidia és la clau de volta de tot l'ecosistema tecnològic de la IA en el pla tecnològic, comercial i financer, el que el fa molt eficient però també molt fràgil, perquè depèn en bona part d'un sol home, Jensen Huang.",
+     "t": 1207
+    }
+   ],
+   "dades": [
+    "2,7 bilions $ de guany borsari en una sessió",
+    "Nvidia +31,5% en un dia",
+    "~400.000 milions $ en compres compromeses a proveïdors",
+    "650.000 milions $ de capex dels hiperescaladors"
+   ],
+   "conclusio": "L'ecosistema de la IA als EUA està tan integrat al voltant de Nvidia que és molt eficient, però també molt fràgil: si falla Jensen Huang, tremola tot el sistema, i caldrà aprendre a viure sense ell.",
+   "temes": [
+    "nvidia",
+    "jensen huang",
+    "intel·ligència artificial",
+    "borsa",
+    "semiconductors"
+   ],
+   "lot": "2026-11-24"
+  },
+  {
+   "id": "K8EeMwJzkFM",
+   "titol": "¿Puede Sánchez volver a ganar? Lo que de verdad dicen las encuestas",
+   "data": "2026-11-23T19:17:09+00:00",
+   "canal": "rallo",
+   "durada": 1258,
+   "idioma": "es",
+   "resum": "Amb les últimes enquestes legals abans de les eleccions del 29 de novembre, gairebé totes donen majoria absoluta a PP i Vox, però la por a una repetició del 2023 persisteix. Juan Ramón Rallo revisa la 'cuina' de les enquestes, en especial la del CIS, i explica per què aquesta vegada el marge és molt més ampli que fa tres anys.",
+   "punts": [
+    {
+     "text": "Totes les enquestes publicades avui, excepte dues, donen majoria absoluta a PP i Vox i situen el PP per davant del PSOE: entre 187 (40dB) i 203 escons (DYM), amb mitjanes al voltant de 194-197.",
+     "t": 62
+    },
+    {
+     "text": "Les dues excepcions són el CIS de Tezanos (PSOE 34%, gairebé 10 punts per davant del PP) i ISW Demoscopia (PSOE 32,5%, PP+Vox a 173 escons, tres per sota de la majoria).",
+     "t": 97
+    },
+    {
+     "text": "El CIS no pondera per record de vot: en la seva mostra el 33,4% diu haver votat PSOE el 2023 i només el 17,1% PP, quan en realitat el PP va treure més vots; per això les seves projeccions 'corregides' coincideixen gairebé amb les dades en brut, esbiaixades a l'esquerra.",
+     "t": 280
+    },
+    {
+     "text": "Si es corregeixen les dades en brut del CIS per record de vot, el PP obtindria el 28,8%, el PSOE el 27,2% i Vox el 18,1%; per blocs, PP i Vox sumarien el 47% dels vots davant el 37% de l'esquerra, amb majoria absoluta en el 97% de les simulacions (escenari central: uns 196 escons).",
+     "t": 501
+    },
+    {
+     "text": "El mite de la invencibilitat de Sánchez ve del 2023: l'últim dia que es van poder publicar enquestes, només 4 de 10 grans sondejos donaven majoria clara a PP i Vox; la mitjana apuntava a 176 escons (just la majoria) i al final en van sortir 170.",
+     "t": 716
+    },
+    {
+     "text": "El que va passar realment el 2023 és que el PSOE va créixer molt per sobre del que preveien les enquestes (31,7% final davant d'un màxim previst del 28,7%), però sobretot redistribuint vots dins del bloc d'esquerres, no robant-los a la dreta: el bloc PP+Vox es va quedar molt a prop del que ja es preveia (al voltant del 45-46%).",
+     "t": 931
+    },
+    {
+     "text": "Conclusió: encara que les enquestes d'ara s'equivoquessin amb la mateixa magnitud que el 2023, la mitjana actual de 194 escons per a PP i Vox deixa un marge tan ampli que la majoria absoluta de la dreta se sostindria igualment; un error prou gran per capgirar-ho seria tan desmesurat que caldria parlar més de sabotatge que d'error demoscòpic.",
+     "t": 1213
+    }
+   ],
+   "dades": [
+    "mitjana PP+Vox: ~194 escons (2026)",
+    "majoria absoluta: 176 escons",
+    "CIS dona al PSOE un 34%",
+    "el 2023 el PSOE va obtenir un 31,7% (màxim previst: 28,7%)"
+   ],
+   "conclusio": "Tot i la por a repetir el 2023, el marge actual de PP i Vox és tan ampli que faria falta un error demoscòpic gigantí, gairebé un sabotatge, perquè la dreta no aconseguís la majoria absoluta.",
+   "temes": [
+    "eleccions espanya",
+    "psoe",
+    "pp",
+    "vox",
+    "enquestes",
+    "pedro sánchez"
+   ],
+   "lot": "2026-11-24"
+  },
+  {
+   "id": "EVuJ4BBBS2g",
+   "titol": "La IA acaba de cruzar un límite que creíamos imposible en las matemáticas: ¿y ahora qué? | Análisis",
+   "data": "2026-11-23T19:00:35+00:00",
+   "canal": "vidal",
+   "durada": 1350,
+   "idioma": "es",
+   "resum": "Un investigador d'Anthropic diu haver demostrat la hipòtesi de Riemann treballant amb Claude, en una prova formal de 17 milions de línies que cap humà pot llegir ni entendre. Marc Vidal fa servir el cas per discutir què significa que una màquina verifiqui sense explicar, i qui se'n beneficia i qui en paga el cost.",
+   "punts": [
+    {
+     "text": "El matemàtic Alplege, d'Anthropic, va publicar el 20 de novembre una demostració formal en Lean de la hipòtesi de Riemann i de la seva versió generalitzada per a les funcions L de Dirichlet: 175.187 arxius, uns 17 milions de línies de codi que cap persona ha llegit sencers.",
+     "t": 123
+    },
+    {
+     "text": "Les comunitats Lean i Mathlib van certificar que l'enunciat i la demostració són correctes; el treball va començar el 6 d'octubre i va acabar el 16 de novembre, 41 dies per tancar un problema obert des de 1859 (167 anys).",
+     "t": 247
+    },
+    {
+     "text": "Precedent: el teorema dels quatre colors (1976) es va provar amb més de 1.000 hores d'ordinador i una part de la comunitat no ho va acceptar perquè no explicava res; no es va verificar del tot fins al 2005, 30 anys després.",
+     "t": 524
+    },
+    {
+     "text": "Alexander Wang, d'IA a Meta, va comparar la troballa amb la bomba atòmica i va dir que determinarà el pròxim any; Marc Vidal apunta que Wang dirigeix un competidor directe d'Anthropic, i que Anthropic va sortir a borsa al Nasdaq el 19 de novembre, un dia abans de l'anunci.",
+     "t": 588
+    },
+    {
+     "text": "Tres mites a descartar: la IA no resol tot només perquè hi hagi un verificador automàtic; els humans no sobren (a l'agost Claude va millorar un límit sobre Riemann i tres setmanes després un matemàtic el va simplificar i hi va afegir resultats nous); i no és un negoci sense risc, Anthropic va declarar 104.000 milions de dòlars de pèrdues en els primers 9 mesos de l'any.",
+     "t": 780
+    },
+    {
+     "text": "El coll d'ampolla passa a ser l'energia: l'electricitat per al desembre a Alemanya cotitza prop de 200 €/MWh, el doble que fa un any; a Itàlia la patronal de l'acer avisa que les sidèrurgies aturen producció i ArcelorMittal no produirà res fins a final d'any per l'energia cara.",
+     "t": 894
+    },
+    {
+     "text": "Conclusió: la certesa matemàtica ja la tenim, donada per una màquina, però la comprensió encara no és de ningú; el risc és acceptar decisions (crèdits, diagnòstics, impostos) que ja ningú sap explicar.",
+     "t": 1261
+    }
+   ],
+   "dades": [
+    "17 milions de línies de codi",
+    "41 dies per tancar el problema (167 anys obert)",
+    "104.000 milions $ de pèrdues d'Anthropic en 9 mesos",
+    "~200 €/MWh l'electricitat a Alemanya al desembre"
+   ],
+   "conclusio": "La màquina verifica, però comprendre segueix sent feina humana: cal seguir preguntant el perquè de les respostes, encara que semblin perfectes.",
+   "temes": [
+    "intel·ligència artificial",
+    "matemàtiques",
+    "anthropic",
+    "energia",
+    "hipòtesi de riemann"
+   ],
+   "lot": "2026-11-24"
+  },
+  {
    "id": "ySTVnTr2A6Q",
    "titol": "Bitcoin. Nuevas fechas que pueden ser importantes. Estamos en rebote.",
    "data": "2026-11-23T10:13:51+00:00",
@@ -11161,9 +11378,19 @@
     "Nvidia: comú als dos vídeos. Gil assenyala la dimissió de Jensen Huang com a font d'incertesa geopolítica; Vidal se centra en el seu paper central com a inversora, proveïdora i clienta dins el cercle de finançament.",
     "Bitcoin: Bitcoin al día manté l'anàlisi tècnica a part, sense relació directa amb la IA, assenyalant un rebot fins al 15 de desembre i avisant de la data límit del 29 de novembre per retirar actius de Binance a Espanya."
    ]
+  },
+  "2026-11-24": {
+   "titular": "La IA es juga la credibilitat entre fites impossibles i pèrdues milionàries, mentre Espanya mira cap a les eleccions de diumenge",
+   "punts": [
+    "Intel·ligència artificial. Marc Vidal explica que un investigador d'Anthropic diu haver demostrat la hipòtesi de Riemann amb Claude, en una prova de 17 milions de línies que cap humà ha llegit; alerta que la certesa ja la té la màquina, però la comprensió encara no és de ningú.",
+    "Ecosistema de la IA. Juan Ramón Rallo detalla com Nvidia, amb Jensen Huang al capdavant, és el node central d'un ecosistema de més de 24 bilions de dòlars (proveïdors, hiperescaladors, neoclouds i laboratoris com OpenAI i Anthropic), tan integrat que és alhora molt eficient i molt fràgil.",
+    "Diners de la IA. Tant Vidal com Rallo toquen les xifres de fons: Anthropic ha declarat 104.000 milions de dòlars de pèrdues en 9 mesos, mentre Nvidia sosté amb avals i inversions (30.000 milions a OpenAI, 10.000 a Anthropic) una part important del seu propi mercat.",
+    "Eleccions a Espanya. Rallo repassa les últimes enquestes legals abans del 29 de novembre: gairebé totes donen majoria absoluta a PP i Vox (mitjana d'uns 194 escons), molt per sobre del marge ajustat del 2023, i només el CIS i ISW Demoscopia discrepen per problemes de ponderació de la mostra.",
+    "Mercats cripto. Bitcoin al día situa Bitcoin a 60.210 $, intentant un rebot fins mitjans de desembre tot i els rècords de sortides dels ETF (4.710 milions de dòlars el novembre) i recorda el tancament de Binance a Espanya, Polònia, Itàlia i França el 31 de desembre."
+   ]
   }
  },
- "actualitzat": "2026-11-23T11:47:35.727Z",
+ "actualitzat": "2026-11-24T11:45:17.296Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
