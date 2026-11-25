@@ -1,6 +1,116 @@
 {
  "videos": [
   {
+   "id": "KjxK0AtsBvs",
+   "titol": "Bitcoin. Sigue más débil que la bolsa. La demanda no tiene fuerza a pesar de los precios bajos.",
+   "data": "2026-11-25T09:21:12+00:00",
+   "canal": "btcdia",
+   "durada": 1116,
+   "idioma": "es",
+   "resum": "Bitcoin es manté més feble que la borsa i altres actius, en una fase de rebot que podria allargar-se fins al 15 de desembre. L'autor avisa que Binance tanca activitat el 31 de desembre i recomana treure els fons abans del 29 de novembre. La demanda no és prou forta per trencar a l'alça i el mercat podria quedar-se lateral molt de temps.",
+   "punts": [
+    {
+     "text": "Binance cessa activitat el 31 de desembre: cal treure els actius abans del 29 de novembre, si no es començaran a cobrar comissions.",
+     "t": 5
+    },
+    {
+     "text": "Pirates informàtics van vulnerar la xarxa d'intel·ligència de la CIA; l'autor parla d'una guerra oberta de ciberatacs entre països i grups, amenaçada per la intel·ligència artificial.",
+     "t": 69
+    },
+    {
+     "text": "La xarxa de Bitcoin no ha estat mai hackejada, encara que es segueix intentant; per a qui té les claus en carteres fredes és dels actius més segurs que hi ha.",
+     "t": 252
+    },
+    {
+     "text": "Bitcoin està en fase de rebot que podria durar fins al 15 de desembre; l'objectiu per superar seria 66.532, nivell que l'autor veu com una resistència molt forta.",
+     "t": 312
+    },
+    {
+     "text": "El comportament de Bitcoin respecte a la borsa ha estat pitjor tot l'any: només 5 dies concrets (19-21 d'agost i 18 i 21 de setembre) el van salvar de quedar per darrere del S&P 500 tot l'exercici.",
+     "t": 404
+    },
+    {
+     "text": "En gràfic setmanal s'acumulen vuit setmanes consecutives en vermell; en el mensual el preu toca just la zona de suport, amb la vela mensual pendent de tancar en pocs dies.",
+     "t": 495
+    },
+    {
+     "text": "La demanda és feble i no es veu cap catalitzador clar a curt termini; el mercat podria quedar-se lateral entre 50.000 i 80.000 dòlars durant tot l'any vinent.",
+     "t": 990
+    }
+   ],
+   "dades": [
+    "Bitcoin a 59.235 $ en el moment del vídeo",
+    "Resistència objectiu del rebot: 66.532 $",
+    "Vuit setmanes consecutives en vermell",
+    "S&P 500 -0,94%, Dow Jones -0,39%, DAX +0,31% aquell dia"
+   ],
+   "conclusio": "L'espectador s'emporta que cal treure els fons de Binance com més aviat millor i que, malgrat el rebot en curs, Bitcoin seguirà feble mentre no aparegui una demanda clarament més forta; l'autor no descarta un llarg període lateral durant el 2027.",
+   "temes": [
+    "bitcoin",
+    "binance",
+    "ciberseguretat",
+    "anàlisi tècnica",
+    "mercat lateral",
+    "altcoins"
+   ],
+   "lot": "2026-11-25"
+  },
+  {
+   "id": "nwPS_gL9X7A",
+   "titol": "Europa desafía a Trump con un impuesto a Google, pero esto no es lo peor",
+   "data": "2026-11-24T19:00:13+00:00",
+   "canal": "vidal",
+   "durada": 1317,
+   "idioma": "es",
+   "resum": "Brussel·les negocia aquest dijous un impost del 3% sobre la facturació de Google, Meta, Apple i Amazon a Europa, dins del pressupost de la UE per al 2028-2034. L'autor argumenta que, com ja va passar amb la taxa Google espanyola, l'acabaran pagant les petites botigues i autònoms via comissions més altes, i que les retallades reals del pressupost cauen sobre la inversió en competitivitat i investigació, no sobre l'agricultura.",
+   "punts": [
+    {
+     "text": "Els 27 negocien un impost del 3% sobre la facturació publicitària i d'intermediació de plataformes que facturin més de 750 milions al món i 50 a la UE (Google, Meta, Apple, Amazon, Microsoft), dins la negociació del pressupost europeu 2028-2034.",
+     "t": 0
+    },
+    {
+     "text": "A Espanya, després de la seva pròpia taxa Google del 3% (gener 2021), Amazon va pujar un 3% les comissions a les botigues que venen a la seva plataforma i Google va afegir un recàrrec als anunciants; a França va passar el mateix amb Apple.",
+     "t": 320
+    },
+    {
+     "text": "El pressupost proposat per Antonio Costa és d'1,58 bilions d'euros, 180.500 milions menys del que demanava la Comissió Europea, però tot i així es gastarà més que ara; Alemanya ha condicionat la seva aprovació al finançament d'Ucraïna.",
+     "t": 156
+    },
+    {
+     "text": "Trump va amenaçar el juny amb un aranzel del 100% a qualsevol país que aplicés un impost digital; Brussel·les s'hi atreveix ara perquè calcula que, després que els demòcrates guanyessin el Congrés el 3 de novembre, Trump està més feble i menys disposat a castigar Europa.",
+     "t": 464
+    },
+    {
+     "text": "Irlanda, on tenen la seu europea moltes d'aquestes empreses, ja ha dit que no recolzarà l'impost, que necessita unanimitat dels 27, així que la mesura podria no sortir endavant aquest dijous.",
+     "t": 585
+    },
+    {
+     "text": "La taxa digital només aportaria uns 5.000 milions d'euros l'any d'un paquet d'ingressos nous d'uns 60.000 milions; la resta ve de pujar l'impost mínim al tabac (del 5% al 15% el 2034), els drets d'emissió de CO2 i una taxa fronterera pel CO2 de l'acer, l'alumini i els fertilitzants.",
+     "t": 647
+    },
+    {
+     "text": "Les retallades reals del pressupost cauen sobre competitivitat, investigació i indústria (de 522.000 a 437.000 milions, -16%) i sobre la inversió exterior (de 190.000 a 150.000 milions, -21%), mentre la política agrària es manté gairebé intacta; l'informe Draghi havia demanat 750.000-800.000 milions anuals d'inversió addicional com a «repte existencial».",
+     "t": 861
+    }
+   ],
+   "dades": [
+    "Impost proposat: 3% sobre facturació de grans plataformes digitals",
+    "Pressupost UE 2028-2034: 1,58 bilions d'euros, 180.500 milions menys del demanat per la Comissió",
+    "Taxa digital: uns 5.000 milions/any d'un paquet total d'uns 60.000 milions",
+    "Competitivitat i investigació: -16% (de 522.000 a 437.000 milions); inversió exterior: -21% (de 190.000 a 150.000 milions)"
+   ],
+   "conclusio": "L'autor conclou que l'impost presentat com un càstig als gegants tecnològics l'acaben pagant, via comissions i recàrrecs, les petites botigues i autònoms, mentre les retallades reals del pressupost cauen sobre la inversió en competitivitat i investigació que l'informe Draghi considerava imprescindible, no sobre partides com l'agricultura que tenen més pes polític.",
+   "temes": [
+    "fiscalitat digital",
+    "unió europea",
+    "pressupost europeu",
+    "trump",
+    "aranzels",
+    "comerç digital"
+   ],
+   "lot": "2026-11-25"
+  },
+  {
    "id": "_91gohUObZA",
    "titol": "Bitcoin. Seguiremos en el rebote, pero con mucha volatilidad y niveles objetivo inciertos.",
    "data": "2026-11-24T08:59:17+00:00",
@@ -11388,9 +11498,18 @@
     "Eleccions a Espanya. Rallo repassa les últimes enquestes legals abans del 29 de novembre: gairebé totes donen majoria absoluta a PP i Vox (mitjana d'uns 194 escons), molt per sobre del marge ajustat del 2023, i només el CIS i ISW Demoscopia discrepen per problemes de ponderació de la mostra.",
     "Mercats cripto. Bitcoin al día situa Bitcoin a 60.210 $, intentant un rebot fins mitjans de desembre tot i els rècords de sortides dels ETF (4.710 milions de dòlars el novembre) i recorda el tancament de Binance a Espanya, Polònia, Itàlia i França el 31 de desembre."
    ]
+  },
+  "2026-11-25": {
+   "titular": "Marc Vidal denuncia que l'impost europeu a les grans tecnològiques el pagaran botigues i autònoms, mentre Bitcoin al día veu Bitcoin encara feble davant la borsa.",
+   "punts": [
+    "Fiscalitat digital: Marc Vidal explica que l'impost del 3% que Brussel·les negocia contra Google, Meta, Apple i Amazon l'acaben pagant, via comissions més altes, les petites botigues i autònoms, com ja va passar amb la taxa Google espanyola.",
+    "Pressupost europeu: el nou pressupost 2028-2034 retalla un 16% la inversió en competitivitat i investigació i un 21% la inversió exterior, mentre manté gairebé intacta l'agricultura, en contra del que recomanava l'informe Draghi.",
+    "Bitcoin: segons Bitcoin al día, Bitcoin es manté més feble que la borsa i altres actius, en fase de rebot fins possiblement el 15 de desembre, amb una demanda que no sembla prou forta per trencar a l'alça.",
+    "Seguretat: Bitcoin al día alerta que Binance tanca activitat el 31 de desembre i recomana treure-hi els fons abans del 29 de novembre, i comenta un ciberatac recent a la xarxa de la CIA."
+   ]
   }
  },
- "actualitzat": "2026-11-24T11:45:17.296Z",
+ "actualitzat": "2026-11-25T11:36:58.563Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
