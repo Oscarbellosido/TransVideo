@@ -1,6 +1,277 @@
 {
  "videos": [
   {
+   "id": "BIJo80BtYik",
+   "titol": "Bitcoin. Continua el rebote con volatilidad, pero seguimos con viento en contra en todos los frentes",
+   "data": "2026-11-26T09:52:35+00:00",
+   "canal": "btcdia",
+   "durada": 1041,
+   "idioma": "es",
+   "resum": "Bitcoin segueix en rebot després del fort desplom, però amb molta volatilitat i amb el context en contra: tipus d'interès a l'alça, pressió política sobre la SEC i por per l'avenç de la IA en criptografia.",
+   "punts": [
+    {
+     "text": "Avisa (per última vegada fins el dia 29) que Binance tanca l'activitat a Espanya, França, Polònia i Itàlia el 31 de desembre: cal treure els fons abans del 29 de novembre per no pagar comissió.",
+     "t": 5
+    },
+    {
+     "text": "La inflació dels EUA puja al 3,8% abans de la reunió de la Fed de desembre, el que allunya les perspectives de baixades de tipus i perjudica els mercats, Bitcoin inclòs.",
+     "t": 98
+    },
+    {
+     "text": "Bitcoin arriba a aquest context ja debilitat: havia caigut de 126.000 a 60.000 dòlars des d'octubre de l'any passat fins febrer, en un moment en què el mercat encara era positiu.",
+     "t": 128
+    },
+    {
+     "text": "Senadors demòcrates (Elizabeth Warren, Chris Van Hollen) demanen a la SEC que retiri les exempcions regulatòries per a projectes de criptomonedes i per a plataformes d'accions tokenitzades; no afecta Bitcoin directament però li perjudica de retruc.",
+     "t": 190
+    },
+    {
+     "text": "Alerta sobre declaracions d'un científic informàtic que diu que els laboratoris d'IA guarden informació clau sobre criptografia: tem que l'avenç de la IA pugui arribar a comprometre la criptografia que usen les criptomonedes.",
+     "t": 344
+    },
+    {
+     "text": "A nivell tècnic, Bitcoin cotitza a 60.814 dòlars i xoca amb la resistència dels 61.300; l'objectiu del rebot és arribar als 66.532 cap al 15 de desembre, mentre el suport de fons es manté a prop de 55.000.",
+     "t": 932
+    }
+   ],
+   "dades": [
+    "Bitcoin a 60.814 $",
+    "Inflació EUA al 3,8%",
+    "Resistència clau a 66.532 $",
+    "Suport de fons prop de 55.000 $"
+   ],
+   "conclusio": "El rebot de Bitcoin serà lent i amb molta volatilitat; cal superar els 66.532 abans del 15 de desembre per confirmar-lo i evitar perdre el suport dels 55.000.",
+   "temes": [
+    "bitcoin",
+    "binance",
+    "inflació",
+    "fed",
+    "regulació sec",
+    "ia i criptografia"
+   ],
+   "lot": "2026-11-26"
+  },
+  {
+   "id": "pOBnH-aXdWw",
+   "titol": "¿Por qué se desploman las acciones de la IA si sus beneficios se disparan?",
+   "data": "2026-11-26T08:54:53+00:00",
+   "canal": "rallo",
+   "durada": 1200,
+   "idioma": "es",
+   "resum": "Rallo explica per què les accions de la IA viuen una muntanya russa tot i que els beneficis del sector no deixen de créixer: el que cau és el múltiple que el mercat paga per aquests beneficis, arrossegat per la pujada del cost de finançament.",
+   "punts": [
+    {
+     "text": "El mateix dia que la IA va resoldre la hipòtesi de Riemann, el Nasdaq va caure un 5,3% (la seva pitjor setmana des de març de 2020), i l'endemà va rebotar més d'un 6% amb la confirmació del retorn de Jensen Huang al capdavant de Nvidia.",
+     "t": 0
+    },
+    {
+     "text": "Els beneficis del sector tecnològic no estan caient: van créixer un 73% al tercer trimestre respecte a l'any anterior, i Nvidia va presentar els millors resultats de la seva història, 115.000 milions de dòlars de vendes en un sol trimestre.",
+     "t": 92
+    },
+    {
+     "text": "El que cau és el múltiple que el mercat paga per cada dòlar de benefici: l'S&P 500 ha passat de cotitzar a 19 vegades beneficis esperats el 30 de setembre a 17 el 19 de novembre, i Nvidia ha arribat a baixar fins a 12 vegades, el múltiple més baix des de 2012.",
+     "t": 157
+    },
+    {
+     "text": "Aquest múltiple cau perquè puja el cost de finançament: una acció val els beneficis futurs descomptats al present, i quan puja el tipus de descompte, els beneficis més allunyats en el temps -com els de la IA- perden més valor relatiu.",
+     "t": 247
+    },
+    {
+     "text": "El cost de finançament té dos components que estan pujant alhora: el 'preu del temps' (el bo del tresor dels EUA a 10 anys ha passat de l'1,5% fa 5 anys a prop del 5% ara, amb tipus reals positius del 2,9%) i la prima de risc de cada empresa.",
+     "t": 557
+    },
+    {
+     "text": "Les sis grans tecnològiques (Alphabet, Amazon, Microsoft, Meta, Oracle i SpaceX) tindran flux de caixa operatiu negatiu el 2026 i el 2027, i s'estan endeutant a un ritme rècord: més de 370.000 milions de dòlars en bons emesos aquest any.",
+     "t": 742
+    },
+    {
+     "text": "El cas d'Oracle il·lustra la pujada de la prima de risc: el seu cost de finançament ha passat del 6,6% al 8,7% en només 9 mesos; a més, el sector té un risc de 'finançament circular' (Nvidia ha garantit fins a 105.000 milions de dòlars de lloguers d'un campus de centres de dades per a OpenAI).",
+     "t": 929
+    }
+   ],
+   "dades": [
+    "Beneficis del sector tecnològic: +73% al tercer trimestre",
+    "Nvidia: 115.000 milions $ de vendes en un trimestre",
+    "Múltiple de Nvidia: de 25 a 12 vegades beneficis",
+    "Bo del tresor dels EUA a 10 anys: de l'1,5% al 5%",
+    "Més de 370.000 milions $ en bons emesos per les grans tecnològiques el 2026"
+   ],
+   "conclusio": "Les cotitzacions de la IA es mouen entre dues forces oposades -beneficis a l'alça i cost de finançament també a l'alça- i Rallo recomana prudència davant la volatilitat i el risc de finançament circular del sector.",
+   "temes": [
+    "borsa",
+    "intel·ligència artificial",
+    "nvidia",
+    "tipus d'interès",
+    "deute",
+    "nasdaq"
+   ],
+   "lot": "2026-11-26"
+  },
+  {
+   "id": "nXRPJcBSxNk",
+   "titol": "¿Cómo gobernarán PP y Vox? Las claves de su programa económico",
+   "data": "2026-11-25T20:05:03+00:00",
+   "canal": "rallo",
+   "durada": 1393,
+   "idioma": "es",
+   "resum": "Rallo compara els programes electorals de PP i Vox davant un probable govern de coalició després del 29 de novembre, i n'extreu els punts en comú en fiscalitat, habitatge, desregulació i pensions per inferir quina política econòmica podria seguir el proper govern.",
+   "punts": [
+    {
+     "text": "L'escenari més probable després de les eleccions del 29 de novembre és un govern de coalició PP-Vox; el programa del PP té 249 mesures i el de Vox 115, amb coincidències i diferències d'intensitat.",
+     "t": 0
+    },
+    {
+     "text": "En IRPF coincideixen a voler-lo rebaixar amb accent familiar: el PP promet deflactar la tarifa i pujar mínims personals i familiars; Vox demana quatre punts menys de tipus per fill, però ja ha retirat del programa electoral la seva reforma radical de dos trams de 2025.",
+     "t": 121
+    },
+    {
+     "text": "En IVA no espera cap rebaixa permanent general, només un cert consens a reduir-lo en la compra de primer habitatge (el PP del 10% al 4%, Vox fins al 0%).",
+     "t": 306
+    },
+    {
+     "text": "Per als autònoms, tots dos coincideixen a proposar quota zero per a qui no arribi al salari mínim i exempció d'IVA per als petits autònoms.",
+     "t": 398
+    },
+    {
+     "text": "En habitatge coincideixen a derogar la Llei d'Habitatge i el 'Decret Mari Carmen', fer una nova llei de sòl (el PP vol construir un milió d'habitatges) i agilitzar el desnonament d'ocupes (48 hores el PP, 24 hores Vox).",
+     "t": 583
+    },
+    {
+     "text": "En desregulació els dos partits comparteixen la regla de derogar tres normes per cada nova que s'aprovi, més declaració responsable i silenci administratiu positiu; Vox vol anar més lluny i no descarta un ministeri de desregulació.",
+     "t": 706
+    },
+    {
+     "text": "En pensions la coincidència és total: tots dos les revaloritzaran amb l'IPC sense tocar el sistema, cosa que Rallo veu difícil de compaginar amb la baixada d'impostos i l'augment de despesa en defensa que també prometen.",
+     "t": 1195
+    }
+   ],
+   "dades": [
+    "249 mesures al programa del PP",
+    "115 mesures al programa de Vox",
+    "IVA de l'habitatge: PP al 4%, Vox al 0%",
+    "Regla de derogar 3 normes per cada nova aprovada"
+   ],
+   "conclusio": "Rallo valora positivament la desregulació, la liberalització del sòl i l'alleugeriment de l'IRPF, però avisa que no tocar les pensions farà molt difícil complir alhora la baixada d'impostos i l'augment de despesa prevista en altres partides: probablement seran les rebaixes fiscals les que acabin caient.",
+   "temes": [
+    "eleccions",
+    "pp",
+    "vox",
+    "fiscalitat",
+    "habitatge",
+    "pensions",
+    "desregulació"
+   ],
+   "lot": "2026-11-26"
+  },
+  {
+   "id": "fmIxg9d4ZZ0",
+   "titol": "Algo no cuadra con la IA y el empleo: quienes anuncian una crisis del trabajo están haciendo esto",
+   "data": "2026-11-25T19:09:12+00:00",
+   "canal": "vidal",
+   "durada": 1225,
+   "idioma": "es",
+   "resum": "Mentre els fundadors de les grans empreses d'IA avisen que l'automatització deixarà molta gent sense feina, aquestes mateixes empreses contracten i paguen sous rècord. Marc Vidal explica que no és una contradicció sinó que s'està obrint una bretxa entre qui sap dirigir la IA i qui hi competeix.",
+   "punts": [
+    {
+     "text": "Un perfil del Wall Street Journal revela missatges antics de Dario Amodei (Anthropic), de quan treballava a OpenAI, suggerint que els videojocs immersius podrien servir per calmar el malestar social de la gent que es quedi sense feina per la IA.",
+     "t": 0
+    },
+    {
+     "text": "Amodei va dir a Axios i CNN que la IA podria eliminar la meitat dels llocs d'entrada a oficines i portar l'atur al 10-20% als EUA en uns 5 anys; Elon Musk assegura que l'economia serà 10 vegades més gran en una dècada i que els diners deixaran d'importar.",
+     "t": 156
+    },
+    {
+     "text": "Les comptes d'OpenAI al Regne Unit (Companies House) mostren una despesa de personal de 258 milions de lliures el 2025 per 110 empleats de mitjana: 2,3 milions de lliures per cap (794.000 en sou, la resta en accions), després d'haver doblat la plantilla respecte el 2024.",
+     "t": 310
+    },
+    {
+     "text": "Segons el fons a16z, el cost d'usar un model d'IA amb el mateix rendiment cau unes 10 vegades cada any (fins a 1.000 vegades en 3 anys): el que s'abarateix ara no és el càlcul, com amb les antigues 'computadores' humanes, sinó el raonament.",
+     "t": 432
+    },
+    {
+     "text": "El que continua sent escàs i per tant car és el que la màquina no pot posar: el criteri per triar quin problema atacar, la responsabilitat de signar, la confiança del client, la presència física i, segons Musk, l'energia i la matèria primera.",
+     "t": 525
+    },
+    {
+     "text": "Els oficis manuals (fontaners, electricistes, paletes) viuen el seu millor moment a Espanya: falten uns 25.000 fontaners i hi ha prop de 95.000 vacants a la construcció, amb sous per sobre de la mitjana, encara que a llarg termini hauran de competir amb robots humanoides i amb professionals expulsats de l'oficina.",
+     "t": 842
+    }
+   ],
+   "dades": [
+    "258 milions de £ de despesa de personal a OpenAI UK el 2025",
+    "2,3 milions de £ per empleat de mitjana",
+    "Previsió d'atur del 10-20% als EUA en 5 anys",
+    "25.000 fontaners que falten a Espanya",
+    "95.000 vacants al sector de la construcció"
+   ],
+   "conclusio": "La IA no treu la feina a la gent en general, sinó primer a qui no canvia la manera de treballar; mentrestant, les empreses que la fabriquen avisen del risc i alhora paguen sous milionaris a qui sap dirigir-la.",
+   "temes": [
+    "intel·ligència artificial",
+    "mercat laboral",
+    "openai",
+    "anthropic",
+    "oficis manuals",
+    "robots humanoides"
+   ],
+   "lot": "2026-11-26"
+  },
+  {
+   "id": "V51Ey4glACw",
+   "titol": "¿Merece la pena INVERTIR en INFFRAESTRUCTURA ENERGÉTICA?",
+   "data": "2026-11-25T17:00:34+00:00",
+   "canal": "pablogil",
+   "durada": 3774,
+   "idioma": "es",
+   "resum": "Pablo Gil entrevista Fernando Dávila, CEO i cofundador de Crowmie, sobre com funciona invertir en infraestructura energètica (fotovoltaica i emmagatzematge) mitjançant aquesta plataforma, un sector tradicionalment reservat a grans patrimonis i fons institucionals.",
+   "punts": [
+    {
+     "text": "Crowmie permet invertir en projectes d'infraestructura energètica amb tiquets des de 10.000 €, un accés que fins ara estava limitat a grans patrimonis i fons institucionals de desenes de milers de milions.",
+     "t": 156
+    },
+    {
+     "text": "Ofereixen dos models: fotovoltaica en cobertes (TIR d'entorn el 10-10,5%, amb retorns als inversors des del primer mes gràcies als acords amb la comercialitzadora) i emmagatzematge en bateries (TIR al voltant del 15%, però amb un any o any i mig d'espera i exposició al risc de mercat 'full merchant').",
+     "t": 839
+    },
+    {
+     "text": "L'inversor participa mitjançant un préstec participatiu sobre la societat (SPV) que és propietària de cada projecte, assimilat a equity: els interessos es calculen sempre sobre el 100% del capital invertit inicialment, encara que ja se n'hagi amortitzat una part.",
+     "t": 2308
+    },
+    {
+     "text": "El risc principal que assenyala Dávila és el regulatori (que un govern canviï les regles del joc); a nivell tècnic hi ha assegurança a tot risc i contracte de manteniment, i si falla la comercialitzadora, Crowmie té un any d'assegurança de caució i pot canviar d'operador.",
+     "t": 2535
+    },
+    {
+     "text": "No hi ha un mercat secundari real: Crowmie ofereix un tauler intern entre inversors (tipus Wallapop) i un fons propi de liquiditat, que fins ara ha mogut mig milió d'euros en operacions, amb un descompte d'un 2% sobre la valoració.",
+     "t": 2762
+    },
+    {
+     "text": "Des del seu primer projecte (gener de 2023) han repartit més de 2 milions d'euros als inversors i actualment en reparteixen 160.000 € cada mes; el primer projecte d'emmagatzematge entrarà en producció a l'abril de 2027 i hi afegirà uns 200.000 € mensuals més.",
+     "t": 2134
+    },
+    {
+     "text": "Recomana aquest producte com a complement, no substitut, de la cartera: per a inversors amb patrimoni ja consolidat (normalment per sobre de 250.000-500.000 €) que hi destinin només un 10-15%, buscant preservar capital i descorrelació de la borsa, no fer-se rics.",
+     "t": 3277
+    }
+   ],
+   "dades": [
+    "TIR fotovoltaica: ~10-10,5%",
+    "TIR emmagatzematge: ~15%",
+    "Tiquet mínim: 10.000 €",
+    "Més de 2 milions d'euros repartits des de 2023",
+    "160.000 €/mes repartits actualment"
+   ],
+   "conclusio": "Pablo Gil presenta la infraestructura energètica com un actiu real i descorrelacionat de la borsa que es pot afegir com a complement de cartera, però insisteix que cal entendre bé el projecte concret, els riscos (sobretot el regulatori) i les limitacions de liquiditat abans d'invertir-hi.",
+   "temes": [
+    "inversió",
+    "infraestructura energètica",
+    "fotovoltaica",
+    "emmagatzematge d'energia",
+    "crowmie",
+    "liquiditat"
+   ],
+   "lot": "2026-11-26"
+  },
+  {
    "id": "KjxK0AtsBvs",
    "titol": "Bitcoin. Sigue más débil que la bolsa. La demanda no tiene fuerza a pesar de los precios bajos.",
    "data": "2026-11-25T09:21:12+00:00",
@@ -11507,9 +11778,18 @@
     "Bitcoin: segons Bitcoin al día, Bitcoin es manté més feble que la borsa i altres actius, en fase de rebot fins possiblement el 15 de desembre, amb una demanda que no sembla prou forta per trencar a l'alça.",
     "Seguretat: Bitcoin al día alerta que Binance tanca activitat el 31 de desembre i recomana treure-hi els fons abans del 29 de novembre, i comenta un ciberatac recent a la xarxa de la CIA."
    ]
+  },
+  "2026-11-26": {
+   "titular": "La IA sacseja la borsa i el mercat laboral, mentre Rallo analitza el possible govern PP-Vox i Bitcoin busca estabilitzar-se",
+   "punts": [
+    "Intel·ligència artificial: Marc Vidal explica que la IA abarateix la feina intel·lectual mentre les empreses que l'alerten (OpenAI, Anthropic) paguen sous rècord als qui saben dirigir-la; Rallo, en paral·lel, mostra com la mateixa IA sacseja la borsa, amb beneficis a l'alça però cotitzacions a la baixa perquè puja el cost de finançament.",
+    "Eleccions a Espanya: Rallo detalla els punts en comú entre PP i Vox de cara a un possible govern de coalició després del 29 de novembre: rebaixa de l'IRPF amb accent familiar, derogació de la Llei d'Habitatge i desregulació, però cap reforma del sistema de pensions.",
+    "Bitcoin: segueix en rebot amb molta volatilitat i amb el context (inflació, tipus d'interès) en contra, amb els 66.532 dòlars com a objectiu abans del 15 de desembre.",
+    "Inversió: Pablo Gil entrevista el CEO de Crowmie sobre com invertir en infraestructura energètica (fotovoltaica i bateries) des de 10.000 euros."
+   ]
   }
  },
- "actualitzat": "2026-11-25T11:36:58.563Z",
+ "actualitzat": "2026-11-26T11:50:56.836Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
