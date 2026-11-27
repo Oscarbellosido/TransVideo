@@ -1,6 +1,168 @@
 {
  "videos": [
   {
+   "id": "XSHBVkOA_fA",
+   "titol": "Bitcoin. A pesar de seguir en el rebote, la debilidad con respecto a los índices y el oro es clara.",
+   "data": "2026-11-27T10:09:29+00:00",
+   "canal": "btcdia",
+   "durada": 978,
+   "idioma": "es",
+   "resum": "L'analista de Bitcoin al día repassa el mercat cripto del dia: Bitcoin continua rebotant però mostra una debilitat clara davant els índexs borsaris i l'or, que pugen molt més. Manté que el rebot pot continuar fins al 15 de desembre, però avisa que si Bitcoin no recupera força relativa abans d'aquesta data, tornarà a perillar la pèrdua dels mínims recents.",
+   "punts": [
+    {
+     "text": "Binance: recorda que Binance cessa la seva activitat a Espanya el 31 de desembre i que cal treure els actius abans del 29 de novembre per evitar comissions; ja no es poden fer transferències a bancs en euros des de Binance.",
+     "t": 5
+    },
+    {
+     "text": "Debilitat: Bitcoin puja avui però molt menys que la resta del mercat: mentre els futurs del S&P 500 i el Dow Jones i l'or pugen amb força, Bitcoin hauria de pujar molt més del que ho fa.",
+     "t": 66
+    },
+    {
+     "text": "Caiguda acumulada: des del mínim de la vela del dia 5, Bitcoin ha caigut un 27% i només ha rebotat un 12%, mentre el S&P 500 amb prou feines ha caigut des d'aquell nivell i ja ha rebotat un 6%.",
+     "t": 190
+    },
+    {
+     "text": "Rebot fins al 15 de desembre: preveu que el mercat segueixi rebotant fins aquella data, però avisa que si Bitcoin no mostra més fortalesa per llavors, tornarà a perillar de perdre els mínims del dia 21.",
+     "t": 253
+    },
+    {
+     "text": "Nivell clau: si Bitcoin supera una resistència del gràfic horari podria accelerar cap a la zona de 64.000-64.500 dòlars; per igualar la força relativa del S&P 500 necessitaria pujar un 22%, cosa que veu «pràcticament impossible» a curt termini.",
+     "t": 622
+    },
+    {
+     "text": "Context macro: hi ha rumors, encara sense confirmar, de que la intel·ligència artificial podria posar en risc la criptografia, i per davant hi ha una pujada de tipus d'interès al desembre amb dades d'inflació dolentes pel preu del petroli.",
+     "t": 560
+    },
+    {
+     "text": "Altcoins: XRP puja un 1,92% a la resistència dels 1.580, Solana trenca una resistència a la baixa, i Zas recupera part de la forta caiguda d'ahir; avisa que aquest tipus de recuperacions sobtades solen ser «enverinades» per atreure compradors abans de tornar a caure.",
+     "t": 777
+    }
+   ],
+   "dades": [
+    "Bitcoin a 61.621 dòlars en tancar el dia",
+    "Caiguda del 27% des del dia 5, rebot de només el 12%",
+    "Objectiu de recuperació: zona dels 71.000-74.000 dòlars abans del 15 de desembre"
+   ],
+   "conclusio": "Recomana vigilar si Bitcoin trenca la resistència del gràfic horari aquesta tarda, ja que necessita guanyar força relativa abans del 15 de desembre per no quedar en una posició molt feble quan el mercat torni a corregir.",
+   "temes": [
+    "bitcoin",
+    "mercat cripto",
+    "binance",
+    "análisi tècnica",
+    "altcoins"
+   ],
+   "lot": "2026-11-27"
+  },
+  {
+   "id": "ILR7to2hTeo",
+   "titol": "«Y usted calladita»: Feijóo no mandó callar a Colau (y la izquierda lo sabe)",
+   "data": "2026-11-27T07:36:31+00:00",
+   "canal": "rallo",
+   "durada": 1130,
+   "idioma": "es",
+   "resum": "Juan Ramón Rallo analitza el debat a quatre candidats a la presidència del govern espanyol i denuncia que la frase «y usted calladita» de Feijóo a Ada Colau s'està difonent, retallada i fora de context, com si fos una ordre masclista de callar-la. Argumenta que es tracta d'una operació de postveritat coordinada per polítics i periodistes d'esquerres per amagar que Feijóo li retreia la seva complicitat amb la gestió de Pedro Sánchez durant la Dana.",
+   "punts": [
+    {
+     "text": "Debat: en el debat a quatre candidats (PP, PSOE, Sumar/Frente Amplio i Vox) ha destacat la frase de Feijóo a Ada Colau «y usted calladita», que s'ha interpretat com una ordre de callar-la.",
+     "t": 0
+    },
+    {
+     "text": "Resultat: a diferència del cara a cara Sánchez-Feijóo, en el debat a quatre cap bloc reconeix haver perdut; cada bloc ideològic creu que ha guanyat.",
+     "t": 121
+    },
+    {
+     "text": "Favorable a l'esquerra: Rallo considera el debat lleugerament favorable al bloc d'esquerres perquè han sobreviscut sense enfonsar-se després de 8 anys de mala gestió i perquè Ada Colau ha destacat dins del seu propi bloc.",
+     "t": 151
+    },
+    {
+     "text": "Context de la frase: Feijóo retreu a Colau que es quedés «calladita» davant la negligència de Pedro Sánchez durant la Dana, mentre ella critica el president de la Generalitat Mazón pel mateix tipus de gestió.",
+     "t": 367
+    },
+    {
+     "text": "Difusió del bulo: el Frente Amplio, el PSOE i periodistes com Mónica García, Javier Padilla, Óscar Puente o Claudi Pérez retallen el clip per donar a entendre que Feijóo va ordenar callar a Colau.",
+     "t": 460
+    },
+    {
+     "text": "Postveritat: Rallo defineix la postveritat com la distorsió deliberada dels fets per prioritzar emocions i creences per sobre de la realitat, i acusa l'esquerra d'abraçar-la mentre l'acusa als altres.",
+     "t": 829
+    },
+    {
+     "text": "Periodisme militant: conclou que l'esquerra no defensa la veritat sinó el control de la informació, fent un periodisme al servei del poder i no dels fets.",
+     "t": 983
+    }
+   ],
+   "dades": [
+    "Més de 230 víctimes mortals de la Dana, segons Feijóo",
+    "8 anys de govern de Pedro Sánchez",
+    "Eleccions generals el 29 de novembre"
+   ],
+   "conclusio": "Rallo conclou que la campanya de retallar i difondre la frase fora de context demostra que polítics i periodistes d'esquerres prioritzen el relat sobre els fets, i adverteix que aquest mateix mecanisme de postveritat es pot aplicar a qüestions que els ciutadans no poden verificar directament.",
+   "temes": [
+    "política espanyola",
+    "debat electoral",
+    "postveritat",
+    "mitjans de comunicació",
+    "ada colau",
+    "feijóo"
+   ],
+   "lot": "2026-11-27"
+  },
+  {
+   "id": "5Y48QGsk3xE",
+   "titol": "Algo grave está pasando con el campo: récord de producción y cada año menos gente para trabajarlo",
+   "data": "2026-11-26T19:00:33+00:00",
+   "canal": "vidal",
+   "durada": 1105,
+   "idioma": "es",
+   "resum": "Marc Vidal explica que el camp espanyol bat rècords de producció i renda però es queda sense relleu generacional: milers de jubilacions previstes i cada vegada menys joves al sector, mentre els fons d'inversió concentren terra. Denuncia que l'agricultor és l'únic baule de la cadena que no pot repercutir els seus costos i reclama mesures ja proposades per les organitzacions agràries per evitar que Espanya perdi sobirania alimentària.",
+   "punts": [
+    {
+     "text": "Jubilacions: COAG calcula que 43.000 agricultors i ramaders professionals es jubilaran a Espanya fins a l'octubre de 2030 (uns 10.800 cada any), mentre el camp acaba de tancar l'any de més producció de la seva història (+12,9%).",
+     "t": 0
+    },
+    {
+     "text": "Renda agrària: la renda agrària de 2025 va arribar a 41.262 milions d'euros (+13%) i la producció a 75.676 milions, però les explotacions van passar de 900.000 el 2020 a 784.000 el 2023.",
+     "t": 120
+    },
+    {
+     "text": "Concentració: un 6,6% de grans empreses agràries concentra el 42% del valor produït i més de 900 fons d'inversió tenen terres valorades en més de 100.000 milions d'euros; només el 19,8% dels afiliats agraris té menys de 40 anys.",
+     "t": 153
+    },
+    {
+     "text": "Marges: l'índex IPOD mostra que el preu es multiplica per cinc o sis entre la finca i la botiga: la patata passa de 0,29 € a 1,91 €/kg i la vedella de primera de 7,51 € a 23,57 €/kg.",
+     "t": 306
+    },
+    {
+     "text": "Costos: els fertilitzants han pujat un 74% i el gasoil agrícola un 68%, mentre el supermercat pot repercutir els costos a l'etiqueta i l'agricultor no.",
+     "t": 367
+    },
+    {
+     "text": "PAC: ASAJA, amb estimacions de Farm Europe, avisa d'una possible pèrdua de renda de 72 €/hectàrea a Espanya amb la futura PAC; COAG demana reservar almenys un 10% per a joves.",
+     "t": 580
+    },
+    {
+     "text": "Mercosur: les importacions de mel des de països del Mercosur gairebé es van duplicar (+94%) en els tres primers mesos d'aplicació provisional de l'acord.",
+     "t": 673
+    }
+   ],
+   "dades": [
+    "43.000 jubilacions previstes fins 2030",
+    "Renda agrària 2025: 41.262 M€ (producció +12,9%)",
+    "Patata: de 0,29€ a 1,91€/kg del camp a la botiga",
+    "Fertilitzants +74%, gasoil agrícola +68%"
+   ],
+   "conclusio": "Vidal reclama mesures ja escrites per les organitzacions agràries (10% de la PAC per a joves, avantatges fiscals, menys paperassa i que els fons sense vincle amb el territori no cobrin ajudes) per evitar que Espanya acabi depenent de l'exterior per alimentar-se, com li va passar al Regne Unit el 1939.",
+   "temes": [
+    "agricultura",
+    "pac",
+    "inflació alimentària",
+    "mercosur",
+    "espanya buidada",
+    "sobirania alimentària"
+   ],
+   "lot": "2026-11-27"
+  },
+  {
    "id": "BIJo80BtYik",
    "titol": "Bitcoin. Continua el rebote con volatilidad, pero seguimos con viento en contra en todos los frentes",
    "data": "2026-11-26T09:52:35+00:00",
@@ -11787,9 +11949,18 @@
     "Bitcoin: segueix en rebot amb molta volatilitat i amb el context (inflació, tipus d'interès) en contra, amb els 66.532 dòlars com a objectiu abans del 15 de desembre.",
     "Inversió: Pablo Gil entrevista el CEO de Crowmie sobre com invertir en infraestructura energètica (fotovoltaica i bateries) des de 10.000 euros."
    ]
+  },
+  "2026-11-27": {
+   "titular": "Rallo analitza un debat electoral espanyol marcat per la postveritat, Marc Vidal alerta del relleu generacional al camp i Bitcoin al día constata la feblesa del bitcoin davant borses i or.",
+   "punts": [
+    "Política espanyola: Rallo denuncia que polítics i periodistes d'esquerres difonen, retallada i fora de context, la frase de Feijóo «y usted calladita» a Ada Colau, i hi veu un exemple de postveritat.",
+    "Agricultura: Marc Vidal explica que el camp espanyol bat rècords de producció i renda però es queda sense relleu generacional, amb 43.000 jubilacions previstes fins al 2030 i cada cop més terra en mans de fons d'inversió.",
+    "Mercats: Bitcoin al día constata que el bitcoin rebota però amb molta menys força que els índexs borsaris i l'or, i avisa que si no recupera terreny abans del 15 de desembre tornarà a perillar la pèrdua dels mínims recents.",
+    "Binance: recorda que cal treure els actius de Binance abans del 29 de novembre, ja que l'exchange cessa l'activitat a Espanya el 31 de desembre i començarà a cobrar comissions."
+   ]
   }
  },
- "actualitzat": "2026-11-26T11:50:56.836Z",
+ "actualitzat": "2026-11-27T12:00:30.804Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
