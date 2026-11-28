@@ -1,6 +1,121 @@
 {
  "videos": [
   {
+   "id": "0uTNRxC7Uj4",
+   "titol": "Bitcoin. El mal comportamiento se acentuó en la tarde de ayer. ¿Cambiaremos con el inicio de mes?",
+   "data": "2026-11-28T10:11:26+00:00",
+   "canal": "btcdia",
+   "durada": 1033,
+   "idioma": "es",
+   "resum": "Bitcoin segueix molt feble i acumula vuit setmanes seguides en negatiu, sense seguir els rebots de les borses. L'autor repassa els nivells tècnics clau i recorda el tancament de Binance a Espanya.",
+   "punts": [
+    {
+     "text": "Binance deixa d'operar a Espanya el 31 de desembre: cal treure els actius abans de demà, 29 de novembre, o començaran a cobrar comissions. Ja no es pot retirar en euros per transferència des del 23 de novembre; només queda convertir les monedes a USDC i passar-les a una altra cadena.",
+     "t": 5
+    },
+    {
+     "text": "Ahir a la tarda Bitcoin es va desplomar 2.000 dòlars en 15 minuts mentre l'SP500 recuperava tot el que havia perdut a l'obertura; Bitcoin no va recuperar aquesta caiguda i va tancar en negatiu.",
+     "t": 67
+    },
+    {
+     "text": "Cal superar una línia de resistència al gràfic horari perquè comenci un rebot seriós a mig termini; l'autor manté la previsió d'una pujada fins al dia 15 de desembre i una nova correcció després.",
+     "t": 191
+    },
+    {
+     "text": "En el gràfic setmanal, serà la vuitena setmana consecutiva en negatiu si no es tanca per sobre de 61.271 dòlars (obertura de la setmana), cosa que veu complicada.",
+     "t": 316
+    },
+    {
+     "text": "MicroStrategy sortirà de l'índex MSCI el 30 de novembre. L'autor creu que no hauria d'afectar Bitcoin: l'empresa ja té uns 850.000 bitcoins, pràcticament tota l'oferta nova que quedava per minar, i ja ha fet la seva feina de compra.",
+     "t": 561
+    },
+    {
+     "text": "Bitcoin cotitza a 59.580 dòlars, més d'un any després de marcar màxims als 126.000 dòlars (octubre de 2025), mentre l'SP500 només és un 7% per sota dels seus propis màxims: una divergència que no té precedents en la història de Bitcoin.",
+     "t": 977
+    },
+    {
+     "text": "La narrativa de Bitcoin s'ha debilitat perquè el diner institucional s'ha desviat cap a la intel·ligència artificial; els miners estan venent els seus bitcoins per invertir-los en IA, i només MicroStrategy, Metaplanet i Stripe segueixen comprant fort.",
+     "t": 927
+    }
+   ],
+   "dades": [
+    "-2.000 $ en 15 minuts",
+    "Tancament d'ahir: 59.923 $",
+    "Obertura setmanal: 61.271 $",
+    "MicroStrategy: ~850.000 BTC",
+    "Màxim octubre 2025: 126.000 $",
+    "Preu actual: 59.580 $",
+    "SP500 a un 7% dels màxims"
+   ],
+   "conclusio": "L'autor recomana vigilar si Bitcoin supera la línia de resistència horària i com es comporta a partir del dia 30, quan MicroStrategy surti del MSCI, per saber si el rebot cap al dia 15 de desembre arriba o si la feblesa continua.",
+   "temes": [
+    "bitcoin",
+    "binance",
+    "microstrategy",
+    "anàlisi tècnica",
+    "criptomonedes",
+    "mercats"
+   ],
+   "lot": "2026-11-28"
+  },
+  {
+   "id": "7t3zcw6shc8",
+   "titol": "¿Cuáles son las principales propuestas de los partidos políticos de cara al 29-N?",
+   "data": "2026-11-27T14:09:08+00:00",
+   "canal": "rallo",
+   "durada": 3772,
+   "idioma": "es",
+   "resum": "Rallo entrevista Pau Vila, de l'Institut Ostrom, sobre com s'alineen els programes dels partits amb un decàleg liberal de cara a les eleccions del 29 de novembre. Repassen habitatge, treball, fiscalitat, pensions, energia i bona administració, amb un sistema de semàfors per partit.",
+   "punts": [
+    {
+     "text": "Critiquen el debat a quatre: cada partit demana el vot per evitar que guanyi l'altre, sense explicar gaire per què les seves pròpies propostes són millors; entre PP i PSOE la distància real de programa és petita malgrat les acusacions mútues.",
+     "t": 121
+    },
+    {
+     "text": "Habitatge: proposen transicionar l'ITP (impost de transmissions) cap a un gravamen del valor del sòl, perquè l'ITP penalitza la mobilitat i no la construcció; també silenci administratiu positiu, cessió del dret de superfície amb la SAREB (model «Casa 47») i una assegurança d'impagament a l'estil francès Visale. Semàfors: Democràcia 21 és el més alineat, Junts i SALF igualats per davant de PP, UPN i Vox, i el PSOE amb un sol punt verd.",
+     "t": 797
+    },
+    {
+     "text": "Treball i formació: proposen contracte únic, «motxilla austríaca» i cotització d'atur segons la rotació laboral; SALF és l'únic partit que inclou aquest paquet sencer. També avaluació externa dels centres educatius i un mapa públic d'inserció laboral per titulació universitària.",
+     "t": 1800
+    },
+    {
+     "text": "Fiscalitat i empreses: proposen que l'impost de societats només graví els beneficis distribuïts, no els reinvertits (model estonià), per no obligar les empreses a endeutar-se per invertir; també deflactació de la renda i supressió de l'impost de patrimoni, que a Catalunya consideren especialment gravós.",
+     "t": 2523
+    },
+    {
+     "text": "Pensions: proposen transicionar cap a comptes nocionals d'estalvi-inversió per a les noves generacions de contribuents. SALF sorprèn amb dos semàfors verds (deflactació i patrimoni) que cap altre partit analitzat té.",
+     "t": 2676
+    },
+    {
+     "text": "Bona administració i energia: proposen professionalitzar l'alta funció pública catalana (uns 780 càrrecs que roten a cada canvi de govern), avaluació prèvia i posterior de les normes, caducitat de lleis no aplicades i auditoria dels plans de govern. En energia, demanen revisar el calendari de tancament nuclear i denuncien que Catalunya, pionera històrica en eòlica, inverteix molt poc en renovables per l'excés de judicialització dels projectes.",
+     "t": 2946
+    },
+    {
+     "text": "Resultat global del rànquing: Democràcia 21, PP i UPN encapçalen l'alineació amb el decàleg liberal, seguits de Junts; SALF queda notablement per darrere i Vox sorprèn per quedar baix malgrat el seu discurs. Vila insisteix que els semàfors no equivalen a una recomanació de vot.",
+     "t": 3415
+    }
+   ],
+   "dades": [
+    "ITP: 0,8% del PIB",
+    "Cada punt extra d'ITP: -6% a -14% de compravendes",
+    "Gravar el sòl en lloc de l'ITP: construir un 5% més barat",
+    "~780 càrrecs roten a l'alta funció pública catalana a cada canvi de govern",
+    "Planta fotovoltaica pròpia: 9 anys de tràmits i 9 mesos de construcció"
+   ],
+   "conclusio": "L'Institut Ostrom defensa que els semàfors no indiquen quin partit és millor ni a qui votar, sinó només en quina mesura cada programa s'alinea amb un decàleg liberal fixat per endavant; cada votant ha de ponderar quins punts li importen més.",
+   "temes": [
+    "eleccions",
+    "catalunya",
+    "habitatge",
+    "fiscalitat",
+    "pensions",
+    "energia",
+    "institut ostrom"
+   ],
+   "lot": "2026-11-28"
+  },
+  {
    "id": "XSHBVkOA_fA",
    "titol": "Bitcoin. A pesar de seguir en el rebote, la debilidad con respecto a los índices y el oro es clara.",
    "data": "2026-11-27T10:09:29+00:00",
@@ -11958,9 +12073,16 @@
     "Mercats: Bitcoin al día constata que el bitcoin rebota però amb molta menys força que els índexs borsaris i l'or, i avisa que si no recupera terreny abans del 15 de desembre tornarà a perillar la pèrdua dels mínims recents.",
     "Binance: recorda que cal treure els actius de Binance abans del 29 de novembre, ja que l'exchange cessa l'activitat a Espanya el 31 de desembre i començarà a cobrar comissions."
    ]
+  },
+  "2026-11-28": {
+   "titular": "Rallo debat els programes electorals del 29-N amb l'Institut Ostrom mentre Bitcoin encadena vuit setmanes de caigudes",
+   "punts": [
+    "Eleccions.: Juan Ramón Rallo entrevista Pau Vila, de l'Institut Ostrom, que avalua els programes electorals de cara al 29-N amb un decàleg liberal: destaquen les propostes d'habitatge (gravar el sòl en lloc de l'ITP), fiscalitat (impost de societats sobre beneficis distribuïts, fi de l'impost de patrimoni) i pensions (comptes nocionals), amb Democràcia 21, PP i UPN com els més alineats.",
+    "Bitcoin.: Bitcoin al día constata que Bitcoin segueix molt feble, camí de la vuitena setmana consecutiva en negatiu i sense seguir els rebots de les borses, mentre recorda que cal treure els fons de Binance Espanya abans de demà, 29 de novembre."
+   ]
   }
  },
- "actualitzat": "2026-11-27T12:00:30.804Z",
+ "actualitzat": "2026-11-28T11:46:44.033Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
