@@ -1,6 +1,186 @@
 {
  "videos": [
   {
+   "id": "yG22RHCuHmE",
+   "titol": "Javier Ruiz (La Séptima) miente sobre Milei para meter miedo con PP y Vox",
+   "data": "2026-11-29T11:00:03+00:00",
+   "canal": "rallo",
+   "durada": 2162,
+   "idioma": "es",
+   "resum": "Rallo rebat punt per punt un vídeo del periodista Javier Ruiz a La Séptima sobre l'economia argentina de Javier Milei, al qual acusa de manipular sistemàticament les dades per generar por electoral davant PP i Vox. Repassa l'evolució real del PIB, l'ocupació, els salaris, les pensions i la pobresa a l'Argentina per mostrar que gairebé cap de les xifres de Ruiz es correspon amb les estadístiques oficials.",
+   "punts": [
+    {
+     "text": "Argentina ha entrat en la seva novena recessió des de 2008; no és cap novetat causada per Milei, i el nivell d'activitat econòmica continua per sobre del del 2023 peronista.",
+     "t": 92
+    },
+    {
+     "text": "Ruiz atribueix a Milei la recessió del 2023 (any en què només va governar 21 dies) i calcula el decreixement del 2026 comparant només setembre amb el mateix mes de l'any anterior, en lloc d'usar les dades oficials o les previsions, que apunten a un creixement anual d'entre el 0,7% i el 2,2%.",
+     "t": 372
+    },
+    {
+     "text": "El consum privat no ha caigut amb Milei, sinó que s'ha mantingut per sobre dels nivells del 2023; el problema de fons és la manca d'inversió, per la política monetària restrictiva i la incertesa davant un possible retorn del peronisme.",
+     "t": 593
+    },
+    {
+     "text": "La reforma laboral de Milei va entrar en vigor el 6 de març de 2026, així que no pot explicar caigudes anteriors d'empreses i ocupació, i a més equival al règim laboral espanyol, no a una desregulació radical.",
+     "t": 778
+    },
+    {
+     "text": "La reducció del nombre d'empreses es deu en bona part a la llei de bases del 2024, que permet contractar fins a tres treballadors sense constituir empresa; l'ocupació total (formal més informal) ha pujat en gairebé 300.000 persones.",
+     "t": 1028
+    },
+    {
+     "text": "Els salaris reals del sector privat registrat han caigut només un 2,3% (no un 20% com diu Ruiz) i els del sector privat no registrat han pujat un 36% segons les dades oficials.",
+     "t": 1245
+    },
+    {
+     "text": "La pensió mitjana és només un 1,5% inferior a la de l'últim trimestre peronista, no un 30% inferior com afirma Ruiz, que confon això amb la caiguda puntual d'un sol mes del 2024.",
+     "t": 1460
+    },
+    {
+     "text": "El salari mínim cobreix el 162% de la cistella alimentària d'un adult i el 73% de la cistella bàsica total d'una persona, molt per sobre del 23-25% que suggereix Ruiz en confondre-ho amb la cistella d'una família de quatre.",
+     "t": 1864
+    },
+    {
+     "text": "La pobresa a l'Argentina ha baixat del 41,7% de l'últim semestre peronista al 32% actual, malgrat la pujada puntual causada per la devaluació necessària per corregir la bretxa canviària que va deixar el peronisme.",
+     "t": 1957
+    }
+   ],
+   "dades": [
+    "Novena recessió a l'Argentina des de 2008",
+    "Creixement previst del PIB del 2026: entre el 0,7% i el 2,2%, segons les dades oficials",
+    "Salaris reals del sector privat registrat: -2,3% (no -20% com diu Ruiz)",
+    "Pensió mitjana: -1,5% respecte al peronisme (no -30%)",
+    "Pobresa: del 41,7% peronista al 32% actual"
+   ],
+   "conclusio": "Rallo conclou que l'anàlisi de Javier Ruiz no és periodisme econòmic rigorós sinó un exercici de manipulació de dades amb finalitat propagandística per generar por electoral davant PP i Vox, ja que gairebé cap de les xifres que presenta es correspon amb les dades oficials.",
+   "temes": [
+    "argentina",
+    "javier milei",
+    "economia",
+    "desinformació",
+    "política espanyola",
+    "mercat laboral"
+   ],
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "v6YWeKL71Ss",
+   "titol": "Bitcoin. En menos de 5 minutos baja 900 $. Los próximos 3 días son claves para confirmar un rebote.",
+   "data": "2026-11-29T09:32:30+00:00",
+   "canal": "btcdia",
+   "durada": 1197,
+   "idioma": "es",
+   "resum": "El canal analitza una nova caiguda sobtada de bitcoin, que ha perdut prop de 1.000 $ en només 5 minuts fins als 58.910 $, dins d'una setmana que podria tancar amb vuit setmanes consecutives en negatiu. Els pròxims tres dies (tancament setmanal, tancament de mes i inici de desembre) es presenten com a claus per saber si hi haurà un rebot fins al 15 de desembre o si la caiguda s'accentua per manca de suports propers.",
+   "punts": [
+    {
+     "text": "Bitcoin encadena una nova caiguda del 1,08%, amb un desplom sobtat d'uns 1.000 $ en només 5 minuts, fins als 58.910-59.310 $, senyal de feblesa i absència de demanda en aquesta zona.",
+     "t": 5
+    },
+    {
+     "text": "Els tres pròxims dies són claus: avui tanca la setmana (possiblement la vuitena setmanal consecutiva en negatiu), demà tanca el mes de novembre i dimarts comença desembre.",
+     "t": 71
+    },
+    {
+     "text": "Bitcoin cotitza per sota dels 60.000 $, molt lluny dels màxims anteriors, que l'autor veu molt difícil de superar en els pròxims tres anys; no és bitcoin el que ha canviat, sinó la percepció dels inversors sobre el seu potencial.",
+     "t": 526
+    },
+    {
+     "text": "En el gràfic setmanal, la ratxa actual de setmanes baixistes seguides no es veia des del tram entre el 22 de març i el 23 de maig de 2022.",
+     "t": 804
+    },
+    {
+     "text": "És imperatiu no perdre una línia clau en el gràfic mensual: si se supera a la baixa, no hi ha suports propers i la caiguda podria accelerar-se fins a zones de 40.000-45.000 $.",
+     "t": 964
+    },
+    {
+     "text": "Escenari positiu: si els pròxims dies tanquen bé, espera un rebot fins a la zona de 66.500-68.000 $ de cara al 15 de desembre, sense que això impliqui un canvi de tendència principal.",
+     "t": 1138
+    },
+    {
+     "text": "Entre les altcoins, Cardano, Ethereum, XRP i ZKsync cauen i perden suports o resistències clau, mentre BGB, BNB i Tron aguanten millor.",
+     "t": 976
+    },
+    {
+     "text": "Per a l'any vinent, l'objectiu realista en l'escenari positiu seria arribar a 80.000-85.000 $, sempre que s'aguanti la línia clau del gràfic mensual fins febrer.",
+     "t": 623
+    }
+   ],
+   "dades": [
+    "Bitcoin cau fins als 58.910 $",
+    "Possible vuitena setmana consecutiva en negatiu, ratxa no vista des de març-maig de 2022",
+    "Objectiu de rebot: 66.500-68.000 $ de cara al 15 de desembre",
+    "Previsió per l'any vinent en l'escenari positiu: 80.000-85.000 $"
+   ],
+   "conclusio": "L'autor recomana prudència: cal esperar com es comporten els tres pròxims dies i no perdre la línia clau del gràfic mensual abans de febrer per mantenir opcions de recuperació; si es perd aquest nivell, la caiguda podria agreujar-se molt per manca de suports.",
+   "temes": [
+    "bitcoin",
+    "criptomonedes",
+    "anàlisi tècnica",
+    "mercats",
+    "altcoins"
+   ],
+   "lot": "2026-11-29"
+  },
+  {
+   "id": "BgrvzMcs3h4",
+   "titol": "La IA está dando un salto histórico: ¿podremos controlarla?",
+   "data": "2026-11-28T18:00:56+00:00",
+   "canal": "rallo",
+   "durada": 1186,
+   "idioma": "es",
+   "resum": "Rallo explica que la IA (Claude i altres models) ha ajudat a demostrar la hipòtesi de Riemann i altres problemes matemàtics oberts des de fa dècades, un salt que mostra una acceleració del coneixement científic. Avisa que aquesta acceleració avança més ràpid que la capacitat humana d'entendre-la i d'adaptar les institucions, i repassa les advertències de diversos experts sobre el risc de perdre el control d'una possible superintel·ligència.",
+   "punts": [
+    {
+     "text": "La hipòtesi de Riemann, oberta des de 1859, hauria quedat demostrada per complet amb l'ajuda de Claude: un matemàtic d'Anthropic en va publicar la prova.",
+     "t": 60
+    },
+    {
+     "text": "La demostració es va escriure en Lean (17 milions de línies en més de 175.000 arxius) i la comunitat Lean la va certificar; després han aparegut versions reduïdes (unes 76.000 línies) i una guia de 265 pàgines de la Universitat de Waterloo.",
+     "t": 121
+    },
+    {
+     "text": "Cap humà no ha llegit la demostració completa, que superaria les 250.000 pàgines: sabem que el teorema és cert però no del tot per què, segons l'expert en verificació formal Kevin Buzzard.",
+     "t": 212
+    },
+    {
+     "text": "En els últims tres mesos també s'han resolt altres problemes matemàtics centenaris: Navier-Stokes (OpenAI, 8 de setembre), la conjectura de Valiant (Anthropic i OpenAI, 23 de novembre) i la velocitat màxima de multiplicació de matrius (OpenAI, 24 de novembre).",
+     "t": 276
+    },
+    {
+     "text": "Rallo alerta que el coneixement avança més ràpid que la capacitat de les institucions humanes per adaptar-se, el que obre una bretxa de risc davant tecnologies potencialment molt perilloses i de baix cost.",
+     "t": 430
+    },
+    {
+     "text": "La possible automillora recursiva dels models d'IA podria accelerar encara més aquest procés, agreujant la bretxa entre coneixement i adaptació social.",
+     "t": 615
+    },
+    {
+     "text": "Paul Christiano dona un 33% de probabilitat a que hi hagi superintel·ligència en un any i un 10% al risc de que la IA arribi a controlar la societat en el mateix termini, i admet que no tenen un pla segur per evitar-ho.",
+     "t": 897
+    },
+    {
+     "text": "Elon Musk, Alexander Wang (Meta) i Nick Bostrom es pronuncien sobre l'arribada de la superintel·ligència: Bostrom recorda que retardar-la també té riscos, ja que cada dia moren 170.000 persones per malaltia o envelliment.",
+     "t": 803
+    }
+   ],
+   "dades": [
+    "33% de probabilitat de superintel·ligència en un any segons Christiano",
+    "10% de risc que la IA arribi a controlar la societat en un any",
+    "17 milions de línies de codi Lean en 175.000 arxius per a la demostració",
+    "170.000 persones moren cada dia per malaltia o envelliment (Bostrom)"
+   ],
+   "conclusio": "Rallo conclou que, sense negar els grans beneficis potencials de la superintel·ligència, cal ser conscients dels seus riscos per poder-nos-hi adaptar, perquè ni els experts en seguretat tenen avui un pla clar per mantenir-la sota control.",
+   "temes": [
+    "intel·ligència artificial",
+    "matemàtiques",
+    "hipòtesi de riemann",
+    "superintel·ligència",
+    "risc existencial"
+   ],
+   "lot": "2026-11-29"
+  },
+  {
    "id": "0uTNRxC7Uj4",
    "titol": "Bitcoin. El mal comportamiento se acentuó en la tarde de ayer. ¿Cambiaremos con el inicio de mes?",
    "data": "2026-11-28T10:11:26+00:00",
@@ -12080,9 +12260,17 @@
     "Eleccions.: Juan Ramón Rallo entrevista Pau Vila, de l'Institut Ostrom, que avalua els programes electorals de cara al 29-N amb un decàleg liberal: destaquen les propostes d'habitatge (gravar el sòl en lloc de l'ITP), fiscalitat (impost de societats sobre beneficis distribuïts, fi de l'impost de patrimoni) i pensions (comptes nocionals), amb Democràcia 21, PP i UPN com els més alineats.",
     "Bitcoin.: Bitcoin al día constata que Bitcoin segueix molt feble, camí de la vuitena setmana consecutiva en negatiu i sense seguir els rebots de les borses, mentre recorda que cal treure els fons de Binance Espanya abans de demà, 29 de novembre."
    ]
+  },
+  "2026-11-29": {
+   "titular": "Rallo desmunta les manipulacions sobre l'economia de Milei mentre bitcoin encadena una vuitena setmana de caigudes",
+   "punts": [
+    "Intel·ligència artificial. Rallo repassa com Claude i altres models han ajudat a demostrar la hipòtesi de Riemann i altres problemes matemàtics centenaris, i alerta que el coneixement avança més ràpid que la capacitat humana d'entendre'l i de regular-lo, amb experts com Paul Christiano reconeixent que no hi ha un pla segur per controlar una possible superintel·ligència.",
+    "Argentina. Rallo rebat punt per punt un vídeo de Javier Ruiz (La Séptima) que, segons ell, manipula sistemàticament les dades sobre PIB, ocupació, salaris, pensions i pobresa de l'Argentina de Milei per generar por electoral davant PP i Vox.",
+    "Bitcoin. El mercat encadena una possible vuitena setmana consecutiva de caigudes, amb bitcoin per sota dels 60.000 $ després d'un desplom sobtat; els pròxims tres dies (tancaments de setmana i mes) són claus per saber si hi haurà un rebot cap als 66.500-68.000 $ fins al 15 de desembre."
+   ]
   }
  },
- "actualitzat": "2026-11-28T11:46:44.033Z",
+ "actualitzat": "2026-11-29T11:48:49.390Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
@@ -12340,6 +12528,30 @@
     "El compliment de les condicions de Polymarket sobre l''esclat' de la bombolla de la IA abans del 31 de desembre de 2026, especialment Nvidia i el SOX (Rallo).",
     "Les eleccions espanyoles del 29 de novembre, després d'un debat que Rallo descriu com un possible 'final de cicle' per a Pedro Sánchez.",
     "El termini del 24 de desembre per implantar la identitat digital a la Unió Europea (Vidal)."
+   ]
+  },
+  "2026-11-29": {
+   "des_de": "2026-11-23",
+   "titular": "La setmana de les eleccions del 29-N, l'acceleració de la IA amb la hipòtesi de Riemann i la vuitena setmana consecutiva de caigudes de bitcoin",
+   "punts": [
+    "Eleccions del 29-N. Rallo hi ha dedicat diversos vídeos: les enquestes donen gairebé totes majoria absoluta clara a PP i Vox, repassa els seus programes econòmics (coincidències en IRPF, habitatge, pensions i desregulació), denuncia la polèmica del «y usted calladita» com un exemple de postveritat, i tanca la setmana desmuntant un vídeo de Javier Ruiz (La Séptima) que manipula dades de l'Argentina de Milei per generar por davant PP i Vox.",
+    "Intel·ligència artificial. Marc Vidal i Juan Ramón Rallo han cobert la demostració de la hipòtesi de Riemann amb ajuda de Claude: Vidal alerta que és una certesa matemàtica sense comprensió humana, i Rallo ho connecta amb l'acceleració general del coneixement i els avisos d'experts com Paul Christiano sobre el risc de perdre'n el control.",
+    "Borsa i IA. Rallo explica per què van caure les accions de la IA tot i créixer els beneficis (pujada del cost de finançament, no caiguda de resultats) i com la tornada de Jensen Huang a Nvidia va disparar el Nasdaq un 6,5%, mostrant la fragilitat d'un ecosistema concentrat en un sol node.",
+    "Bitcoin. Bitcoin al día ha repetit durant tota la setmana que l'actiu encadena una vuitena (i possiblement novena) setmana consecutiva en negatiu, per sota dels 60.000 $, mentre recordava el tancament de Binance a Espanya, França, Itàlia i Polònia el 29 de novembre.",
+    "Mercat laboral i economia real. Marc Vidal mostra la bretxa que s'obre entre qui sap dirigir la IA i qui hi competeix pel lloc de treball, i denuncia que el camp espanyol bat rècords de producció però es queda sense relleu generacional per manca de marges per als agricultors."
+   ],
+   "coincideixen": [
+    "Intel·ligència artificial. Vidal i Rallo coincideixen que l'acceleració del coneixement que ha permès demostrar la hipòtesi de Riemann avança més ràpid que la capacitat humana d'entendre-la i de regular-la institucionalment.",
+    "Bitcoin. Bitcoin al día repeteix cada dia que l'actiu és molt més feble que la borsa i l'or, i que cal retirar els fons de Binance abans del 29 de novembre."
+   ],
+   "discrepen": [
+    "To sobre la IA. Rallo posa l'accent en les oportunitats i els riscos institucionals a llarg termini de l'acceleració científica, mentre Vidal subratlla el cost energètic immediat i qui se'n beneficia (Anthropic) davant de qui en paga el preu (la indústria europea, amb l'electricitat cara)."
+   ],
+   "a_vigilar": [
+    "Bitcoin. Els tres dies després del 29 de novembre (tancament de setmana i de mes, inici de desembre) són claus per confirmar si hi haurà un rebot cap als 66.500-68.000 $ de cara al 15 de desembre, segons Bitcoin al día.",
+    "Eleccions. Resultat de les eleccions generals espanyoles del 29 de novembre, amb pràcticament totes les enquestes apuntant a majoria absoluta de PP i Vox, segons Rallo.",
+    "Borsa tecnològica. Com evolucioni el cost de finançament (bo dels EUA a 10 anys, prima de risc de les grans tecnològiques) determinarà si continua la volatilitat de les accions de la IA, segons Rallo.",
+    "Binance. Data límit del 29 de novembre per retirar fons de Binance a Espanya, Polònia, Itàlia i França sense comissions, abans del tancament definitiu el 31 de desembre."
    ]
   }
  }
