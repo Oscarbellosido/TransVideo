@@ -1,6 +1,229 @@
 {
  "videos": [
   {
+   "id": "Dt0MgcwI80Q",
+   "titol": "Bitcoin. Necesitamos comportarnos mejor que la bolsa para salir del suelo y de momento no es así.",
+   "data": "2026-11-30T09:29:33+00:00",
+   "canal": "btcdia",
+   "durada": 975,
+   "idioma": "es",
+   "resum": "L'autor explica que avui és un dia clau perquè tanca el mes i és l'últim dia de MicroStrategy a l'índex MSCI, i demana que Bitcoin tanqui avui i demà en positiu per iniciar un rebot. De moment Bitcoin es comporta pitjor que les borses i segueix en una zona de suport crítica sense suports propers per sota.",
+   "punts": [
+    {
+     "text": "Avui és l'últim dia de cotització de MicroStrategy a l'índex MSCI: creu que les vendes dels fons que repliquen l'índex ja estan descomptades i espera un rebot de l'acció en els propers dies.",
+     "t": 97
+    },
+    {
+     "text": "A mitjà termini la sortida de l'índex elimina demanda, però la considera poc rellevant: MicroStrategy ja ha acumulat 850.000 bitcoins i podria tornar a entrar a l'SP500 o SP100 més endavant.",
+     "t": 190
+    },
+    {
+     "text": "Calen tancaments en positiu avui i demà perquè el rebot cap als 66.500 tiri endavant; estan molt a prop dels mínims i en gràfic mensual al suport, la \"corda fluixa\".",
+     "t": 314
+    },
+    {
+     "text": "Vuitena setmana consecutiva en negatiu per a Bitcoin; en gràfic horari cal trencar una línia clau per escapar a l'alça, cosa que els últims rebots no han aconseguit.",
+     "t": 380
+    },
+    {
+     "text": "Altcoins amb comportament mixt: BGB i BNB consoliden bé la pujada, Ethereum intenta sortir del tram baixista, però Solana podria patir encara una correcció addicional abans de seguir pujant.",
+     "t": 561
+    },
+    {
+     "text": "Descarta els rumors de que la intel·ligència artificial pugui desxifrar la criptografia de Bitcoin, citant Adam Back: es parla de coses més senzilles i ja hi ha algorismes alternatius disponibles; creu que s'aprofita la por del mercat.",
+     "t": 685
+    },
+    {
+     "text": "Avisa que si es perd el nivell actual no hi ha suports propers, de manera que una caiguda posterior seria molt més difícil de recuperar; cal defensar aquesta zona per mantenir la possibilitat d'acostar-se als màxims en 3-4 anys.",
+     "t": 902
+    }
+   ],
+   "dades": [
+    "850.000 bitcoins acumulats per MicroStrategy",
+    "8 setmanes consecutives en negatiu",
+    "SP500 +0,57% (futur) vs Bitcoin -1,10%",
+    "Objectiu de rebot: zona dels 66.500"
+   ],
+   "conclusio": "L'autor insisteix en que Bitcoin ha de defensar el nivell actual i comportar-se millor que les borses els propers dies per iniciar un rebot, encara que no espera una recuperació forta en els propers anys si es perd aquesta zona.",
+   "temes": [
+    "bitcoin",
+    "microstrategy",
+    "mercats",
+    "altcoins",
+    "anàlisi tècnica",
+    "criptografia"
+   ],
+   "lot": "2026-11-30"
+  },
+  {
+   "id": "t9tG6zmz2QU",
+   "titol": "España entierra el sanchismo: ¿y ahora qué?",
+   "data": "2026-11-30T04:34:12+00:00",
+   "canal": "rallo",
+   "durada": 1202,
+   "idioma": "es",
+   "resum": "Rallo analitza la victòria històrica de la dreta espanyola, que per primer cop des de la democràcia supera el 50% dels vots amb participació rècord, i explica que l'esquerra no ha perdut vots en termes absoluts sinó per la mobilització extra de la dreta. Planteja els reptes que té ara el futur govern de PP i Vox.",
+   "punts": [
+    {
+     "text": "PP, Vox i Se acabó la fiesta superen per primer cop des de la democràcia el 50% dels vots, amb més de 14 milions de sufragis i la segona participació més alta de la història, desmentint la tesi de que l'alta participació afavoreix l'esquerra.",
+     "t": 0
+    },
+    {
+     "text": "El bloc de la investidura de Sánchez (PSOE i aliats) es manté exactament amb els mateixos 12,6 milions de vots que el 2023: no ha perdut suport absolut, sinó percentatge, perquè la dreta ha mobilitzat 3 milions de votants nous.",
+     "t": 155
+    },
+    {
+     "text": "Dins l'esquerra, el Frente Amplio perd la meitat dels seus votants (de 3 a 1,5 milions) i el PSOE només en recupera 300.000; Podemos s'enfonsa a només 90.000 vots, cinc vegades menys que Se acabó la fiesta.",
+     "t": 246
+    },
+    {
+     "text": "Les esquerres nacionalistes (Esquerra, Bildu, BNG, Adelante Andalucía) surten reforçades dins el bloc d'esquerres, un reequilibri que considera clau en la caiguda de Sánchez.",
+     "t": 372
+    },
+    {
+     "text": "Qualifica Sánchez com el líder del PSOE demoscòpicament més feble de la democràcia, que es va mantenir 8 anys gràcies a coalicions àmplies amb tota l'esquerra i nacionalistes, i a agitar la por a Vox.",
+     "t": 464
+    },
+    {
+     "text": "PP i Vox tenen majoria absoluta al Congrés (186 diputats) i al Senat, però els falten 5 senadors per arribar als 3/5 necessaris per triar en solitari els magistrats del Tribunal Constitucional.",
+     "t": 677
+    },
+    {
+     "text": "Assenyala dos reptes del nou govern: derogar ràpidament el «sanchisme» (CIS, RTVE) i impulsar reformes estructurals (habitatge, productivitat); dubta que compleixin totes les promeses fiscals i avisa del risc de repetir els errors de Rajoy el 2011.",
+     "t": 767
+    }
+   ],
+   "dades": [
+    "Dreta: >50% dels vots, 14,3 milions de sufragis",
+    "Bloc de la investidura: 12,6 milions de vots, igual que el 2023",
+    "Frente Amplio: de 3 a 1,5 milions de vots",
+    "Podemos: 90.000 vots",
+    "186 diputats de majoria",
+    "Falten 5 senadors per la majoria de 3/5"
+   ],
+   "conclusio": "Rallo creu que els propers dos o tres mesos seran la finestra d'oportunitat decisiva per saber si PP i Vox deroguen de veritat el sanchisme i fan reformes estructurals, o repeteixen els errors de Rajoy el 2011.",
+   "temes": [
+    "eleccions espanyoles",
+    "psoe",
+    "pp",
+    "vox",
+    "sanchisme",
+    "reformes",
+    "podemos"
+   ],
+   "lot": "2026-11-30"
+  },
+  {
+   "id": "DT9WhHNnl6g",
+   "titol": "29-N en directo: la noche electoral con Miguel Anxo Bastos",
+   "data": "2026-11-29T22:32:05+00:00",
+   "canal": "rallo",
+   "durada": 2894,
+   "idioma": "es",
+   "resum": "Rallo i el professor Miguel Anxo Bastos analitzen en directe el resultat electoral espanyol: majoria absoluta de PP i Vox amb participació rècord. Coincideixen en que ha estat un vot plebiscitari contra Sánchez més que un xoc de programes, i que ara comencen les tensions internes del nou bloc de dretes.",
+   "punts": [
+    {
+     "text": "PP i Vox obtenen majoria absoluta amb 187 diputats i una participació pràcticament rècord històric.",
+     "t": 32
+    },
+    {
+     "text": "L'èxit de la dreta s'explica pel fracàs del bloc d'esquerres: el PSOE manté el seu percentatge de vot absorbint el Frente Amplio, que cau de 30 a 10 escons.",
+     "t": 97
+    },
+    {
+     "text": "Per primer cop la suma de totes les dretes (incloent Se acabó la fiesta) supera el 50% del vot real amb participació màxima, desmentint la idea de que una alta participació afavoreix l'esquerra.",
+     "t": 401
+    },
+    {
+     "text": "Consideren que han estat unes eleccions plebiscitàries, un referèndum «sanchisme sí o no», sense un gran programa de consens ni a la dreta ni a l'esquerra.",
+     "t": 587
+    },
+    {
+     "text": "Podemos queda pràcticament liquidat, amb menys vots que el Frente Obrero; atribueixen el seu enfonsament a errors propis, com el referèndum intern de Pablo Iglesias sobre el seu xalet a Galapagar.",
+     "t": 1140
+    },
+    {
+     "text": "El PNV cau a tres diputats i perd grup parlamentari, penalitzat per haver pactat amb Sánchez, mentre Junts, més combatiu, manté els seus cinc diputats.",
+     "t": 2371
+    },
+    {
+     "text": "Debaten si Vox hauria d'entrar al govern: risc de ser absorbit pel PP com altres socis minoritaris (posen l'exemple de Sumar amb Defensa) i de bloquejar el relleu generacional d'Abascal; citen el cas de Chega a Portugal, que no va entrar al govern.",
+     "t": 2246
+    }
+   ],
+   "dades": [
+    "187 diputats PP+Vox",
+    "Frente Amplio: de 30 a 10 escons",
+    "PNV: 3 diputats, sense grup parlamentari",
+    "Suma de les dretes: ~50,5% del vot"
+   ],
+   "conclusio": "Coincideixen en que el resultat és sobretot un rebuig a Sánchez més que un suport clar a un programa, i que el nou govern de dretes haurà de gestionar friccions internes per prendre decisions impopulars davant problemes estructurals greus.",
+   "temes": [
+    "eleccions espanyoles",
+    "pp",
+    "vox",
+    "psoe",
+    "podemos",
+    "política espanyola"
+   ],
+   "lot": "2026-11-30"
+  },
+  {
+   "id": "HdF7oVXh3eU",
+   "titol": "¿Cómo saber si INVIERTES BIEN? Rentabilidad, riesgo y costes",
+   "data": "2026-11-29T17:00:04+00:00",
+   "canal": "pablogil",
+   "durada": 1595,
+   "idioma": "es",
+   "resum": "Pablo Gil explica que saber si una inversió ha sortit bé no depèn només del guany en euros, sinó de comparar-la amb la referència correcta, del risc assumit per aconseguir-la i dels costos pagats. Repassa errors habituals a l'hora de mesurar rendibilitat i avisa sobre el biaix de supervivència dels fons.",
+   "punts": [
+    {
+     "text": "Per saber si una inversió ha anat bé cal comparar-la amb la referència adequada: mateixa moneda, mateix període, i incloent dividends i costos del fons si cal.",
+     "t": 188
+    },
+    {
+     "text": "Quan hi ha aportacions durant l'any, el mateix guany en euros pot representar rendibilitats molt diferents (6,7% o 10%) segons quan es va aportar el diner.",
+     "t": 218
+    },
+    {
+     "text": "La rendibilitat mitjana d'un mercat abans de costos és fixa; com que els qui seleccionen accions solen pagar més costos de mitjana que qui replica l'índex, parteixen amb desavantatge.",
+     "t": 372
+    },
+    {
+     "text": "Exemple numèric: una diferència d'un punt percentual anual en comissions pot suposar prop de 60.000 € menys al cap de 20 anys sobre una inversió de 100.000 €.",
+     "t": 493
+    },
+    {
+     "text": "Rendibilitat i risc van units: una cartera que guanya el doble que l'índex en una pujada pot perdre també el doble en la caiguda posterior, així que cal mirar els dos trams sencers.",
+     "t": 616
+    },
+    {
+     "text": "Alerta del biaix de supervivència en els rànquings de fons: segons dades de S&P, el 82% dels fons actius de borsa europea van quedar per sota del seu índex el 2025, i el 97% en un termini de 10 anys.",
+     "t": 890
+    },
+    {
+     "text": "Recomana escriure abans d'invertir per què es fa, quant de temps es pot mantenir i amb què es compararà el resultat, per revisar-ho honestament després d'un any dolent.",
+     "t": 1415
+    }
+   ],
+   "dades": [
+    "82% dels fons actius europeus per sota del seu índex el 2025",
+    "97% per sota a 10 anys",
+    "~60.000 € de diferència per 1 punt de comissió anual en 20 anys",
+    "cal guanyar un 100% per recuperar una pèrdua del 50%"
+   ],
+   "conclusio": "Abans de jutjar si s'ha invertit bé cal mirar la referència correcta, el risc assumit i els costos pagats, no només el guany en euros, i recordar per què es va començar a invertir, no la posició en un rànquing.",
+   "temes": [
+    "inversió",
+    "rendibilitat",
+    "risc",
+    "comissions",
+    "fons indexats",
+    "biaix de supervivència"
+   ],
+   "lot": "2026-11-30"
+  },
+  {
    "id": "yG22RHCuHmE",
    "titol": "Javier Ruiz (La Séptima) miente sobre Milei para meter miedo con PP y Vox",
    "data": "2026-11-29T11:00:03+00:00",
@@ -12268,9 +12491,17 @@
     "Argentina. Rallo rebat punt per punt un vídeo de Javier Ruiz (La Séptima) que, segons ell, manipula sistemàticament les dades sobre PIB, ocupació, salaris, pensions i pobresa de l'Argentina de Milei per generar por electoral davant PP i Vox.",
     "Bitcoin. El mercat encadena una possible vuitena setmana consecutiva de caigudes, amb bitcoin per sota dels 60.000 $ després d'un desplom sobtat; els pròxims tres dies (tancaments de setmana i mes) són claus per saber si hi haurà un rebot cap als 66.500-68.000 $ fins al 15 de desembre."
    ]
+  },
+  "2026-11-30": {
+   "titular": "Rallo analitza la victòria històrica de la dreta a Espanya mentre Bitcoin es juga el suport crític i Pablo Gil explica com mesurar bé una inversió",
+   "punts": [
+    "Eleccions espanyoles: Rallo dedica dos vídeos a la nit electoral i les seves conseqüències, destacant que PP, Vox i Se acabó la fiesta superen per primer cop des de la democràcia el 50% dels vots, amb una victòria basada en una mobilització extra de la dreta més que en una pèrdua de vots de l'esquerra.",
+    "Bitcoin: Bitcoin al día insisteix en que cal un tancament en positiu avui i demà per iniciar un rebot, després de vuit setmanes consecutives en negatiu i amb la sortida de MicroStrategy de l'índex MSCI com a esdeveniment clau del dia.",
+    "Inversió: Pablo Gil explica que per saber si s'ha invertit bé cal comparar-se amb la referència correcta, tenir en compte el risc assumit i els costos pagats, i no només el guany final en euros."
+   ]
   }
  },
- "actualitzat": "2026-11-29T11:49:04.599Z",
+ "actualitzat": "2026-11-30T11:48:39.155Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
