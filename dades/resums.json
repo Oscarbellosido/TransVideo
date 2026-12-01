@@ -1,6 +1,164 @@
 {
  "videos": [
   {
+   "id": "L1YgF3zzjV0",
+   "titol": "Bitcoin. Cerca de confirmar el rebote hasta el día 15, falta la ruptura al alza en 61.500",
+   "data": "2026-12-01T09:45:11+00:00",
+   "canal": "btcdia",
+   "durada": 1287,
+   "idioma": "es",
+   "resum": "El canal analitza el rebot de Bitcoin a l'inici de desembre, amb el preu a la zona de 61.000 dòlars, i insisteix en la importància de no perdre el suport dels 55.000 abans del dia 15. Avisa que, malgrat el rebot puntual, la perspectiva de mitjà termini continua sent complicada per als pròxims 4-5 anys.",
+   "punts": [
+    {
+     "text": "Bitcoin cotitza a 61.038 dòlars i sembla confirmar el rebot esperat després de tres tancaments clau (setmanal, mensual i l'obertura de mes), amb l'objectiu de guanyar distància respecte als 55.000 abans del dia 15.",
+     "t": 6
+    },
+    {
+     "text": "L'analista recorda que no elimina la feblesa que ha tingut Bitcoin aquest any per la desviació de capital cap a la intel·ligència artificial, ni les incerteses de seguretat que l'IA genera per a exchanges i carteres poc protegides.",
+     "t": 192
+    },
+    {
+     "text": "A diferència dels mínims de 2022, el COVID o els 3.200 dòlars del 2019, quan era molt alcista, ara es mostra només moderadament optimista: preveu una travessia complicada de 4 o 5 anys abans d'una nova bona etapa per a Bitcoin.",
+     "t": 285
+    },
+    {
+     "text": "Els nivells clau a vigilar fins al dia 15 són la resistència dels 66.532 i, si se supera, la possibilitat d'arribar als 71.000; un escenari negatiu seria quedar estancat a la zona dels 64.000.",
+     "t": 501
+    },
+    {
+     "text": "Strategy (abans MicroStrategy) va comprar 1.195 bitcoins la setmana passada i continua recomprant deute a un ritme creixent, una senyal que l'analista interpreta com a preparació per a un mercat lateral de diversos anys.",
+     "t": 844
+    },
+    {
+     "text": "El novembre ha estat el mes de major sortida de capital dels ETFs de Bitcoin, amb 6.200 milions de dòlars retirats, majoritàriament de petits inversors, el que sol indicar la part baixa del rang de preus.",
+     "t": 998
+    }
+   ],
+   "dades": [
+    "Bitcoin a 61.038 dòlars",
+    "Suport clau als 55.000, resistència als 66.532",
+    "6.200 milions de dòlars sortits dels ETFs el novembre"
+   ],
+   "conclusio": "L'analista recomana prudència: tot i estar moderadament optimista per aquest rebot puntual fins al dia 15, insisteix que la demanda desviada cap a la intel·ligència artificial no desapareix i que Bitcoin podria travessar uns anys difícils abans de tornar a una fase clarament alcista.",
+   "temes": [
+    "bitcoin",
+    "anàlisi tècnica",
+    "criptomonedes",
+    "etf",
+    "microstrategy",
+    "mercats"
+   ],
+   "lot": "2026-12-01"
+  },
+  {
+   "id": "Jgfxf7MDkGU",
+   "titol": "🚨 Sánchez dimite: la cuenta que nadie quiere pagar (y vas a pagar tú desde el 1 de enero) | Análisis",
+   "data": "2026-11-30T19:00:39+00:00",
+   "canal": "vidal",
+   "durada": 1045,
+   "idioma": "es",
+   "resum": "Marc Vidal analitza l'herència que deixa Sánchez en dimitir: un país sense pressupostos des del 2023, sense el coixí dels fons europeus a partir de gener i una factura d'ajust que haurà de pagar qui arribi, probablement Feijóo amb el suport de Vox.",
+   "punts": [
+    {
+     "text": "Sánchez dimiteix com a secretari general del PSOE el 30 de novembre però continua a la Moncloa en funcions; una gestora portarà el partit fins a les municipals i autonòmiques de maig.",
+     "t": 0
+    },
+    {
+     "text": "L'últim tram dels fons Next Generation, més de 100.000 milions per a Espanya, l'ha de pagar Brussel·les abans del 31 de desembre; Espanya va demanar-lo apurant el termini i podria perdre com a mínim 1.000 milions per reformes no fetes, com la del dièsel.",
+     "t": 403
+    },
+    {
+     "text": "Espanya porta tres anys amb els pressupostos del 2023 prorrogats; el govern defensa que el dèficit ha baixat al 2,4% i el deute al 99,3% del PIB, mentre els crítics recorden que el deute va créixer 77.000 milions l'any passat, el vuitè major augment de la història.",
+     "t": 339
+    },
+    {
+     "text": "El programa del PP promet una auditoria de tota la despesa pública en els primers 100 dies, que Vidal interpreta com l'avantsala de retallades, sense que el programa digui encara on tallarà.",
+     "t": 557
+    },
+    {
+     "text": "Compara la situació amb l'Equador de 2019, on el president Lenin Moreno va retirar el subsidi als combustibles per exigència del FMI i va provocar 11 dies de protestes amb set morts; avisa que l'ajust a Espanya pot seguir un guió semblant.",
+     "t": 463
+    },
+    {
+     "text": "La mesura 168 del programa del PP obligaria a la verificació d'edat i al control parental a les xarxes socials per a menors de 16 anys, una idea que, segons Vidal, ja compartia el PSOE de Sánchez amb la seva proposta d'identitat digital a Davos.",
+     "t": 618
+    },
+    {
+     "text": "Sobre intel·ligència artificial, el PP promet un xec de formació pagat amb les pròpies cotitzacions dels treballadors i una rebaixa de l'IRPF per a joves de 18 a 35 anys, mentre deixa deduir sencera la inversió empresarial en IA que pot fer innecessaris aquests mateixos llocs de treball.",
+     "t": 884
+    }
+   ],
+   "dades": [
+    "Deute públic: 99,3% del PIB el 2026, amb un augment de 77.000 milions l'any passat",
+    "Més de 100.000 milions de fons Next Generation per a Espanya, últim tram abans del 31 de desembre",
+    "Equador 2019: 11 dies de protestes i 7 morts per la retirada del subsidi al dièsel"
+   ],
+   "conclusio": "Vidal conclou que canviar de govern no canvia els incentius, només decideix qui paga la factura de vuit anys sense pressupostos i sense coixí europeu; demana que el proper govern expliqui amb claredat on retallarà i com protegirà la privacitat abans de la investidura, no després.",
+   "temes": [
+    "pedro sánchez",
+    "pressupostos",
+    "fons europeus",
+    "pp",
+    "verificació d'edat",
+    "intel·ligència artificial"
+   ],
+   "lot": "2026-12-01"
+  },
+  {
+   "id": "Ec2aj3OxMBQ",
+   "titol": "Sánchez por fin dimite después de haber destruido al PSOE y a la izquierda",
+   "data": "2026-11-30T17:48:04+00:00",
+   "canal": "rallo",
+   "durada": 1136,
+   "idioma": "es",
+   "resum": "Rallo analitza la dimissió de Pedro Sánchez com a secretari general del PSOE després de perdre les eleccions del 29 de novembre. Defensa que, malgrat semblar que marxa amb un PSOE fort, en realitat ha devastat tot l'espai de l'esquerra espanyola.",
+   "punts": [
+    {
+     "text": "Sánchez dimiteix com a secretari general del PSOE, president de la Internacional Socialista i no recull l'acta de diputat, després que les eleccions del 29 de novembre fossin un plebiscit sobre ell mateix que va perdre.",
+     "t": 0
+    },
+    {
+     "text": "En els 12 anys de Sánchez al capdavant, Podemos ha desaparegut i el Front Ampli (abans Sumar/Izquierda Unida) ha quedat molt afeblit: l'extrema esquerra nacional ha caigut del 20-25% de vots (2015-2016) i del 12-15% (2019-2023) a només el 7% actual.",
+     "t": 134
+    },
+    {
+     "text": "El PSOE va obtenir ahir el mateix percentatge de vot que Rubalcaba el 2011, quan el govern de Zapatero havia portat Espanya gairebé a la fallida: el pitjor resultat de la seva història democràtica.",
+     "t": 245
+    },
+    {
+     "text": "El PSOE només governa ja a Castella-la Manxa, Navarra, Astúries i Catalunya, i en sis mesos pot perdre Astúries i Castella-la Manxa (davant el PP) i Navarra (davant Bildu), quedant-li només Catalunya.",
+     "t": 433
+    },
+    {
+     "text": "A diferència del 2011, ara hi ha un horitzó judicial: el PSOE com a partit podria ser imputat per finançament il·legal en els pròxims mesos, mentre perd capacitat de mantenir xarxes clientelars en no gestionar cap pressupost.",
+     "t": 680
+    },
+    {
+     "text": "El 2011 el PSOE va trigar sis anys a consolidar un lideratge clar (Sánchez triat el 2014, confirmat definitivament el 2017), i ara les guerres internes per la successió es presenten igual de difícils.",
+     "t": 803
+    },
+    {
+     "text": "Juan Carlos Monedero, fundador de Podemos, ha demanat la dimissió de tota la direcció de Podemos (Irene Montero, Pablo Iglesias, Ione Belarra) per haver dilapidat 5 milions de vots amb una hipòtesi política errònia.",
+     "t": 978
+    }
+   ],
+   "dades": [
+    "7% de vot per a l'extrema esquerra nacional, abans 20-25%",
+    "El PSOE només governa 4 comunitats autònomes",
+    "Podemos ha passat de 5 milions de vots a 90.000"
+   ],
+   "conclusio": "Rallo conclou que el sanchisme ha estat desastrós no només per a Espanya sinó també per al propi PSOE, que queda sense poder executiu, legislatiu ni territorial i assetjat per la justícia, encara que apunta que això podria acabar sent positiu per a Espanya.",
+   "temes": [
+    "psoe",
+    "pedro sánchez",
+    "eleccions espanyoles",
+    "esquerra",
+    "podemos",
+    "política espanyola"
+   ],
+   "lot": "2026-12-01"
+  },
+  {
    "id": "Dt0MgcwI80Q",
    "titol": "Bitcoin. Necesitamos comportarnos mejor que la bolsa para salir del suelo y de momento no es así.",
    "data": "2026-11-30T09:29:33+00:00",
@@ -12499,9 +12657,18 @@
     "Bitcoin: Bitcoin al día insisteix en que cal un tancament en positiu avui i demà per iniciar un rebot, després de vuit setmanes consecutives en negatiu i amb la sortida de MicroStrategy de l'índex MSCI com a esdeveniment clau del dia.",
     "Inversió: Pablo Gil explica que per saber si s'ha invertit bé cal comparar-se amb la referència correcta, tenir en compte el risc assumit i els costos pagats, i no només el guany final en euros."
    ]
+  },
+  "2026-12-01": {
+   "titular": "Rallo i Marc Vidal analitzen la dimissió de Sánchez des de perspectives diferents, mentre Bitcoin al día veu un rebot tècnic a l'espera de confirmar-se abans del dia 15",
+   "punts": [
+    "Dimissió de Sánchez: Rallo i Vidal coincideixen que Sánchez deixa el PSOE i Espanya en una situació molt pitjor que quan hi va arribar, però posen l'accent en coses diferents: Rallo en la destrucció de tot l'espai de l'esquerra espanyola (extrema esquerra al 7% dels vots, el pitjor resultat del PSOE des de 2011), i Vidal en l'herència econòmica (sense pressupostos des de 2023 i sense el coixí dels fons europeus a partir de gener).",
+    "Horitzó judicial i polític del PSOE: Rallo destaca que, a diferència del 2011, el PSOE s'enfronta ara a una possible imputació per finançament il·legal i a llargues guerres internes pel lideratge, mentre Monedero (fundador de Podemos) exigeix la dimissió de tota la direcció de Podemos per haver dilapidat 5 milions de vots.",
+    "Què ve ara: Vidal avisa que el nou govern, probablement de Feijóo amb suport de Vox, haurà de triar entre retallades i control, i posa en dubte la mesura de verificació d'edat obligatòria a les xarxes socials del programa del PP, que recorda a la proposta similar que Sánchez va fer a Davos.",
+    "Bitcoin: Bitcoin al día veu un rebot tècnic cap als 61.000 dòlars a l'inici de desembre, amb l'objectiu de guanyar distància respecte al suport clau dels 55.000 abans del dia 15, tot i mantenir una perspectiva de mitjà termini cauta per als pròxims anys."
+   ]
   }
  },
- "actualitzat": "2026-11-30T11:48:39.155Z",
+ "actualitzat": "2026-12-01T11:46:52.619Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
