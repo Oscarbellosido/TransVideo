@@ -1,6 +1,166 @@
 {
  "videos": [
   {
+   "id": "Yjyaju9xaFI",
+   "titol": "Bitcoin. Podríamos tener soluciones postcuánticas en 2027 lo que la daría confianza que ahora falta.",
+   "data": "2026-12-02T09:50:09+00:00",
+   "canal": "btcdia",
+   "durada": 1150,
+   "idioma": "es",
+   "resum": "El presentador recorda la mort de Warren Buffett als 96 anys i la seva lliçó d'inversió a llarg termini, i després explica que un investigador de Blockstream preveu per al 2027 una proposta de seguretat per a Bitcoin davant la computació quàntica, abans de repassar el mercat, on Bitcoin segueix xocant amb una resistència clau sense poder trencar-la.",
+   "punts": [
+    {
+     "text": "Warren Buffett, inversor de Berkshire Hathaway, mor als 96 anys; l'autor en destaca que els seus resultats excepcionals demostren que la inversió a llarg termini en actius amb valor és la que dona resultats.",
+     "t": 6
+    },
+    {
+     "text": "Jonas Nick, investigador de Blockstream, preveu una proposta concreta per a 2027 de firmes resistents a la computació quàntica (SHRINCS+), molt abans del que s'esperava, el que podria retornar confiança a Bitcoin.",
+     "t": 99
+    },
+    {
+     "text": "La intel·ligència artificial està accelerant aquesta recerca: ajuda a reforçar les proves de seguretat del pla, encara que també hi ha crítiques per l'exageració sobre la capacitat de la IA de trencar la criptografia actual (quatre articles d'Anthropic sobre estàndards postquàntics).",
+     "t": 254
+    },
+    {
+     "text": "Si s'elimina l'amenaça quàntica i la de la IA per al 2027, l'objectiu per l'any vinent seria recuperar i sostenir els nivells de 85.000-87.000 dòlars.",
+     "t": 202
+    },
+    {
+     "text": "Bitcoin cotitza al voltant de 59.850 dòlars i porta tres xocs consecutius (23 i 27 de novembre, i ahir) contra la mateixa línia de resistència al gràfic horari, sense poder-la trencar; el suport clau és la zona dels 59.650.",
+     "t": 537
+    },
+    {
+     "text": "Aquesta setmana és clau perquè el rebot assoleixi el màxim previst pel 15 de desembre: calen setmanes positives consecutives per arribar als 66.532 dòlars abans d'aquesta data.",
+     "t": 719
+    },
+    {
+     "text": "Entre les altcoins: BNB va trencar la resistència dels 0,0009359 i puja; Zcash ha perdut la seva línia de tendència de llarg termini, el que l'autor interpreta com a senyal de possibles caigudes importants en els pròxims mesos.",
+     "t": 1800
+    }
+   ],
+   "dades": [
+    "Bitcoin a 59.850-59.852 dòlars",
+    "Objectiu de rebot: 66.532 dòlars abans del 15 de desembre",
+    "Soporte clau a 59.650 dòlars",
+    "Proposta postquàntica prevista per al 2027"
+   ],
+   "conclusio": "L'autor conclou que aquesta setmana ha de començar amb una recuperació si es vol arribar a temps al màxim del rebot previst pel 15 de desembre, trencant la ratxa de vuit setmanes consecutives a la baixa.",
+   "temes": [
+    "bitcoin",
+    "computació quàntica",
+    "warren buffett",
+    "mercat cripto",
+    "anàlisi tècnica",
+    "altcoins"
+   ],
+   "lot": "2026-12-02"
+  },
+  {
+   "id": "Gp0xGOid3uA",
+   "titol": "Sin piedad: el Financial Times desenmascara por fin a Pedro Sánchez",
+   "data": "2026-12-01T19:42:36+00:00",
+   "canal": "rallo",
+   "durada": 1092,
+   "idioma": "es",
+   "resum": "Juan Ramón Rallo analitza l'editorial del Financial Times sobre la derrota electoral de Pedro Sánchez el 29 de novembre, en què el diari britànic, crític amb Vox i no especialment proper al PP, atribueix el vot a un rebuig al sanchisme i acusa Sánchez d'haver polaritzat Espanya comparant la dreta amb el franquisme per mantenir-se al poder.",
+   "punts": [
+    {
+     "text": "El Financial Times assenyala que la victòria de la dreta (PP i Vox) va ser clara i legítima, amb la major participació des de 1982, però que el vot va ser sobretot un rebuig a Sánchez i a la seva manera confrontativa de governar, no un gir ideològic massiu cap a l'extrema dreta.",
+     "t": 209
+    },
+    {
+     "text": "El diari acusa Sánchez d'haver exagerat durant la campanya dient que votar la dreta tornaria Espanya al franquisme, una maniobra que qualifica de polaritzadora per desviar l'atenció del seu propi historial de govern.",
+     "t": 500
+    },
+    {
+     "text": "Rallo destaca que l'editorial acusa directament Sánchez de la confrontació i la polarització a Espanya, no el PP ni Vox, i contradiu el relat socialista que la polarització venia només de la dreta i dels mitjans.",
+     "t": 437
+    },
+    {
+     "text": "El FT reconeix que la macroeconomia ha anat bé aquests anys, però retreu a Sánchez no haver aturat la corrupció governamental i no haver resolt l'escalada del preu de l'habitatge, dos motius clau de la derrota.",
+     "t": 992
+    },
+    {
+     "text": "Pel nou govern de Feijóo, el Financial Times espera una política migratòria més estricta però distingint residència de nacionalitat, menys traves burocràtiques sense trencar amb la UE, i mantenir el suport a Ucraïna i les bones relacions amb Brussel·les.",
+     "t": 745
+    },
+    {
+     "text": "Rallo discrepa d'un punt del FT: creu que no s'ha de descartar que la justícia i els cossos de seguretat continuïn investigant amb independència si Sánchez o el PSOE van participar en trames de corrupció, encara que Feijóo vulgui «passar pàgina».",
+     "t": 871
+    }
+   ],
+   "dades": [
+    "29% de vots del PSOE a les eleccions del 29 de novembre",
+    "Major participació electoral des de 1982",
+    "8 anys de govern de Pedro Sánchez"
+   ],
+   "conclusio": "Rallo conclou que Sánchez ha fracassat en les seves maniobres propagandístiques i polaritzadores i ha pagat finalment el preu, encara que massa tard, amb la pèrdua del poder.",
+   "temes": [
+    "pedro sánchez",
+    "financial times",
+    "eleccions generals",
+    "polarització",
+    "feijóo",
+    "espanya"
+   ],
+   "lot": "2026-12-02"
+  },
+  {
+   "id": "dTWCV-wpx1k",
+   "titol": "El fin de los mensajes privados en Europa: lo que quieren aprobar en 7 días a puerta cerrada",
+   "data": "2026-12-01T19:00:19+00:00",
+   "canal": "vidal",
+   "durada": 1254,
+   "idioma": "es",
+   "resum": "La presidència irlandesa del Consell vol tancar el 8 de desembre, a porta tancada, el reglament de «chat control» que permetria escanejar els missatges privats de 450 milions d'europeus. Marc Vidal explica, a partir d'un cable diplomàtic alemany filtrat i de les revelacions de l'advocat Patrick Breyer, com el text negociat podria permetre l'escaneig abans del xifratge i un escaneig voluntari permanent i ampli.",
+   "punts": [
+    {
+     "text": "Un cable diplomàtic alemany del 18 de novembre revela que la presidència irlandesa del Consell vol tancar l'acord el 8 de desembre i amenaça de portar la negociació per sobre dels eurodiputats si cal.",
+     "t": 0
+    },
+    {
+     "text": "L'eurodiputat Patrick Breyer, advocat alemany que ja ha guanyat casos contra la vigilància estatal, afirma que l'últim text de compromís no exclou expressament l'escaneig dels missatges al propi dispositiu abans de xifrar-se.",
+     "t": 272
+    },
+    {
+     "text": "El Parlament Europeu vol limitar l'escaneig obligatori a sospitosos concrets amb ordre judicial i material ja conegut; els governs (presidència irlandesa) volen un escaneig voluntari ampli i permanent d'àrees senceres d'un servei.",
+     "t": 489
+    },
+    {
+     "text": "Les xifres d'error són altes: el 2024 la policia criminal alemanya va rebre 205.728 avisos i només una mica més de la meitat tenia rellevància penal; alguns sistemes arriben a taxes d'error del 20%.",
+     "t": 552
+    },
+    {
+     "text": "Alemanya, que l'octubre de 2025 deia que el chat control havia de ser «tabú», ara, segons el cable del 18 de novembre, no descarta cedir en les ordres obligatòries a canvi d'assegurar l'escaneig voluntari més ampli possible.",
+     "t": 614
+    },
+    {
+     "text": "Espanya, segons el mateix informe, està al costat d'Alemanya, França, Dinamarca i Suècia defensant l'abast complet de l'escaneig voluntari; el ponent al Parlament és Javier Zarzalejos (PP).",
+     "t": 645
+    },
+    {
+     "text": "El 2 de desembre els ambaixadors dels 27 han d'aprovar el mandat pel tríleg; calen almenys quatre països amb més del 35% de la població de la UE per bloquejar-lo (Itàlia, Letònia, Països Baixos, Polònia i Eslovàquia ho intenten).",
+     "t": 1179
+    }
+   ],
+   "dades": [
+    "8 de desembre: data prevista per tancar l'acord",
+    "450 milions de persones afectades",
+    "205.728 avisos rebuts per la policia alemanya el 2024, més de la meitat sense rellevància penal",
+    "Cal el 35% de la població de la UE per bloquejar el mandat"
+   ],
+   "conclusio": "L'autor alerta que, un cop instal·lat aquest mecanisme de vigilància, es quedarà per sempre encara que canviï el govern, i demana que el text es publiqui i es debati abans del 8 de desembre en lloc de negociar-se a porta tancada.",
+   "temes": [
+    "chat control",
+    "privacitat",
+    "unió europea",
+    "vigilància",
+    "xifratge",
+    "parlament europeu"
+   ],
+   "lot": "2026-12-02"
+  },
+  {
    "id": "L1YgF3zzjV0",
    "titol": "Bitcoin. Cerca de confirmar el rebote hasta el día 15, falta la ruptura al alza en 61.500",
    "data": "2026-12-01T09:45:11+00:00",
@@ -12666,9 +12826,20 @@
     "Què ve ara: Vidal avisa que el nou govern, probablement de Feijóo amb suport de Vox, haurà de triar entre retallades i control, i posa en dubte la mesura de verificació d'edat obligatòria a les xarxes socials del programa del PP, que recorda a la proposta similar que Sánchez va fer a Davos.",
     "Bitcoin: Bitcoin al día veu un rebot tècnic cap als 61.000 dòlars a l'inici de desembre, amb l'objectiu de guanyar distància respecte al suport clau dels 55.000 abans del dia 15, tot i mantenir una perspectiva de mitjà termini cauta per als pròxims anys."
    ]
+  },
+  "2026-12-02": {
+   "titular": "Vigilància digital a Europa, la derrota de Sánchez vista des de fora i Bitcoin a l'espera d'un reforç quàntic",
+   "punts": [
+    "Chat control: Marc Vidal denuncia que la presidència irlandesa del Consell vol tancar el 8 de desembre, a porta tancada, un reglament que permetria escanejar els missatges privats de 450 milions d'europeus, fins i tot abans de xifrar-se.",
+    "Alemanya canvia de posició: segons un cable diplomàtic filtrat, Alemanya ja no descarta cedir en l'escaneig obligatori a canvi d'un escaneig voluntari més ampli, malgrat que el seu govern el qualificava de «tabú» fa un any.",
+    "Sánchez vist des de fora: Juan Ramón Rallo repassa un editorial del Financial Times que atribueix la derrota electoral de Sánchez al rebuig a la seva manera confrontativa de governar, no a un gir ideològic cap a l'extrema dreta.",
+    "El diari britànic acusa Sánchez d'haver comparat la dreta amb el franquisme per polaritzar i tapar el seu propi historial en habitatge i corrupció.",
+    "Bitcoin i la computació quàntica: Bitcoin al día explica que un investigador de Blockstream preveu una proposta de seguretat postquàntica per a Bitcoin ja el 2027, abans del que s'esperava, el que podria retornar confiança al mercat.",
+    "Mercat: Bitcoin segueix xocant sense èxit contra la mateixa resistència al voltant dels 60.000-61.500 dòlars per tercera vegada, amb l'objectiu de recuperar els 85.000-87.000 dòlars l'any vinent si es resol l'amenaça quàntica."
+   ]
   }
  },
- "actualitzat": "2026-12-01T11:46:52.619Z",
+ "actualitzat": "2026-12-02T11:47:04.858Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
