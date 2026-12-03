@@ -1,6 +1,281 @@
 {
  "videos": [
   {
+   "id": "WBhrP-dBFn8",
+   "titol": "Se pone en duda la seguridad de Bitcoin por la amenaza de la IA y el miedo inunda el mercado.",
+   "data": "2026-12-03T10:27:59+00:00",
+   "canal": "btcdia",
+   "durada": 1818,
+   "idioma": "es",
+   "resum": "El presentador analitza la caiguda del 8,17% de Bitcoin arran de l'alarma per la criptografia postquàntica: Anthropic, Google, Microsoft i altres 18 empreses tecnològiques recolzen una implementació més ràpida d'estàndards de seguretat dels EUA després que la NSA avisés que la IA pot posar en risc alguns sistemes criptogràfics, i conclou que és la seguretat, no els cicles, el que explica el mal any de Bitcoin.",
+   "punts": [
+    {
+     "text": "Bitcoin cau un 8,17% i perd el mínim del dia 21, baixant per sota dels 55.000 dòlars, després que la NSA instés les empreses nord-americanes a millorar la seguretat quàntica i avisés que la IA avança prou ràpid per posar en risc alguns sistemes criptogràfics actuals.",
+     "t": 6
+    },
+    {
+     "text": "18 empreses tecnològiques, entre elles Anthropic, Google, Microsoft i Apple, recolzen una implementació més ràpida dels estàndards de criptografia postquàntica dels EUA; Elon Musk ha sortit a dir que Bitcoin no està en risc de moment.",
+     "t": 36
+    },
+    {
+     "text": "A nivell tècnic s'han trencat els suports dels 58.000 i els 55.665 dòlars i la línia de tendència baixista principal, trencada ja des de juny; en gràfic setmanal és la novena setmana consecutiva en pèrdues.",
+     "t": 193
+    },
+    {
+     "text": "Per al presentador, dels tres pilars que sostenen el valor de Bitcoin (seguretat, descentralització i límit de 21 milions d'unitats), és la seguretat la que ara es qüestiona, i per això descarta que la caiguda d'enguany es pugui explicar pel cicle habitual de 4 anys.",
+     "t": 419
+    },
+    {
+     "text": "Considera que només un anunci ràpid de mesures postquàntiques per part dels desenvolupadors de Bitcoin pot eliminar el dubte de seguretat; si triga a arribar, preveu que la confiança i el preu es deteriorin més i que sigui molt difícil de recuperar després.",
+     "t": 532
+    },
+    {
+     "text": "Anuncia que farà una sortida esglaonada de Bitcoin durant els pròxims 3-4 anys, aprofitant rebots cap a 66.000, 85.000-87.000 i 93.000-97.000 dòlars per reduir posició fins deixar-la en un 15-20% de la cartera actual, sense vendre en pànic.",
+     "t": 962
+    },
+    {
+     "text": "Les altcoins cauen molt menys que Bitcoin en el dia (Cardano, BNB, Ethereum, Solana, Tron, XRP i ZK pugen respecte a Bitcoin), cosa que al presentador li sembla contradictòria si el risc fos realment criptogràfic, i ho interpreta com un senyal de que el mercat pot estar sobrevenent Bitcoin per pur pànic.",
+     "t": 1596
+    }
+   ],
+   "dades": [
+    "Caiguda del 8,17% en el dia",
+    "Bitcoin per sota dels 55.000 dòlars",
+    "18 empreses tecnològiques recolzant la criptografia postquàntica",
+    "Novena setmana consecutiva en pèrdues"
+   ],
+   "conclusio": "El presentador recomana no vendre en pànic als mínims, esperar un possible rebot cap als 66.000 dòlars en les pròximes setmanes, però aprofitar les properes recuperacions per anar reduint l'exposició a Bitcoin durant els pròxims anys, ja que creu que trigarà més de 5 anys a recuperar la confiança perduda.",
+   "temes": [
+    "bitcoin",
+    "criptografia postquàntica",
+    "seguretat",
+    "intel·ligència artificial",
+    "anàlisi tècnica",
+    "criptomonedes"
+   ],
+   "lot": "2026-12-03"
+  },
+  {
+   "id": "sRtc-YpQNPc",
+   "titol": "La UCO vincula a Sánchez con una organización criminal: los indicios que lo acorralan",
+   "data": "2026-12-03T08:47:48+00:00",
+   "canal": "rallo",
+   "durada": 1795,
+   "idioma": "es",
+   "resum": "Rallo analitza l'informe 180/2026 de la UCO, de 154 pàgines i enviat al jutge Santiago Pedraz, que demana investigar Pedro Sánchez pel seu possible paper en la trama de Leire Díez ('la fontanera de Ferraz'), i explica els quatre nivells d'indicis, de menor a major gravetat, que recull contra ell.",
+   "punts": [
+    {
+     "text": "La UCO no pot investigar directament Sánchez perquè és aforat: només ho pot fer el Tribunal Suprem, així que l'informe es limita a recollir indicis sorgits mentre investigava altres persones, com l'empresari Javier Pérez Dolset, imputat en el cas Z.",
+     "t": 62
+    },
+    {
+     "text": "Els fets arrenquen el 24 d'abril de 2024, quan s'obren diligències contra Begoña Gómez i Sánchez publica la seva carta a la ciutadania; aquella mateixa tarda Dolset comença a moure uns àudios de 2014 entre el comissari Villarejo i Francisco Martínez sobre Begoña Gómez, i Leire Díez contacta Santos Cerdán.",
+     "t": 248
+    },
+    {
+     "text": "Primer nivell d'indicis: Sánchez com a beneficiari. Quan surten informacions filtrades per aquest grup (com la de la 'policia patriòtica' de Rajoy), Sánchez les utilitza en entrevistes a TVE, la SER i El País, i membres del grup ho celebren entre ells ('el jefe nos va a poner en un altar').",
+     "t": 769
+    },
+    {
+     "text": "Segon nivell: Sánchez com a coneixedor i avalador. Un missatge de Leire Díez del 27 de juny de 2024 diu 'Pedro Sánchez sabe que soy yo la que lo está haciendo todo'; posteriorment el grup es refereix repetidament a ell amb el sobrenom 'el one' o 'el número uno'.",
+     "t": 986
+    },
+    {
+     "text": "Tercer nivell: Sánchez com a assistent a reunions. El 14 de maig de 2024, missatges de Dolset i de Díez a persones diferents situen una reunió amb 'Pedro S.' i amb Cerdán a la mateixa hora, i l'agenda oficial confirma que Sánchez era a Madrid aquell dia.",
+     "t": 1174
+    },
+    {
+     "text": "Quart nivell, el més greu: Sánchez com a partícip en les decisions. Destaca un document trobat a tres ordinadors diferents (el de Leire Díez, el iPad de Dolset i el de Santos Cerdán) titulat 'para presidente gobierno', amb un pla per denunciar la UCO i aturar les causes contra Ábalos i Koldo.",
+     "t": 1480
+    },
+    {
+     "text": "Una gravació del 7 de maig de 2025 amb el fiscal Ignacio Stampa recull que, segons Dolset, 'el presidente ya dijo que se limpie todo', i Leire Díez i Dolset hi afegeixen 'límpiese' i 'límpiese sin límite'.",
+     "t": 1514
+    }
+   ],
+   "dades": [
+    "Informe de 154 pàgines de la UCO a l'Audiència Nacional",
+    "Almenys 57.225 € pagats pel PSOE per finançar l'activitat de Leire Díez",
+    "4 nivells d'indicis, de beneficiari a partícip en les decisions",
+    "0 missatges escrits directament per Pedro Sánchez en tot l'informe"
+   ],
+   "conclusio": "Rallo subratlla que es tracta d'indicis indirectes, nombrosos i coherents entre fonts diferents però no de proves directes, i que la presumpció d'innocència empara Sánchez; conclou, com a opinió pròpia, que el fet que Sánchez hagi negat els fets és per a ell la prova definitiva de la seva implicació.",
+   "temes": [
+    "pedro sánchez",
+    "uco",
+    "leire díez",
+    "organització criminal",
+    "política espanyola",
+    "psoe"
+   ],
+   "lot": "2026-12-03"
+  },
+  {
+   "id": "ghTvBQsRMbM",
+   "titol": "Algo grave está pasando con tu sueldo y la inteligencia artificial: el fin del cobro por horas",
+   "data": "2026-12-02T19:22:38+00:00",
+   "canal": "vidal",
+   "durada": 1208,
+   "idioma": "es",
+   "resum": "Marc Vidal argumenta que el model de facturar per hores, nascut el 1958 entre advocats, s'està trencant perquè la IA fa en minuts el que abans costava dies, i explica, amb la teoria del risc i la incertesa de Frank Knight, com molts oficis ja estan passant a cobrar per resultat, decisió o accés en lloc de per temps.",
+   "punts": [
+    {
+     "text": "El cap d'IA de Microsoft, Mustafa Suleyman, va escriure el 25 de novembre que \"estem creuant un llindar\"; Vidal el relaciona amb la factura per hores, un invent del 1958 de l'Associació d'Advocats dels EUA que es va estendre a gestors, consultors, dissenyadors i editors.",
+     "t": 0
+    },
+    {
+     "text": "Segons Thomson Reuters el 90% del que es paga per serveis jurídics als EUA encara passa per l'hora facturable, però una enquesta de Citi mostra que tres de cada quatre despatxos esperen que la IA afecti aquest model abans del 2028, i la meitat ja ho noten.",
+     "t": 1047
+    },
+    {
+     "text": "Cita l'economista Frank Knight (1921), que distingeix risc (probabilitats conegudes, com la ruleta) d'incertesa (regles que canvien mentre juguem); el benefici de l'empresari neix precisament d'actuar en la incertesa, on les màquines no tenen avantatge.",
+     "t": 527
+    },
+    {
+     "text": "Posa quatre exemples d'oficis que no han desaparegut però han canviat de funció amb la IA: el traductor (de produir a verificar), el radiòleg (Hinton va avisar el 2016 que deixarien de formar-se'n, però la Clínica Mayo en té un 55% més deu anys després), l'investigador farmacèutic (la inversió en descobriment de fàrmacs amb IA ha passat de 12.000 a 43.000 milions de dòlars entre 2024 i 2025) i el programador.",
+     "t": 762
+    },
+    {
+     "text": "El mercat ja prova noves formes de cobrament que no depenen de l'hora: per resultat (un contracte revisat, un problema resolt), per decisió (una trucada curta amb un consell clau), o per garantia o accés (tenir algú disponible quan calgui decidir).",
+     "t": 975
+    },
+    {
+     "text": "Cobrar per projecte tampoc resol el problema si el preu encara es calcula a partir d'hores estimades: si el client sap que una eina treu un primer esborrany en una tarda, el pressupost que abans cobria tres setmanes li comença a semblar car.",
+     "t": 1022
+    },
+    {
+     "text": "Quan el que es ven deixa de ser temps, la ubicació importa menys: un professional a Lima, Guadalajara o Saragossa ja no competeix per ser el més barat per hora, sinó per resoldre millor.",
+     "t": 1085
+    }
+   ],
+   "dades": [
+    "90% dels serveis jurídics als EUA encara facturats per hores",
+    "Inversió en descobriment de fàrmacs amb IA: de 12.000 a 43.000 milions de dòlars (2024-2025)",
+    "55% més de radiòlegs a la Clínica Mayo deu anys després de l'avís de Hinton",
+    "3 de cada 4 despatxos esperen que la IA afecti el model d'hores abans de 2028"
+   ],
+   "conclusio": "Vidal conclou que el sistema de cobrar per hores castiga precisament a qui treballa més eficientment, i que cal deixar d'obeir al rellotge i protegir el criteri i la responsabilitat professional, no el format de la factura.",
+   "temes": [
+    "intel·ligència artificial",
+    "futur del treball",
+    "facturació per hores",
+    "frank knight",
+    "automatització",
+    "consultoria"
+   ],
+   "lot": "2026-12-03"
+  },
+  {
+   "id": "Aq7GzXt8Jtg",
+   "titol": "Warren Buffett: las 3 claves del mejor inversor de la historia",
+   "data": "2026-12-02T18:54:54+00:00",
+   "canal": "rallo",
+   "durada": 1391,
+   "idioma": "es",
+   "resum": "Rallo analitza, arran de la mort de Warren Buffett als 96 anys, les tres decisions que expliquen la seva rendibilitat rècord: què comprar (value investing), amb quin diner comprar (apalancament barat via assegurances) i durant quant temps mantenir-ho (capital permanent).",
+   "punts": [
+    {
+     "text": "Entre 1964 i 2025 Berkshire Hathaway es va revaloritzar a un 20% anual de mitjana (15% real), front al 10,5% nominal (6% real) de l'S&P 500, amb més ràtio de Sharpe (0,79 vs 0,49) que cap altra acció o fons amb 40 anys d'història.",
+     "t": 61
+    },
+    {
+     "text": "La primera clau és el value investing de Benjamin Graham: comprar negocis per sota del seu valor, entenent l'acció com a propietat d'un negoci i aplicant un marge de seguretat davant possibles errors de valoració.",
+     "t": 183
+    },
+    {
+     "text": "Charlie Munger va convèncer Buffett de pagar un preu raonable per un negoci extraordinari (amb 'fossar defensiu': marca, costos baixos o xarxa d'usuaris) en lloc de buscar 'colilles' barates; exemples: See's Candies, Coca-Cola, American Express i Apple.",
+     "t": 500
+    },
+    {
+     "text": "La segona clau és finançar-se amb apalancament barat: per cada dòlar propi, Berkshire n'invertia 1,7 gràcies al 'float' de les asseguradores (National Indemnity, GEICO), amb un cost mitjà inferior al 2% anual, tres punts per sota de les lletres del tresor dels EUA.",
+     "t": 811
+    },
+    {
+     "text": "Aquest apalancament explica uns 5 punts de la rendibilitat extraordinària de Buffett i la selecció d'accions uns 6 punts més, per sobre de la rendibilitat del mercat apalancat de forma equivalent.",
+     "t": 1076
+    },
+    {
+     "text": "La tercera clau és el capital permanent: el 1969 Buffett va liquidar el seu fons i ho va concentrar tot en Berkshire Hathaway (una empresa, no un fons), evitant que els partícips el forcessin a vendre en els pitjors moments, com va passar a molts inversors en valor durant la bombolla de les .com.",
+     "t": 1170
+    },
+    {
+     "text": "Gràcies a aquest capital que ningú li podia retirar, el 2008, dies després de la fallida de Lehman Brothers, Buffett va invertir 5.000 milions de dòlars en Goldman Sachs amb un dividend preferent del 10% anual.",
+     "t": 1262
+    }
+   ],
+   "dades": [
+    "20% anual de rendibilitat mitjana de Berkshire 1964-2025",
+    "Apalancament mitjà d'1,7 dòlars per cada dòlar propi",
+    "Float de Berkshire d'uns 180.000 milions de dòlars",
+    "Més del 95% del seu patrimoni acumulat després dels 60 anys"
+   ],
+   "conclusio": "Buffett recomanava al petit inversor indexar-se a la borsa (per exemple amb un ETF a l'S&P 500) perquè replicar la seva estratègia completa —value investing, apalancament barat via assegurances i capital permanent durant 60 anys— no està a l'abast de la majoria.",
+   "temes": [
+    "warren buffett",
+    "value investing",
+    "berkshire hathaway",
+    "apalancament",
+    "assegurances",
+    "inversió a llarg termini"
+   ],
+   "lot": "2026-12-03"
+  },
+  {
+   "id": "DTnAPCHhSME",
+   "titol": "Warren Buffett: sus grandes aciertos y errores",
+   "data": "2026-12-02T18:00:32+00:00",
+   "canal": "pablogil",
+   "durada": 1382,
+   "idioma": "es",
+   "resum": "Pablo Gil repassa, arran de la mort de Buffett, els seus grans encerts i errors (la fàbrica tèxtil, Sis Candies, Dexter Shoes, Coca-Cola) per treure'n lliçons sobre quan quedar-se o vendre una inversió, i explica per què Berkshire acumula ara un rècord de liquiditat.",
+   "punts": [
+    {
+     "text": "L'any 1999, qui tenia estalvis en Berkshire Hathaway va perdre un 20% mentre l'S&P 500 pujava un 21% (41 punts de diferència); l'any següent Berkshire va tornar a superar l'índex, mostrant el risc de vendre massa d'hora per pèrdues passatgeres.",
+     "t": 61
+    },
+    {
+     "text": "Buffett va acabar controlant una fàbrica tèxtil (Berkshire) per orgull, després que li rebaixessin l'oferta de recompra en 12,5 cèntims per acció; la indústria tèxtil no tenia cap avantatge competitiu real i va acabar tancant el 1985.",
+     "t": 185
+    },
+    {
+     "text": "El 1972, amb Charlie Munger, va pagar 25 milions de dòlars per Sis Candies, més del valor dels seus actius, perquè la fidelitat dels clients li permetia pujar preus; el negoci ha generat uns 1.350 milions de dòlars de beneficis amb només 32 milions de capital addicional.",
+     "t": 400
+    },
+    {
+     "text": "El 1993 va pagar 433 milions de dòlars en accions de Berkshire per Dexter Shoes sobreestimant la fidelitat dels seus clients; el negoci de sabates va perdre valor, però com va pagar amb accions, el cost real d'oportunitat el 2014 ja era d'uns 5.700 milions de dòlars.",
+     "t": 562
+    },
+    {
+     "text": "Amb Coca-Cola, Berkshire va invertir uns 1.300 milions de dòlars cap al 1994 i va cobrar 704 milions només en dividends l'any 2022, un exemple de com el preu de compra fa que la mateixa inversió sigui molt rendible per a qui hi va entrar aviat.",
+     "t": 736
+    },
+    {
+     "text": "A mesura que Berkshire ha crescut, una mateixa bona inversió pesa cada cop menys sobre el conjunt del patrimoni, el que explica per què als últims anys és més difícil veure diferències tan grans respecte al mercat com en les primeres dècades.",
+     "t": 955
+    },
+    {
+     "text": "Sota la nova direcció de Greg Abel, Berkshire tenia 397.400 milions de dòlars en efectiu i lletres del tresor el març de 2026 (377.400 milions al setembre), gairebé el 29% dels seus actius totals, un senyal que Buffett i el seu equip veien riscos de mercat que altres inversors passaven per alt.",
+     "t": 1082
+    }
+   ],
+   "dades": [
+    "Diferència de 41 punts entre Berkshire i l'S&P 500 el 1999",
+    "1.350 milions de dòlars de beneficis de Sis Candies des de 1972",
+    "704 milions de dòlars de dividends de Coca-Cola el 2022",
+    "397.400 milions de dòlars en efectiu i lletres del tresor el març de 2026"
+   ],
+   "conclusio": "Gil recomana que, davant una inversió que perd valor, cal preguntar-se si encara és vàlida la raó per la qual es va comprar, en lloc de decidir només en funció de recuperar el que es va perdre.",
+   "temes": [
+    "warren buffett",
+    "berkshire hathaway",
+    "inversió a llarg termini",
+    "errors d'inversió",
+    "liquiditat",
+    "coca-cola"
+   ],
+   "lot": "2026-12-03"
+  },
+  {
    "id": "Yjyaju9xaFI",
    "titol": "Bitcoin. Podríamos tener soluciones postcuánticas en 2027 lo que la daría confianza que ahora falta.",
    "data": "2026-12-02T09:50:09+00:00",
@@ -12837,9 +13112,18 @@
     "Bitcoin i la computació quàntica: Bitcoin al día explica que un investigador de Blockstream preveu una proposta de seguretat postquàntica per a Bitcoin ja el 2027, abans del que s'esperava, el que podria retornar confiança al mercat.",
     "Mercat: Bitcoin segueix xocant sense èxit contra la mateixa resistència al voltant dels 60.000-61.500 dòlars per tercera vegada, amb l'objectiu de recuperar els 85.000-87.000 dòlars l'any vinent si es resol l'amenaça quàntica."
    ]
+  },
+  "2026-12-03": {
+   "titular": "Rallo i Pablo Gil analitzen el llegat de Warren Buffett, mentre Marc Vidal alerta del fi del cobrament per hores, Rallo repassa l'informe de la UCO contra Sánchez i Bitcoin al día pateix per la por a la IA.",
+   "punts": [
+    "Warren Buffett.: Rallo i Pablo Gil coincideixen en analitzar, arran de la mort de Buffett als 96 anys, el seu llegat inversor. Rallo en destaca les tres claus (value investing, apalancament barat via assegurances i capital permanent), mentre Pablo Gil se centra en els seus errors (la fàbrica tèxtil, Dexter Shoes) i en com decidir quan mantenir o vendre una inversió.",
+    "Intel·ligència artificial i feina.: Marc Vidal argumenta que la factura per hores, un model del 1958, s'està trencant perquè la IA fa en minuts el que abans costava dies, i que molts oficis ja estan passant a cobrar per resultat, decisió o accés.",
+    "Política espanyola.: Rallo repassa l'informe de 154 pàgines de la UCO que demana investigar Pedro Sánchez pel seu possible vincle amb la trama de Leire Díez, amb quatre nivells d'indicis que van de beneficiari a partícip en les decisions del grup.",
+    "Bitcoin.: Bitcoin al día explica la caiguda del 8,17% del bitcoin després que la NSA avisés que la IA pot posar en risc alguns sistemes criptogràfics, cosa que qüestiona un dels tres pilars de valor de l'actiu, la seguretat."
+   ]
   }
  },
- "actualitzat": "2026-12-02T11:47:04.858Z",
+ "actualitzat": "2026-12-03T11:48:52.346Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
