@@ -1,6 +1,115 @@
 {
  "videos": [
   {
+   "id": "pu0X2jDnPck",
+   "titol": "Bitcoin. El problema en realidad son los 7 millones de Bitcoin que se estima que están perdidos.",
+   "data": "2026-12-04T09:53:12+00:00",
+   "canal": "btcdia",
+   "durada": 1962,
+   "idioma": "es",
+   "resum": "Bitcoin ha patit la vela més negativa de l'any, trencant la línia de tendència alcista de llarg termini per primera vegada en la seva història. L'autor explica que la por del mercat no és l'amenaça quàntica en si, sinó que els 7 milions de bitcoins perduts puguin acabar hackejats i sortir a circulació, cosa que explica per què les altcoins (centralitzades) estan aguantant molt millor que bitcoin.",
+   "punts": [
+    {
+     "text": "Bitcoin ha caigut fins a nivells d'abril de 2021 (uns 50.000-51.000), i per primera vegada en cap cicle ha trencat per sota la línia de tendència alcista de llarg termini.",
+     "t": 5
+    },
+    {
+     "text": "El mercat no tem que bitcoin no pugui migrar a criptografia postquàntica (sí que pot), sinó que les carteres perdudes de l'era Satoshi puguin ser hackejades i que 7 milions de bitcoins surtin de cop al mercat.",
+     "t": 169
+    },
+    {
+     "text": "A diferència de bitcoin, les altcoins són centralitzades i poden decidir ràpidament passar a criptografia postquàntica o bloquejar monedes; per això cauen molt menys (alguna fins i tot puja) mentre bitcoin cau un 18-20% en dos dies.",
+     "t": 220
+    },
+    {
+     "text": "Es filtra que per a finals de gener els desenvolupadors podrien tenir una proposta concreta per actualitzar la xarxa de bitcoin contra ordinadors quàntics.",
+     "t": 373
+    },
+    {
+     "text": "Meta Planet redueix el seu objectiu de 100.000 bitcoins i podria vendre al voltant del 15% de les seves tinences; MicroStrategy, malgrat el discurs optimista de Michael Saylor, porta mesos reduint deute en lloc de comprar més bitcoin.",
+     "t": 590
+    },
+    {
+     "text": "S'han detectat moviments rècord de carteres de l'era Satoshi (2009-2011) que no es movien des de fa gairebé 17 anys, cap a adreces més segures, senyal que fins i tot inversors molt antics prenen seriosament l'amenaça.",
+     "t": 685
+    },
+    {
+     "text": "Si en algun moment hi ha consens per declarar perduts per sempre aquests 7 milions de bitcoin, el preu podria pujar amb força perquè el supply efectiu passaria de 20-21 milions a 13 milions; mentre no hi hagi aquesta decisió, l'autor preveu un 2027 complicat, amb qualsevol rebot com a bona oportunitat de sortida.",
+     "t": 1706
+    }
+   ],
+   "dades": [
+    "Caiguda d'un ~18-20% en dos dies, la vela més negativa de l'any",
+    "7 milions de bitcoins estimats com a perduts, sobre un supply en circulació de 13 milions",
+    "Meta Planet podria vendre un 15% de les seves tinences",
+    "Possible proposta de protecció postquàntica a finals de gener"
+   ],
+   "conclusio": "L'autor recomana prudència: fins que no hi hagi un consens clar sobre què fer amb els bitcoins perduts, qualsevol rebot serà només una oportunitat per sortir, no el final de la incertesa.",
+   "temes": [
+    "bitcoin",
+    "amenaça quàntica",
+    "altcoins",
+    "microstrategy",
+    "anàlisi tècnica"
+   ],
+   "lot": "2026-12-04"
+  },
+  {
+   "id": "w6YaXBiGVKw",
+   "titol": "El colapso de la seguridad digital: ¿qué saben la Casa Blanca y las tecnológicas que nosotros no?",
+   "data": "2026-12-03T15:14:55+00:00",
+   "canal": "vidal",
+   "durada": 1109,
+   "idioma": "es",
+   "resum": "Un comunicat conjunt de la NSA, CISA i la Casa Blanca sobre descobriments d'intel·ligència artificial que afecten la criptografia va fer caure bitcoin un 12% en poques hores. L'autor repassa els dos bàndols (catàstrofe vs. FUD) i conclou que el problema real no és si bitcoin està trencat avui, sinó la falta de transparència sobre què s'ha descobert i qui decidirà què fer amb les monedes vulnerables.",
+   "punts": [
+    {
+     "text": "A la matinada, Matthew Prince (Cloudflare) va avisar d'una novetat important i, 8 minuts després, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI i Oracle van publicar una declaració conjunta demanant canviar com més aviat millor la criptografia que protegeix bona part d'internet; bitcoin va arribar a caure més de 4.000 dòlars.",
+     "t": 0
+    },
+    {
+     "text": "El comunicat oficial de NSA, CISA i l'Oficina de Ciberseguretat de la Casa Blanca diu que els avanços recents en IA «no suposen una amenaça immediata i generalitzada» per a la criptografia, però tot seguit vuit tecnològiques van avalar una guia per canviar el xifratge com abans millor.",
+     "t": 128
+    },
+    {
+     "text": "L'únic públic fins ara són quatre articles d'Anthropic (30 de novembre) amb un atac quàntic teòric contra els «retículos», la base matemàtica d'algunes signatures postquàntiques a les quals bitcoin podria migrar; no toquen la criptografia clàssica d'internet ni les corbes el·líptiques de bitcoin.",
+     "t": 215
+    },
+    {
+     "text": "Bitcoin cau primer i més fort perquè unes 6 milions de bitcoins (≈30% del total, segons Glassnode) tenen la clau pública exposada a la cadena, 1,1 milions atribuïts a Satoshi; a més cotitza 24h i ja venia d'una caiguda prèvia (màxim de 124.728 $ el 6/10/2025) amb sortides de més de 5.000 milions $ dels ETF en un mes.",
+     "t": 382
+    },
+    {
+     "text": "La tesi del «FUD» diu que l'atac és social i no tècnic, que ningú ha mostrat proves i que si l'acceleració real arriba cap al 2028 (data que el mateix govern dels EUA esmenta) avui no hi ha perill; l'autor hi dona la raó en part, però remarca que «que ningú doni proves no vol dir que no hi hagi res».",
+     "t": 494
+    },
+    {
+     "text": "La proposta BIP 361 (coautor Jameson Lopp) plantejaria congelar, passat un termini, les monedes no mogudes a adreces segures, amb via de recuperació per a qui demostri que són seves; els crítics ho anomenen confiscació, i l'autor assenyala la paradoxa d'una xarxa pensada per no poder congelar diners discutint si ho fa per salvar-se.",
+     "t": 767
+    },
+    {
+     "text": "El Salvador va repartir al agost de 2025 la seva reserva de 6.280 bitcoins en 14 adreces noves (cap amb més de 500) citant explícitament el risc quàntic; empreses com Project Eleven (ronda de 20 milions $) o Capriole (índex d'accions quàntiques) també tenen interès econòmic en el relat del risc.",
+     "t": 871
+    }
+   ],
+   "dades": [
+    "Bitcoin va caure un ~12% en poques hores, més de 4.000 $",
+    "~6 milions de bitcoins (30%) amb clau pública exposada, 1,1 milions de Satoshi",
+    "Més de 5.000 milions $ de sortides dels ETF de bitcoin en un mes",
+    "2028-2029 esmentat com a any probable de l'acceleració quàntica"
+   ],
+   "conclusio": "L'autor demana transparència sobre què s'ha descobert exactament i que la decisió sobre les monedes vulnerables es prengui a la vista de tots, perquè si algun dia es trenca la criptografia de bitcoin, el problema seria molt més gran que bitcoin: banca, comunicacions i certificats digitals.",
+   "temes": [
+    "bitcoin",
+    "amenaça quàntica",
+    "ciberseguretat",
+    "nsa",
+    "bip 361",
+    "el salvador"
+   ],
+   "lot": "2026-12-04"
+  },
+  {
    "id": "WBhrP-dBFn8",
    "titol": "Se pone en duda la seguridad de Bitcoin por la amenaza de la IA y el miedo inunda el mercado.",
    "data": "2026-12-03T10:27:59+00:00",
@@ -13121,9 +13230,20 @@
     "Política espanyola.: Rallo repassa l'informe de 154 pàgines de la UCO que demana investigar Pedro Sánchez pel seu possible vincle amb la trama de Leire Díez, amb quatre nivells d'indicis que van de beneficiari a partícip en les decisions del grup.",
     "Bitcoin.: Bitcoin al día explica la caiguda del 8,17% del bitcoin després que la NSA avisés que la IA pot posar en risc alguns sistemes criptogràfics, cosa que qüestiona un dels tres pilars de valor de l'actiu, la seguretat."
    ]
+  },
+  "2026-12-04": {
+   "titular": "L'amenaça quàntica desencadena l'esfondrament de bitcoin: la por no és la criptografia, són els 7 milions de monedes perdudes",
+   "punts": [
+    "Amenaça quàntica: un comunicat de la NSA, CISA i la Casa Blanca, avalat per vuit grans tecnològiques (Anthropic entre elles), demana accelerar el canvi de criptografia. Marc Vidal i Bitcoin al día coincideixen en situar-hi l'origen de la caiguda de bitcoin.",
+    "Caiguda històrica: bitcoin ha perdut entre un 18% i un 20% en dos dies, trencant per primera vegada la línia de tendència alcista de llarg termini, segons Bitcoin al día; Marc Vidal xifra la caiguda inicial en un 12% i més de 4.000 dòlars en poques hores.",
+    "El veritable risc, segons tots dos canals: no és que es trenqui la criptografia avui, sinó que els bitcoins perduts o inactius (uns 6-7 milions, part de l'era Satoshi) acabin hackejats o surtin de cop al mercat, mentre no hi hagi consens sobre congelar-los per sempre.",
+    "Diferència amb les altcoins: Bitcoin al día destaca que les altcoins, centralitzades, poden decidir i actualitzar-se ràpid i per això cauen molt menys o fins i tot pugen; bitcoin, sense una autoritat central, necessita consens i per això pateix més.",
+    "Grans tenidors dubtant: Marc Vidal i Bitcoin al día apunten tots dos que Meta Planet redueix objectius i podria vendre part de les seves tinences, i que MicroStrategy porta mesos prioritzant reduir deute per sobre de comprar més bitcoin.",
+    "Propostes sobre la taula: Marc Vidal explica la BIP 361 (congelar monedes no mogudes, amb via de recuperació), controvertida per assemblar-se a una confiscació; Bitcoin al día apunta que si s'acorda que els 7 milions perduts quedin perduts per sempre, el preu podria reaccionar amb força."
+   ]
   }
  },
- "actualitzat": "2026-12-03T11:48:52.346Z",
+ "actualitzat": "2026-12-04T11:46:12.363Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
