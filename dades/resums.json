@@ -1,6 +1,188 @@
 {
  "videos": [
   {
+   "id": "pf9wymIDAHg",
+   "titol": "Bitcoin. Panorama muy complicado.",
+   "data": "2026-12-05T10:43:35+00:00",
+   "canal": "btcdia",
+   "durada": 648,
+   "idioma": "es",
+   "resum": "Bitcoin ha trencat tots els suports i la línia de tendència de llarg termini, cosa que mai havia passat: ja no és una correcció dins un mercat alcista sinó un mercat baixista real. L'autor veu la situació molt perillosa, sense suports propers i amb una pèrdua de confiança que costarà de recuperar.",
+   "punts": [
+    {
+     "text": "Vela setmanal nefasta: s'han perdut tots els suports i la línia de tendència que passava pels 48.100. El preu ha tocat un mínim de 42.000 i ara cotitza a 44.690, sense força per rebotar.",
+     "t": 6
+    },
+    {
+     "text": "El deteriorament no és nou: entre octubre de 2025 i febrer de 2026, amb la resta de mercats pujant, Bitcoin ja va caure de 126.000 a 60.000, un senyal d'alarma que molta gent va ignorar pensant que era normal dins el cicle.",
+     "t": 67
+    },
+    {
+     "text": "Per primera vegada s'ha trencat la tendència de llarg termini de Bitcoin: no és una correcció dins un mercat alcista, com en caigudes anteriors, sinó un mercat baixista de debò. Comprar ara seria \"agafar el ganivet mentre cau\".",
+     "t": 190
+    },
+    {
+     "text": "Si es perd el mínim de 42.000, el primer suport important és la zona dels 30.500, i els següents serien 25.000 i després 22.000-19.700: molt lluny del preu actual.",
+     "t": 160
+    },
+    {
+     "text": "La por s'ha estès encara que la \"amenaça\" contra Bitcoin no sigui real ara mateix; la solució (implementació prevista per a finals de gener) trigarà almenys 6 mesos més a validar-se i provar-se, una incertesa que el mercat no està aguantant.",
+     "t": 250
+    },
+    {
+     "text": "Per recuperar la caiguda des dels 87.000 caldria pràcticament duplicar el preu, cosa que ara mateix veu molt difícil; qui hi vulgui entrar a llarg termini s'ha de plantejar horitzons de 10 anys.",
+     "t": 312
+    },
+    {
+     "text": "Grans inversors institucionals com MicroStrategy i Metaplanet estan molt endeutats i no poden seguir comprant per sostenir el preu; Metaplanet ja ha anunciat que vendrà un 15% de les seves posicions.",
+     "t": 434
+    },
+    {
+     "text": "Aquest cap de setmana és clau: si Bitcoin no rebota ara, és molt probable que la setmana vinent es perdin els 42.000 i caigui molt més avall, perquè no hi ha suports ni demanda per sota.",
+     "t": 495
+    }
+   ],
+   "dades": [
+    "Mínim recent: 42.000 $",
+    "Preu actual: 44.690 $",
+    "Caiguda des de 126.000 $ fins 60.000 $ (oct 2025-feb 2026)",
+    "Propers suports: 30.500 / 25.000 / 22.000-19.700 $",
+    "Metaplanet vendrà un 15% de les seves posicions"
+   ],
+   "conclusio": "L'autor recomana prudència: si hi ha rebot, ell l'aprofitaria per sortir, ja que la situació és molt perillosa i no hi ha garanties que el mercat hagi tocat fons.",
+   "temes": [
+    "bitcoin",
+    "anàlisi tècnica",
+    "mercat baixista",
+    "microstrategy",
+    "metaplanet",
+    "suports i resistències"
+   ],
+   "lot": "2026-12-05"
+  },
+  {
+   "id": "tzaCX_s7maU",
+   "titol": "¿Puede la inteligencia artificial destruir Bitcoin?",
+   "data": "2026-12-04T22:18:28+00:00",
+   "canal": "rallo",
+   "durada": 1197,
+   "idioma": "es",
+   "resum": "La NSA i vuit grans tecnològiques han alertat que avenços matemàtics de la intel·ligència artificial podrien comprometre la criptografia que protegeix Bitcoin, fet que ha provocat una caiguda de fins al 14% en un dia. Rallo explica que no és el final de Bitcoin: hi ha solucions tècniques, però el problema real és que Bitcoin, al ser descentralitzat, no té qui decideixi ni executi el canvi de criptografia a temps.",
+   "punts": [
+    {
+     "text": "La NSA ha ordenat canviar de seguida la criptografia dels sistemes de seguretat nacional dels EUA, al·legant descobriments matemàtics comunicats per empreses d'IA. Vuit tecnològiques (Google, Microsoft, Apple, OpenAI, Anthropic, Amazon, Cloudflare i Oracle) han donat suport a l'avís. Bitcoin ha caigut fins un 14% en un dia, a mínims de dos anys.",
+     "t": 0
+    },
+    {
+     "text": "El comunicat conjunt (NSA, Casa Blanca i agència de ciberseguretat) diu que els models d'IA han resolt problemes matemàtics oberts durant dècades i que afecten part de la criptografia actual, però que l'amenaça no és, de moment, \"immediata ni generalitzada\".",
+     "t": 61
+    },
+    {
+     "text": "No se sap quins algoritmes, quins laboratoris ni quins avenços concrets hi ha darrere, ni de quant temps es disposa. El rumor més sòlid parla d'una troballa encara no publicada que podria trencar RSA i les corbes el·líptiques, el mateix tipus de matemàtiques que protegeix Bitcoin.",
+     "t": 153
+    },
+    {
+     "text": "La seguretat de Bitcoin es basa en un problema matemàtic d'un sol sentit (corbes el·líptiques) que ningú ha sabut invertir en 40 anys. Hi ha dues vies de risc: l'ordinador quàntic (que s'ha accelerat molt: Google ha rebaixat l'estimació de qubits necessaris de 10 milions a menys de mig milió) i, més nova i perillosa, que la pròpia IA trobi una drecera matemàtica executable amb ordinadors normals.",
+     "t": 306
+    },
+    {
+     "text": "Ja existeixen sistemes de signatura resistents a aquests dos riscos i Bitcoin els podria incorporar; el problema no és tècnic sinó de governança: a diferència de Google (data límit 2029) o Solana (març de 2027), ningú té l'autoritat per decidir ni fixar un calendari de canvi a Bitcoin.",
+     "t": 610
+    },
+    {
+     "text": "Canviar la criptografia de Bitcoin exigeix l'acord de desenvolupadors, miners, exchanges, fabricants de monederos i milions d'usuaris; les propostes de migració encara estan en fase d'esborrany, i la més polèmica congelaria les monedes no migrades, incloses les de Satoshi Nakamoto.",
+     "t": 731
+    },
+    {
+     "text": "El risc real és que arribi una solució matemàtica o quàntica abans que Bitcoin aconsegueixi migrar i executar el canvi (que requereix que cada propietari mogui els seus fons amb la seva pròpia clau), no que no existeixi solució tècnica.",
+     "t": 791
+    },
+    {
+     "text": "Un escenari molt més radical i existencial seria que es demostrés que P=NP amb un mètode barat d'executar: cauria tota la criptografia d'internet, la banca online i el comerç electrònic, i només sobreviurien mètodes físics com l'efectiu, un notari o l'or.",
+     "t": 884
+    }
+   ],
+   "dades": [
+    "Bitcoin ha caigut fins un 14% en un dia, a mínims de 2 anys",
+    "Estimació de qubits necessaris: de 10 milions a menys de 500.000",
+    "Google fixa 2029 com a límit per migrar la seva criptografia; Solana, març de 2027",
+    "8 tecnològiques han donat suport a l'avís de la NSA"
+   ],
+   "conclusio": "No és, avui per avui, el final de Bitcoin: existeixen solucions criptogràfiques, però cal vigilar de prop si la IA arriba a trencar-les abans que la comunitat descentralitzada de Bitcoin aconsegueixi posar-se d'acord i executar la migració a temps.",
+   "temes": [
+    "bitcoin",
+    "criptografia",
+    "intel·ligència artificial",
+    "nsa",
+    "ordinadors quàntics",
+    "p versus np"
+   ],
+   "lot": "2026-12-05"
+  },
+  {
+   "id": "x_-84goemFI",
+   "titol": "El euro digital ya no tiene fecha, pero la gran batalla por tu libertad acaba de empezar",
+   "data": "2026-12-04T19:00:27+00:00",
+   "canal": "vidal",
+   "durada": 1087,
+   "idioma": "es",
+   "resum": "El BCE ha retirat el 2029 com a data d'emissió de l'euro digital perquè la llei segueix encallada a Brussel·les, però manté el pilot per a la segona meitat de 2027 amb 36 entitats ja seleccionades. Marc Vidal sosté que no és un fre sinó una carrera: s'està construint tot el sistema abans que la llei existeixi, de manera que quan arribi la norma només podrà legalitzar el que ja estigui muntat.",
+   "punts": [
+    {
+     "text": "L'informe anual del BCE ja no esmenta el 2029 com a any de la primera emissió de l'euro digital; ara diu que dependrà de la llei, que segueix sense acord entre Parlament, Consell i Comissió després de la reunió de novembre. Tot i això, el pilot amb 36 bancs i empreses de pagament seleccionats continua previst per a la segona meitat de 2027.",
+     "t": 0
+    },
+    {
+     "text": "El juny passat, Piero Cipollone (BCE) havia plantejat una seqüència clara: primer llei (abans de fi de 2026), després pilot (27) i finalment emissió (29). Sis mesos després la llei no hi és, però el pilot segueix endavant: l'ordre s'ha invertit sense anunciar-ho.",
+     "t": 245
+    },
+    {
+     "text": "Es van presentar més de 50 entitats i se'n van triar 36 per provar l'euro digital 12 mesos en comerços físics, en línia i mòbils. El BCE ja ha signat acords marc per uns 1.100 milions d'euros (octubre 2025) i ha escollit els dos proveïdors de xarxa (30 d'octubre), tot i que diu que de moment no hi ha cap pagament ferm.",
+     "t": 276
+    },
+    {
+     "text": "Christine Lagarde deixa el BCE el 7 de febrer, 9 mesos abans d'acabar el mandat, per motius que semblen polítics (el seu nom sona per presidir el Fòrum Econòmic Mundial de Davos). El seu successor, l'espanyol Pablo Hernández de Cos, havia dit el 2023 que emetre un euro digital no era \"una necessitat apremiant\".",
+     "t": 400
+    },
+    {
+     "text": "Mentre l'euro digital espera la llei, un grup de grans bancs d'Alemanya, França, Bèlgica i Països Baixos han llançat la cartera de pagament privada Wero (juliol de 2024), que a l'agost ja superava els 57 milions d'usuaris i preveu saltar a botigues físiques el 2027, el mateix any del pilot del BCE.",
+     "t": 551
+    },
+    {
+     "text": "El ponent del Parlament Europeu Fernando Navarrete havia proposat que la versió en línia de l'euro digital només arribés si no hi havia una solució de pagaments privada europea; va retirar aquesta condició al març de 2026 després de negociacions a porta tancada amb el BCE i la Comissió.",
+     "t": 581
+    },
+    {
+     "text": "Queden preguntes sense resposta oficial: el cost estimat oscil·la entre els 18.000 milions d'euros d'un estudi de la banca i els 4.000-6.000 milions que calcula el BCE, i encara no se sap qui pagaria la diferència si la llei surt diferent del que ja s'ha contractat.",
+     "t": 671
+    },
+    {
+     "text": "Precedents d'altres bancs centrals: l'e-peso d'Uruguai (pilot el 2017) es va aturar el 2018 i el país segueix oficialment en fase pilot; Brasil, amb el PIX com a èxit, va apagar la plataforma blockchain de la seva moneda digital Drex el 2025 per costos i dubtes de privacitat.",
+     "t": 702
+    },
+    {
+     "text": "A la llei encara li queden per decidir qüestions clau: quants euros digitals podrà tenir cada persona, si es podran tenir en diversos bancs alhora, si els comerços estaran obligats a acceptar-los i quant podran cobrar bancs i comerços per cada pagament.",
+     "t": 883
+    }
+   ],
+   "dades": [
+    "Pilot previst per a la segona meitat de 2027, amb 36 entitats",
+    "Acords marc del BCE: ~1.100 milions d'euros (octubre 2025)",
+    "Wero: més de 57 milions d'usuaris (agost 2026)",
+    "Cost estimat: 18.000 M€ (banca) vs 4.000-6.000 M€ (BCE)"
+   ],
+   "conclusio": "Marc Vidal hi veu l'inici d'una batalla clau per la llibertat financera: demana defensar l'efectiu, protestar i pressionar els polítics abans que la llei arribi quan ja no hi hagi res a decidir, perquè el disseny tècnic ja estarà muntat.",
+   "temes": [
+    "euro digital",
+    "bce",
+    "cbdc",
+    "wero",
+    "banca central",
+    "privacitat financera"
+   ],
+   "lot": "2026-12-05"
+  },
+  {
    "id": "pu0X2jDnPck",
    "titol": "Bitcoin. El problema en realidad son los 7 millones de Bitcoin que se estima que están perdidos.",
    "data": "2026-12-04T09:53:12+00:00",
@@ -13241,9 +13423,19 @@
     "Grans tenidors dubtant: Marc Vidal i Bitcoin al día apunten tots dos que Meta Planet redueix objectius i podria vendre part de les seves tinences, i que MicroStrategy porta mesos prioritzant reduir deute per sobre de comprar més bitcoin.",
     "Propostes sobre la taula: Marc Vidal explica la BIP 361 (congelar monedes no mogudes, amb via de recuperació), controvertida per assemblar-se a una confiscació; Bitcoin al día apunta que si s'acorda que els 7 milions perduts quedin perduts per sempre, el preu podria reaccionar amb força."
    ]
+  },
+  "2026-12-05": {
+   "titular": "Bitcoin s'enfonsa entre l'alarma criptogràfica de la IA i el trencament tècnic de suports, mentre a Europa l'euro digital avança sense llei.",
+   "punts": [
+    "Caiguda de Bitcoin: tant Juan Ramón Rallo com Bitcoin al día coincideixen en que la situació de Bitcoin és molt delicada ara mateix, encara que per motius diferents. Rallo se centra en l'origen de la caiguda (fins a un 14% en un dia): l'alerta de la NSA i vuit tecnològiques sobre avenços d'IA que podrien trencar la criptografia de corbes el·líptiques que protegeix Bitcoin, tot i que explica que existeixen solucions tècniques i el problema real és la governança descentralitzada de Bitcoin, no la falta de solució.",
+    "Anàlisi tècnica: Bitcoin al día constata que el preu ha trencat tots els suports i la línia de tendència de llarg termini per primera vegada, obrint un mercat baixista real (no una correcció), amb el mínim recent a 42.000$ i propers suports molt més avall, a 30.500$, 25.000$ i 19.700-22.000$.",
+    "Governança de Bitcoin: Rallo subratlla que, a diferència de Google (límit 2029) o Solana (límit març 2027), Bitcoin no té cap autoritat que pugui decidir i executar a temps un canvi de criptografia, el que converteix el risc en un problema de terminis, no d'inexistència de solució.",
+    "Euro digital: Marc Vidal denuncia que el BCE ha retirat el 2029 com a data d'emissió per manca de llei, però manté el pilot per a 2027 amb 36 entitats ja seleccionades i més de 1.100 milions d'euros compromesos, de manera que la llei arribarà quan el sistema ja estigui muntat.",
+    "Canvi a la presidència del BCE: Christine Lagarde deixa el càrrec el 7 de febrer, abans d'hora, i el seu successor, Pablo Hernández de Cos, havia dit el 2023 que l'euro digital no era una necessitat urgent; tot i això, Vidal no espera que el relleu freni el projecte."
+   ]
   }
  },
- "actualitzat": "2026-12-04T11:46:12.363Z",
+ "actualitzat": "2026-12-05T11:47:32.134Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
