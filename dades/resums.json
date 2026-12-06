@@ -1,6 +1,65 @@
 {
  "videos": [
   {
+   "id": "dPpEG3sjnX4",
+   "titol": "El fin de Podemos: la advertencia que Iglesias y Monedero no quisieron escuchar",
+   "data": "2026-12-05T18:49:43+00:00",
+   "canal": "rallo",
+   "durada": 1220,
+   "idioma": "es",
+   "resum": "Rallo analiza el colapso electoral de Podemos (del 20% de los votos en 2015 al 0,3% en 2026) y usa la 'ley de hierro de las oligarquías' de Robert Michels para explicar por qué las cuatro 'vacunas' internas del partido contra la oligarquización estaban condenadas a fracasar desde el principio.",
+   "punts": [
+    {
+     "text": "Podemos pasó de más de 5 millones de votos (20%) en 2015 a apenas 90.000 votos (0,3%) en las elecciones de 2026, un 98% de pérdida de apoyo en una década.",
+     "t": 60
+    },
+    {
+     "text": "Irene Montero anunció que dejaba la política activa la misma noche electoral, y 5 días después Jone Belarra dimitió como secretaria general; en marzo habrá una asamblea extraordinaria para repensar o disolver el partido.",
+     "t": 123
+    },
+    {
+     "text": "Juan Carlos Monedero acusa a Iglesias, Montero y Belarra de haber dilapidado 5 millones de votos y pide que toda la dirección dimita, mientras invoca la 'ley de hierro de las oligarquías' que ya le advirtió Miguel Anxo Bastos en 2015-2016.",
+     "t": 186
+    },
+    {
+     "text": "La ley de hierro de las oligarquías, formulada por Robert Michels en 1911, sostiene que todo partido grande termina gobernado por una minoría porque gestionar el día a día exige delegar, y quien delega acumula información, dinero y control de la comunicación.",
+     "t": 371
+    },
+    {
+     "text": "Primera vacuna fallida: la consulta a las bases. El referéndum sobre el chalet de Galapagar en 2018 se convirtió en un plebiscito sobre la continuidad de Iglesias y Montero, que lo ganaron con casi el 70% y reforzaron su poder interno.",
+     "t": 525
+    },
+    {
+     "text": "Segunda y tercera vacunas fallidas: el tope de tres salarios mínimos se eliminó en el código ético de 2020, y la limitación de mandatos (8 años, ampliable a 12) se abrió a superarse mediante consulta al convertirse en partido de gobierno.",
+     "t": 753
+    },
+    {
+     "text": "Cuarta vacuna fallida: los círculos de Podemos, la democracia directa heredada del 15M, fueron neutralizados por la dirección apelando a la masa de inscritos que votaba por internet, hasta quedar aplastados por las estructuras verticales.",
+     "t": 956
+    },
+    {
+     "text": "Rallo concluye que, frente a la izquierda radical que confía en vacunas democráticas inútiles, la respuesta liberal no es impedir la oligarquización (inevitable) sino limitar el poder que esa oligarquía puede ejercer sobre terceros.",
+     "t": 1047
+    }
+   ],
+   "dades": [
+    "De 5 millones de votos (20%) en 2015 a 90.000 (0,3%) en 2026",
+    "98% de los votos perdidos en una década",
+    "Más de 180.000 militantes votaron en el referéndum del chalet de Galapagar, casi el 70% a favor de Iglesias y Montero",
+    "Chalet de Galapagar comprado por más de 600.000 €"
+   ],
+   "conclusio": "Rallo recomienda no confiar en mecanismos internos de democracia directa para evitar la oligarquización de las organizaciones, sino centrarse en limitar el poder que cualquier oligarquía, inevitable, puede ejercer sobre el resto de la sociedad.",
+   "temes": [
+    "podemos",
+    "ley de hierro de las oligarquías",
+    "robert michels",
+    "izquierda",
+    "pablo iglesias",
+    "irene montero"
+   ],
+   "lot": "2026-12-06"
+  },
+  {
    "id": "pf9wymIDAHg",
    "titol": "Bitcoin. Panorama muy complicado.",
    "data": "2026-12-05T10:43:35+00:00",
@@ -13433,9 +13492,17 @@
     "Euro digital: Marc Vidal denuncia que el BCE ha retirat el 2029 com a data d'emissió per manca de llei, però manté el pilot per a 2027 amb 36 entitats ja seleccionades i més de 1.100 milions d'euros compromesos, de manera que la llei arribarà quan el sistema ja estigui muntat.",
     "Canvi a la presidència del BCE: Christine Lagarde deixa el càrrec el 7 de febrer, abans d'hora, i el seu successor, Pablo Hernández de Cos, havia dit el 2023 que l'euro digital no era una necessitat urgent; tot i això, Vidal no espera que el relleu freni el projecte."
    ]
+  },
+  "2026-12-06": {
+   "titular": "Rallo explica per què Podemos no podia esquivar la llei de hierro de les oligarquies",
+   "punts": [
+    "Podemos: Rallo repassa el col·lapse electoral del partit, de 5 milions de vots (20%) el 2015 a 90.000 (0,3%) el 2026, amb les dimissions en cadena d'Irene Montero i Jone Belarra.",
+    "Ley de hierro de las oligarquías: amb el llibre de Robert Michels de 1911, Rallo mostra per què les quatre «vacunes» internes de Podemos (consulta a les bases, tope salarial, limitació de mandats, cercles) estaven condemnades a fracassar.",
+    "Conclusió: Rallo defensa que, en lloc de confiar en vacunes democràtiques inútils, cal limitar el poder que l'oligarquia inevitable de qualsevol organització pot exercir sobre tercers."
+   ]
   }
  },
- "actualitzat": "2026-12-05T11:47:32.134Z",
+ "actualitzat": "2026-12-06T11:46:42.803Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
@@ -13717,6 +13784,30 @@
     "Eleccions. Resultat de les eleccions generals espanyoles del 29 de novembre, amb pràcticament totes les enquestes apuntant a majoria absoluta de PP i Vox, segons Rallo.",
     "Borsa tecnològica. Com evolucioni el cost de finançament (bo dels EUA a 10 anys, prima de risc de les grans tecnològiques) determinarà si continua la volatilitat de les accions de la IA, segons Rallo.",
     "Binance. Data límit del 29 de novembre per retirar fons de Binance a Espanya, Polònia, Itàlia i França sense comissions, abans del tancament definitiu el 31 de desembre."
+   ]
+  },
+  "2026-12-06": {
+   "des_de": "2026-11-30",
+   "titular": "La setmana del col·lapse de bitcoin per l'amenaça quàntica i la caiguda en cadena de Sánchez i Podemos",
+   "punts": [
+    "Crisi política espanyola: la victòria històrica de PP, Vox i Se acabó la fiesta (més del 50% dels vots, 30/11) desencadena la dimissió de Sánchez (Rallo, Vidal, 1/12), la investigació de la UCO sobre el seu possible vincle amb la trama de Leire Díez (Rallo, 3/12) i, finalment, el col·lapse de Podemos amb les dimissions de Montero i Belarra (Rallo, 6/12).",
+    "Esfondrament de bitcoin per l'amenaça quàntica: des que la NSA i vuit tecnològiques alerten que la IA podria trencar la criptografia que protegeix bitcoin (3/12), l'actiu encadena caigudes de fins al 18-20% en dos dies i trenca la línia de tendència alcista de llarg termini (Bitcoin al día, Marc Vidal, Rallo, 4-5/12).",
+    "Vigilància digital a Europa: Marc Vidal denuncia l'intent de tancar el chat control a porta tancada el 8 de desembre (2/12) i l'avanç de l'euro digital sense llei pròpia, amb el pilot de 2027 ja comprometut amb 36 entitats (5/12).",
+    "Economia i inversió: Rallo i Pablo Gil analitzen el llegat de Warren Buffett arran de la seva mort (3/12), mentre Vidal argumenta que la IA està acabant amb el model de cobrament per hores en molts oficis (3/12)."
+   ],
+   "coincideixen": [
+    "Sánchez: Rallo i Vidal coincideixen que deixa Espanya i el PSOE en una situació molt pitjor que quan hi va arribar (1/12).",
+    "Bitcoin: Rallo, Vidal i Bitcoin al día coincideixen que l'origen de la caiguda és l'alerta de la NSA sobre l'amenaça quàntica a la criptografia de bitcoin (3-5/12)."
+   ],
+   "discrepen": [
+    "Sánchez: Rallo posa l'accent en la destrucció de tot l'espai de l'esquerra espanyola, mentre Vidal se centra en l'herència econòmica (sense pressupostos des de 2023 i sense fons europeus a partir de gener) (1/12).",
+    "Bitcoin: Rallo diu que el problema real és la governança descentralitzada de bitcoin i no la falta de solució tècnica, mentre Bitcoin al día se centra en l'anàlisi tècnica dels suports trencats i el mercat baixista (5/12)."
+   ],
+   "a_vigilar": [
+    "Bitcoin: si continua la caiguda, els pròxims suports tècnics són 30.500$, 25.000$ i 19.700-22.000$ (Bitcoin al día, 5/12).",
+    "Chat control: la presidència irlandesa del Consell vol tancar l'acord el 8 de desembre (Marc Vidal, 2/12).",
+    "BCE: Christine Lagarde deixa la presidència el 7 de febrer, amb Pablo Hernández de Cos com a successor (Marc Vidal, 5/12).",
+    "Podemos: assemblea ciutadana extraordinària convocada per març per decidir si es dissol o es reconverteix el partit (Rallo, 6/12)."
    ]
   }
  }
