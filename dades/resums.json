@@ -1,6 +1,226 @@
 {
  "videos": [
   {
+   "id": "19k_hxKjKO4",
+   "titol": "Bitcoin. El mercado rebota y tendrá gasolina hasta que se liquiden los cortos. Dos fechas a seguir.",
+   "data": "2026-12-07T09:20:48+00:00",
+   "canal": "btcdia",
+   "durada": 858,
+   "idioma": "es",
+   "resum": "El mercat de Bitcoin rebota un 4,32% després d'allunyar-se del mínim setmanal, en un moviment que l'autor considera temporal i alimentat per la liquidació de posicions curtes. Assenyala el 15 de desembre i el 25 de gener com a possibles punts d'inflexió i no descarta nous mínims cap a mitjans de l'any vinent.",
+   "punts": [
+    {
+     "text": "Rebot: el mercat puja un 4,32% i s'allunya del mínim de la setmana, el que evita (de moment) la pèrdua dels 40.000.",
+     "t": 5
+    },
+    {
+     "text": "IA i criptografia: OpenAI i Anthropic diuen que la criptografia té debilitats però no afronta cap amenaça immediata; la NSA sospesa restringir la recerca en criptografia amb IA.",
+     "t": 67
+    },
+    {
+     "text": "Previsió: no creu que aquest sigui el mínim definitiu; situa els possibles mínims cap al juny de l'any vinent.",
+     "t": 371
+    },
+    {
+     "text": "Dates clau: el 15 de desembre i, sobretot, el 25 de gener, com a possibles punts d'inflexió del preu.",
+     "t": 403
+    },
+    {
+     "text": "Gasolina del rebot: el moviment depèn de la liquidació de posicions curtes apalancades; quan s'esgoti, espera que el mercat torni a caure.",
+     "t": 466
+    },
+    {
+     "text": "Resistències: 55.000 i 60.300 com a nivells intermedis, i 66.532 com a sostre probable del rebot.",
+     "t": 590
+    },
+    {
+     "text": "Altcoins: BGB, BNB, Cardano i ZK retrocedeixen després de pujar per la narrativa de resistència als ordinadors quàntics, que considera no diferencial perquè totes acabaran adoptant-la.",
+     "t": 741
+    }
+   ],
+   "dades": [
+    "Rebot del 4,32%",
+    "Resistències a 55.000, 60.300 i 66.532 $",
+    "Dates clau: 15/12 i 25/1",
+    "ZK cau un 4,58%"
+   ],
+   "conclusio": "El mercat ha entrat en un rebot temporal gràcies a la liquidació de curts, però l'autor no descarta nous mínims cap a mitjans de 2027; recomana vigilar el 15 de desembre i el 25 de gener com a punts d'inflexió.",
+   "temes": [
+    "bitcoin",
+    "mercat cripto",
+    "anàlisi tècnica",
+    "intel·ligència artificial",
+    "criptografia",
+    "altcoins"
+   ],
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "MJkRptU_u3s",
+   "titol": "La herencia envenenada de Pedro Sánchez: ¿deja una España mejor?",
+   "data": "2026-12-06T19:12:19+00:00",
+   "canal": "rallo",
+   "durada": 1232,
+   "idioma": "es",
+   "resum": "Rallo analitza l'afirmació de Pedro Sánchez de deixar una Espanya millor que el 2018 i constata que, encara que algunes xifres macro (PIB per capita, atur, desigualtat) han millorat lleugerament, l'habitatge, la pressió fiscal, els serveis públics i la productivitat han empitjorat. Conclou que l'economia espanyola queda estancada i amb una 'bomba' pendent al sistema de pensions.",
+   "punts": [
+    {
+     "text": "Sánchez diu que deixa un país millor que el 2018; l'esquerra ho atribueix sobretot a bulos de la «fachosfera», però Rallo revisa les xifres una a una.",
+     "t": 0
+    },
+    {
+     "text": "Millores reals però modestes: PIB per capita +6,2% acumulat en 7 anys (menys d'1% anual), atur del 15,2% (2018) al 9,87% (2026, encara que repunta al 10,18% al tercer trimestre), i reducció de la desigualtat (índex Gini de 33,2 a 30,8).",
+     "t": 62
+    },
+    {
+     "text": "La productivitat per treballador ha empitjorat i el salari mitjà després d'impostos és més baix que el 2018: l'augment de renda de les llars ve de tenir més membres treballant, no de millors sous.",
+     "t": 403
+    },
+    {
+     "text": "Habitatge: preus de compra +70% i lloguers +50% des de 2018; l'esforç hipotecari puja del 31% al 38% i els propietaris de 30-44 anys baixen del 60,7% al 53,1%.",
+     "t": 485
+    },
+    {
+     "text": "Pressió fiscal: del 35,2% al 38,1% del PIB, i la cunya fiscal del 39,4% al 41,4%; els impostos absorbeixen bona part de l'augment d'ingressos de les famílies.",
+     "t": 590
+    },
+    {
+     "text": "Serveis públics pitjors tot i pagar més impostos: les llistes d'espera quirúrgica pugen de 584.000 a 897.000 pacients, el temps d'espera mitjà de 93 a 124 dies, i la nota de PISA cau a mínims històrics (lectura: 451 punts).",
+     "t": 808
+    },
+    {
+     "text": "El dèficit contributiu de la Seguretat Social puja un 72% (de 33.000 a 57.000 milions d'euros) i el deute de la Seguretat Social passa de 41.000 a 136.000 milions; per a Rallo és la 'bomba' que el proper govern haurà de desactivar.",
+     "t": 993
+    }
+   ],
+   "dades": [
+    "Atur: 15,2% (2018) → 9,87% (2026)",
+    "Preus d'habitatge: compra +70%, lloguer +50%",
+    "Pressió fiscal: 35,2% → 38,1% del PIB",
+    "Dèficit contributiu de pensions: +72% (33.000M€ → 57.000M€)"
+   ],
+   "conclusio": "Rallo sosté que, més enllà de la imatge superficial de millora, Espanya queda amb una economia d'estancament de productivitat, pitjor habitatge i serveis públics, i una 'bomba' al sistema de pensions que condicionarà el pròxim govern.",
+   "temes": [
+    "economia espanyola",
+    "pedro sánchez",
+    "pensions",
+    "habitatge",
+    "fiscalitat",
+    "pisa"
+   ],
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "NJ-dHZgzB-o",
+   "titol": "Crisis de la vivienda: ¿se repite 2008? Invertir en inmobiliario hoy",
+   "data": "2026-12-06T17:00:28+00:00",
+   "canal": "pablogil",
+   "durada": 3163,
+   "idioma": "es",
+   "resum": "Pablo Gil entrevista Kepa, fundador de Categora (20 anys invertint en immobles), sobre si la crisi actual de l'habitatge s'assembla a la de 2007-2008. Kepa defensa que els símptomes són radicalment diferents (molt menys deute, bancs prudents) i explica el seu model d'inversió en actius terciaris en lloc de residencials per esquivar la inseguretat regulatòria.",
+   "punts": [
+    {
+     "text": "2026 no és 2008: aleshores el problema era l'excés de deute; ara el 70-80% de les compres de Categora es fan sense finançament i els bancs són molt més prudents en concedir hipoteques.",
+     "t": 733
+    },
+    {
+     "text": "Model Categora: compra d'immobles terciaris (no residencials, tipus apartaments-estudi flexibles) amb gestió totalment delegada i horitzó de 7 anys; ticket mitjà d'entrada d'uns 175.000 €, amb rendibilitat fixa d'un 4% més una variable d'entorn al 2% (que pot arribar al 10%).",
+     "t": 979
+    },
+    {
+     "text": "Per què terciari i no residencial: transformar l'ús d'un habitatge residencial genera malestar social i conflictes amb els ajuntaments; l'actiu terciari és pura activitat econòmica, sense sostre de preu ni rigidesa de contractes de 5 anys.",
+     "t": 1193
+    },
+    {
+     "text": "Risc pel costat de l'oferta: si el cost dels materials i la mà d'obra segueix pujant, encara que hi hagi demanda l'oferta es farà massa cara; la via d'ajust sol ser l'abaratiment del preu del sòl.",
+     "t": 763
+    },
+    {
+     "text": "El dèficit d'habitatge a Espanya, segons el Banc d'Espanya, és de 750.000-800.000 unitats i podria arribar a un milió d'aquí a un any.",
+     "t": 1346
+    },
+    {
+     "text": "Avís de risc: no existeixen inversions sense risc; en la crisi de 2008 hi va haver inversors (fins i tot a Polònia, país que no va patir caiguda del PIB) que van haver de vendre amb fins a un 30% de pèrdua per manca de liquiditat, no per fonamentals.",
+     "t": 2291
+    },
+    {
+     "text": "Perfil d'inversor recomanat: algú amb uns 300.000-400.000 € d'estalvis que diversifiqui i no hi posi tots els seus diners; Categora planeja internacionalitzar-se (Alemanya, Polònia, Portugal) i entrar al sector energètic (plantes fotovoltaiques amb bateries).",
+     "t": 2810
+    }
+   ],
+   "dades": [
+    "Dèficit d'habitatge a Espanya: 750.000-800.000 unitats (Banc d'Espanya)",
+    "Ticket mitjà d'inversió: 175.000 €",
+    "Rendibilitat: ~4% fixa + 2-10% variable",
+    "70-80% de les compres sense finançament"
+   ],
+   "conclusio": "Kepa conclou que la crisi actual no s'assembla a la de 2008 perquè hi ha molt menys deute i els bancs són prudents, però recorda que no hi ha inversions sense risc i recomana diversificar; defensa el sector terciari enfront del residencial per evitar la inseguretat regulatòria.",
+   "temes": [
+    "habitatge",
+    "inversió immobiliària",
+    "crisi 2008",
+    "mercat de lloguer",
+    "categora",
+    "flex living"
+   ],
+   "lot": "2026-12-07"
+  },
+  {
+   "id": "LQX18bsqJ5c",
+   "titol": "No es posible hackear Bitcoin, y si llegase a serlo el coste podría ser mayor que el beneficio.",
+   "data": "2026-12-06T11:34:34+00:00",
+   "canal": "btcdia",
+   "durada": 1407,
+   "idioma": "es",
+   "resum": "El preu de Bitcoin cau fins a un mínim de 40.832 $ per la por a que carteres antigues de l'època de Satoshi estiguin sent hackejades, un escenari que els experts en criptografia consideren pràcticament impossible ara i poc rendible encara que fos possible. L'autor veu aquest miedo com infundat, però el que realment li preocupa és la pèrdua de la tendència alcista de llarg termini de Bitcoin.",
+   "punts": [
+    {
+     "text": "Por al mercat: es mouen bitcoins de carteres de 2009-2010 (50 BTC cada una) i molta gent creu que estan sent hackejats, cosa que ha agreujat la caiguda fins a 40.832 $.",
+     "t": 5
+    },
+    {
+     "text": "Experts en criptografia: diuen que hackejar Bitcoin ara és impossible i que, encara que algun dia fos viable, costaria tant de temps i diners (fins a 30 anys per desxifrar totes les carteres de Satoshi) que no seria rendible, perquè el preu cauria en descobrir-se.",
+     "t": 67
+    },
+    {
+     "text": "Binance anuncia una actualització postquàntica de seguretat, amb migració a carteres fredes i almenys 10 milions de dòlars destinats a seguretat de la blockchain.",
+     "t": 407
+    },
+    {
+     "text": "Rumor sobre el préstec de Donald Trump avalat amb bitcoins (450 milions de dòlars): hi ha afegit 25 milions més en garantia per evitar la liquidació.",
+     "t": 440
+    },
+    {
+     "text": "Segons Galaxy Research, Bitcoin podria migrar el 99,6% del seu valor a carteres postquàntiques en 16 dies, i la totalitat en 121 dies pel límit d'espai dels blocs.",
+     "t": 471
+    },
+    {
+     "text": "El que realment preocupa l'autor no és aquesta por, sinó la pèrdua de la línia de tendència alcista de llarg termini: cada pujada des de 2021 té menys pendent que l'anterior, senyal de cansament del mercat.",
+     "t": 624
+    },
+    {
+     "text": "Per ones d'Elliott, la caiguda actual (-53,28% des de 87.395 $) és molt similar a la de febrer (-52,46%); si no es perd el mínim de 40.832 $ podria ser el final d'una correcció ABC, però si es perd podria arribar fins als 30.000-31.000 $.",
+     "t": 995
+    }
+   ],
+   "dades": [
+    "Mínim setmanal: 40.832 $",
+    "Caiguda actual: -53,28% (vs -52,46% el febrer)",
+    "Migració completa a postquàntic: 121 dies (Galaxy Research)",
+    "Préstec de Trump: 450 M$ + 25 M$ de garantia addicional"
+   ],
+   "conclusio": "L'autor considera infundada la por a un hackeig imminent de Bitcoin, però li preocupa molt més la ruptura de la tendència alcista de llarg termini; recomana prudència, ja que recuperar els màxims anteriors podria trigar fins a 7 anys.",
+   "temes": [
+    "bitcoin",
+    "criptografia quàntica",
+    "anàlisi tècnica",
+    "mercat cripto",
+    "altcoins",
+    "donald trump"
+   ],
+   "lot": "2026-12-07"
+  },
+  {
    "id": "dPpEG3sjnX4",
    "titol": "El fin de Podemos: la advertencia que Iglesias y Monedero no quisieron escuchar",
    "data": "2026-12-05T18:49:43+00:00",
@@ -13500,9 +13720,19 @@
     "Ley de hierro de las oligarquías: amb el llibre de Robert Michels de 1911, Rallo mostra per què les quatre «vacunes» internes de Podemos (consulta a les bases, tope salarial, limitació de mandats, cercles) estaven condemnades a fracassar.",
     "Conclusió: Rallo defensa que, en lloc de confiar en vacunes democràtiques inútils, cal limitar el poder que l'oligarquia inevitable de qualsevol organització pot exercir sobre tercers."
    ]
+  },
+  "2026-12-07": {
+   "titular": "Bitcoin es recupera entre els dubtes per l'amenaça quàntica, mentre Rallo i Pablo Gil posen el focus en la crisi de l'habitatge a Espanya.",
+   "punts": [
+    "Bitcoin: el mercat rebota un 4,32% després de tocar un mínim de 40.832 $, alimentat per la por -que els experts consideren infundada- a que es puguin hackejar carteres antigues amb ordinadors quàntics; Binance ja anuncia una actualització de seguretat postquàntica.",
+    "Dates clau cripto: el 15 de desembre i, sobretot, el 25 de gener, com a possibles punts d'inflexió; per sota del mínim de 40.832 $ el mercat podria caure fins als 30.000-31.000 $.",
+    "Habitatge: Rallo i l'entrevistat de Pablo Gil coincideixen en la gravetat de la crisi: els preus de compra han pujat un 70% des de 2018 i els lloguers un 50%, mentre el Banc d'Espanya xifra el dèficit d'habitatge en 750.000-800.000 unitats.",
+    "Economia espanyola: Rallo qüestiona el relat de Pedro Sánchez de deixar un país millor que el 2018, assenyalant que la productivitat i el salari real han caigut, la pressió fiscal ha pujat del 35,2% al 38,1% del PIB i el dèficit de pensions s'ha disparat un 72%.",
+    "Inversió immobiliària: l'entrevistat de Pablo Gil defensa que la situació actual no s'assembla a la bombolla de 2008 perquè hi ha molt menys deute i els bancs són prudents, però avisa que no existeixen inversions sense risc."
+   ]
   }
  },
- "actualitzat": "2026-12-06T11:46:42.803Z",
+ "actualitzat": "2026-12-07T11:48:12.938Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
