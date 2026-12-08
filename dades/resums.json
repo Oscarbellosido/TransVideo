@@ -1,6 +1,172 @@
 {
  "videos": [
   {
+   "id": "Ad0Hc2OLgrs",
+   "titol": "Bitcoin. El rebote es débil aun, pero debería al menos llegar hasta 54.000. Reflexión sobre MSTR.",
+   "data": "2026-12-08T10:11:04+00:00",
+   "canal": "btcdia",
+   "durada": 1181,
+   "idioma": "es",
+   "resum": "El rebot de Bitcoin després de la forta caiguda és feble: en un mes ha caigut gairebé un 50% i només ha recuperat un 17%. L'autor reflexiona sobre les compres simbòliques de MicroStrategy i sobre la pèrdua d'interès dels miners, que es passen als centres de dades d'IA.",
+   "punts": [
+    {
+     "text": "Des del 5 de novembre fins al 5 de desembre, Bitcoin ha caigut gairebé un 50%; el rebot posterior és d'només un 17%, feble per a la magnitud de la caiguda.",
+     "t": 646
+    },
+    {
+     "text": "Ionic Digital ven el bitcoin que li quedava per 175 milions de dòlars per finançar centres de dades d'IA; és una amenaça més real a curt termini que els rumors d'atacs quàntics o d'IA.",
+     "t": 36
+    },
+    {
+     "text": "Els desenvolupadors de Bitcoin presenten un disseny d'alt nivell per actualitzar la criptografia davant ordinadors quàntics; no és una amenaça immediata, la solució ja s'està accelerant.",
+     "t": 158
+    },
+    {
+     "text": "MicroStrategy va comprar només 500 bitcoin (24 milions de dòlars) però va gastar 292,7 milions a recomprar deute i accions preferents STRC; per a l'autor és una compra simbòlica que mostra poca confiança real.",
+     "t": 241
+    },
+    {
+     "text": "Al programa de recompra de STRC només li queden uns 600 milions; si segueix el ritme actual s'esgotarà en unes dues setmanes, moment clau per veure si MicroStrategy amplia el programa.",
+     "t": 373
+    },
+    {
+     "text": "Objectiu a curt termini: la línia de tendència baixista cap a la zona dels 54.000; per sobre dels 66.500 ho veu difícil a mig termini mentre no hi hagi més incentius per als miners.",
+     "t": 797
+    },
+    {
+     "text": "Les altcoins que havien pujat contra Bitcoin en els últims dies aniran perdent aquest guany a mesura que Bitcoin es recuperi.",
+     "t": 1072
+    }
+   ],
+   "dades": [
+    "Caiguda del ~50% en un mes (5 nov - 5 des)",
+    "Rebot d'només el 17%",
+    "MicroStrategy: 24M$ en bitcoin vs 292,7M$ en recompra de deute",
+    "Bitcoin cotitzant a 47.681$"
+   ],
+   "conclusio": "La feblesa del rebot no es deu només al FUD sobre IA i ordinadors quàntics, sinó a la pèrdua d'interès dels miners, que es passen als centres de dades d'IA. A curt termini espera arribar a la zona dels 54.000, però per sobre dels 66.500 ho veu difícil a mig termini.",
+   "temes": [
+    "bitcoin",
+    "microstrategy",
+    "mineria",
+    "anàlisi tècnica",
+    "altcoins",
+    "criptografia quàntica"
+   ],
+   "lot": "2026-12-08"
+  },
+  {
+   "id": "CN4cYE4SmN0",
+   "titol": "El fin de internet, otra vez: la IA y el negocio del nuevo efecto 2000",
+   "data": "2026-12-07T19:00:16+00:00",
+   "canal": "vidal",
+   "durada": 1118,
+   "idioma": "es",
+   "resum": "Marc Vidal analitza l'avís sobre vulnerabilitats criptogràfiques que OpenAI i Anthropic van publicar aquesta setmana i que va fer caure Bitcoin un 14-15%. Defensa que el risc és real però que els qui donen l'alarma també són els que en treuen diners, poder i influència, i ho compara amb l'efecte 2000.",
+   "punts": [
+    {
+     "text": "El 2 de desembre la Casa Blanca, la NSA i la CISA van publicar un avís conjunt sobre debilitats en la criptografia; el mateix dia vuit grans tecnològiques (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) van demanar canviar els sistemes de xifrat com més aviat millor.",
+     "t": 157
+    },
+    {
+     "text": "El comunicat d'OpenAI i Anthropic de dissabte deia que les debilitats no són una amenaça immediata per al públic i que els nous estàndards de xifrat no es veuen afectats; tot i això, la notícia va fer caure Bitcoin fins a un 14-15% fins al seu nivell més baix en dos anys.",
+     "t": 219
+    },
+    {
+     "text": "L'avaluació del risc es va fer consultant les mateixes empreses que van trobar el problema; segons Cloudflare, l'atac descrit necessitaria milers de milions de qubits lògics, cosa que avui no existeix enlloc.",
+     "t": 345
+    },
+    {
+     "text": "El NIST ja va publicar els primers estàndards resistents a ordinadors quàntics l'agost de 2024, després de 8 anys avaluant 82 algoritmes; el 73% de les connexions que passen per la xarxa de Cloudflare ja fan servir el nou xifrat.",
+     "t": 313
+    },
+    {
+     "text": "Compara la situació amb l'efecte 2000: un risc real que també va generar un negoci multimilionari (Gartner va estimar 600.000 milions de dòlars en despesa mundial per solucionar-lo).",
+     "t": 561
+    },
+    {
+     "text": "Recorda que la NSA té un historial dubtós (l'estàndard Dual EC DRBG de 2006, retirat el 2014 per sospita de porta posterior, segons els documents de Snowden), cosa que fa necessari llegir aquests avisos amb cautela.",
+     "t": 652
+    },
+    {
+     "text": "Recomana distingir xifrat de signatura, i comprovar si qui anuncia el problema anuncia també la solució que ven la mateixa setmana; si coincideixen, no vol dir que sigui mentida, però cal saber qui guanya amb la por.",
+     "t": 961
+    }
+   ],
+   "dades": [
+    "Bitcoin va caure fins a un 14-15% aquella setmana",
+    "73% de les connexions per Cloudflare ja usen el xifrat nou",
+    "Gartner va estimar 600.000 milions $ de cost mundial de l'efecte 2000",
+    "Cloudflare avança la seva migració completa de 2029 a 2027"
+   ],
+   "conclusio": "El risc criptogràfic és real però encara llunyà en la pràctica; cal llegir aquests avisos sabent que qui alerta del problema sovint també ven la solució, i que la confiança es guanya amb l'historial, no amb titulars.",
+   "temes": [
+    "criptografia",
+    "bitcoin",
+    "intel·ligència artificial",
+    "ciberseguretat",
+    "openai",
+    "anthropic"
+   ],
+   "lot": "2026-12-08"
+  },
+  {
+   "id": "TXRwiMSSKnU",
+   "titol": "Las bombas que Sánchez le deja a Feijóo en la Moncloa",
+   "data": "2026-12-07T18:16:12+00:00",
+   "canal": "rallo",
+   "durada": 1359,
+   "idioma": "es",
+   "resum": "El PP ha enviat al govern en funcions del PSOE un document de 93 peticions pel traspàs de poders. Rallo hi analitza què tem Feijóo que pugui fer Sánchez abans de marxar: indults, decrets de despesa, nomenaments blindats i falta de transparència sobre fons europeus i comptes públics.",
+   "punts": [
+    {
+     "text": "El PP demana al PSOE que no concedeixi indults, pensant en l'exfiscal general García Ortiz; el govern en funcions voldria aprovar-lo el 9 o el 15 de desembre, i un indult és irrevocable un cop firmat.",
+     "t": 127
+    },
+    {
+     "text": "Fins al 23 de desembre, qualsevol decret llei que el govern en funcions aprovi encara es pot convalidar amb la majoria parlamentària que va perdre les eleccions; després, decidirà el nou Congrés amb 186 diputats de PP i Vox.",
+     "t": 342
+    },
+    {
+     "text": "Els decrets que prepara el PSOE pujarien les pensions mínimes al voltant d'un 9% i les no contributives més d'un 14%, i els sous públics per sobre de la inflació, despesa que quedaria consolidada.",
+     "t": 434
+    },
+    {
+     "text": "El PP també reclama que no hi hagi nous nomenaments ni blindatges a Forces Armades, Policia, CNI o ambaixades, ni contractes amb indemnitzacions altes (cas de RTVE), ja que alguns nomenaments (ascensos a general, mandats fixos com el de la CNMC fins al 2032) són irreversibles.",
+     "t": 528
+    },
+    {
+     "text": "Sobre fons europeus: Espanya té pendent de cobrar 25.800 milions d'euros (la petició més alta de la UE) i Brussel·les ha de decidir abans del 31 de desembre, en ple traspàs de poders.",
+     "t": 804
+    },
+    {
+     "text": "El PP exigeix una auditoria de l'estat real dels comptes públics: factures pendents de pagar o de comptabilitzar, pagaments que no són sortides reals de diners, ingressos de 2026 que caldrà retornar el 2027, i avals i riscos que no apareixen al dèficit.",
+     "t": 927
+    },
+    {
+     "text": "La Comissió Europea calcula una desviació fiscal acumulada del 0,9% del PIB el 2026 i de l'1,3% el 2027, el que podria obligar Espanya a un ajust d'almenys 5.000 milions d'euros a la primavera.",
+     "t": 1142
+    }
+   ],
+   "dades": [
+    "93 peticions en un document de 10 pàgines",
+    "25.800 milions € de fons europeus pendents de cobrament",
+    "Pensions mínimes +9%, no contributives +14%",
+    "Ajust fiscal exigit per Brussel·les: almenys 5.000 milions €",
+    "Desviació fiscal: 0,9% del PIB el 2026, 1,3% el 2027"
+   ],
+   "conclusio": "Feijóo no només es trobarà una herència econòmica complicada, sinó una administració parcialment hipotecada pels compromisos de despesa i nomenaments que el PSOE pugui tancar abans de marxar; qui realment en pagarà el cost seran els ciutadans espanyols.",
+   "temes": [
+    "política espanyola",
+    "psoe",
+    "pp",
+    "traspàs de poder",
+    "despesa pública",
+    "fons europeus"
+   ],
+   "lot": "2026-12-08"
+  },
+  {
    "id": "19k_hxKjKO4",
    "titol": "Bitcoin. El mercado rebota y tendrá gasolina hasta que se liquiden los cortos. Dos fechas a seguir.",
    "data": "2026-12-07T09:20:48+00:00",
@@ -13730,9 +13896,19 @@
     "Economia espanyola: Rallo qüestiona el relat de Pedro Sánchez de deixar un país millor que el 2018, assenyalant que la productivitat i el salari real han caigut, la pressió fiscal ha pujat del 35,2% al 38,1% del PIB i el dèficit de pensions s'ha disparat un 72%.",
     "Inversió immobiliària: l'entrevistat de Pablo Gil defensa que la situació actual no s'assembla a la bombolla de 2008 perquè hi ha molt menys deute i els bancs són prudents, però avisa que no existeixen inversions sense risc."
    ]
+  },
+  "2026-12-08": {
+   "titular": "Rallo repassa les bombes que el PSOE deixa a Feijóo mentre Marc Vidal i Bitcoin al día debaten fins a quin punt l'amenaça quàntica justifica la caiguda de bitcoin.",
+   "punts": [
+    "Criptografia i bitcoin: Marc Vidal i Bitcoin al día coincideixen que l'avís d'OpenAI i Anthropic sobre debilitats criptogràfiques, que va fer caure bitcoin fins a un 14-15%, és un risc real però encara llunyà en la pràctica; Marc Vidal hi afegeix que qui dona l'alarma sovint també ven la solució, i Bitcoin al día apunta que la caiguda també respon a un problema diferent i més concret: els miners que es passen als centres de dades d'IA.",
+    "Rebot feble del mercat: Bitcoin al día destaca que, després de caure gairebé un 50% en un mes, bitcoin només ha recuperat un 17%, i situa l'objectiu a curt termini a la zona dels 54.000 dòlars.",
+    "MicroStrategy: Bitcoin al día assenyala que l'empresa va comprar només 500 bitcoin (24 milions de dòlars) mentre gastava 292,7 milions a recomprar deute, un senyal de poca confiança real en la recuperació del preu.",
+    "Traspàs de poders: Rallo detalla el document de 93 peticions que el PP ha enviat al PSOE, que tem indults d'última hora (cas García Ortiz), decrets de despesa aprovats abans del 23 de desembre i nomenaments blindats a l'administració.",
+    "Fons europeus i comptes públics: Rallo apunta que Espanya té pendents de cobrar 25.800 milions d'euros de fons europeus i que Brussel·les podria exigir un ajust fiscal d'almenys 5.000 milions davant una desviació del 0,9% del PIB el 2026."
+   ]
   }
  },
- "actualitzat": "2026-12-07T11:48:12.938Z",
+ "actualitzat": "2026-12-08T11:47:13.393Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
