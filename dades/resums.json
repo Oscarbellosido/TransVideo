@@ -1,6 +1,180 @@
 {
  "videos": [
   {
+   "id": "uE5Bc9dewRw",
+   "titol": "Bitcoin. Decisión tipos en EE.UU. GameStop deja de confiar en Bitcoin como reserva de valor.",
+   "data": "2026-12-09T10:13:44+00:00",
+   "canal": "btcdia",
+   "durada": 1103,
+   "idioma": "es",
+   "resum": "L'autor repassa com GameStop ha liquidat tota la seva posició en bitcoin amb pèrdues, mentre els ETF tornen a captar diners després de sis setmanes de sortides. Analitza el mercat a l'espera de la decisió de tipus de la Fed i revisa els nivells tècnics de bitcoin i les altcoins, que estan perdent el terreny guanyat per un FUD sobre ordinadors quàntics.",
+   "punts": [
+    {
+     "text": "GameStop va liquidar tota la seva posició en bitcoin durant el tercer trimestre, menys de 18 mesos després d'anunciar la primera compra: va vendre 3.858 BTC per 328,7 milions de dòlars i va entregar 863,6 BTC més per liquidar opcions de compra cobertes.",
+     "t": 67
+    },
+    {
+     "text": "A 31 d'octubre de 2026 l'empresa no tenia cap actiu digital; va vendre a un preu mitjà d'uns 85.200 dòlars, un 25% per sota del preu de compra, tot i que amb el preu actual gairebé a la meitat, la venda els va sortir bé.",
+     "t": 130
+    },
+    {
+     "text": "Altres empreses, com les mineres, també estan venent bitcoin, però ara per finançar centres de dades d'intel·ligència artificial i no per cobrir costos operatius; MicroStrategy és de les poques que encara manté la tesi de cobertura contra la inflació.",
+     "t": 225
+    },
+    {
+     "text": "Els ETF de bitcoin han captat 632 milions de dòlars després de sis setmanes consecutives de sortides per valor de 7.800 milions de dòlars.",
+     "t": 256
+    },
+    {
+     "text": "Avui hi ha decisió de tipus d'interès de la Fed: el mercat ja descompta una pujada de 0,25 punts, així que la volatilitat vindrà sobretot del discurs posterior sobre futures pujades i la inflació.",
+     "t": 317
+    },
+    {
+     "text": "Bitcoin cotitza entorn dels 48.160-48.650 dòlars, intentant trencar aquesta resistència; si ho aconsegueix, les següents resistències estan a 50.500, 51.250, 52.040 i 53.700, i més amunt a la zona dels 55.000-62.000.",
+     "t": 686
+    },
+    {
+     "text": "L'autor fixa el 15 de desembre com a referència per decidir si aprofita un rebot per vendre, i preveu una altra oportunitat de compra cap al 28 de desembre i un possible nou repunt cap al 25 de gener.",
+     "t": 469
+    },
+    {
+     "text": "Les altcoins estan perdent el que havien guanyat contra bitcoin els últims dies, perquè la seva pujada responia a un FUD sobre la possible amenaça de la intel·ligència artificial i els ordinadors quàntics contra la criptografia actual, no a cap canvi real.",
+     "t": 933
+    },
+    {
+     "text": "Avís de seguretat: l'autor denuncia que hi ha gent fent-se passar per ell a Instagram i altres xarxes oferint suposats grups de WhatsApp; insisteix que és una estafa i que l'únic contingut vàlid és el del canal i els seus enllaços oficials.",
+     "t": 5
+    }
+   ],
+   "dades": [
+    "GameStop va vendre 3.858 BTC per 328,7 milions de dòlars",
+    "Pèrdua del 25% respecte al preu de compra",
+    "Entrada neta de 632 milions de dòlars als ETF després de 7.800 milions de sortides"
+   ],
+   "conclusio": "El mercat de bitcoin queda pendent del discurs de la Fed després de la decisió de tipus d'avui; l'autor recomana esperar fins al 15 de desembre per valorar si el rebot és prou sòlid per prendre decisions, i adverteix que les altcoins tornaran a perdre terreny quan es dissipi el FUD sobre intel·ligència artificial i criptografia.",
+   "temes": [
+    "bitcoin",
+    "gamestop",
+    "etf",
+    "fed",
+    "tipus d'interès",
+    "altcoins"
+   ],
+   "lot": "2026-12-09"
+  },
+  {
+   "id": "5IxTaRAO2tE",
+   "titol": "David Lisnard: quién es y qué propone para Francia el «Milei francés»",
+   "data": "2026-12-08T19:31:56+00:00",
+   "canal": "rallo",
+   "durada": 1065,
+   "idioma": "es",
+   "resum": "Rallo analitza l'ascens de David Lisnard, alcalde de Cannes, que en pocs mesos ha passat del 2% d'intenció de vot a disputar la presidència francesa a Marine Le Pen. Repassa el seu programa liberal de retallada de despesa, reforma laboral, pensions, immigració i descentralització, i hi veu un diagnòstic encertat però amb seriosos dubtes d'execució.",
+   "punts": [
+    {
+     "text": "Lisnard és alcalde de Cannes des de 2014 i va revalidar el càrrec el març amb el 81% dels vots; es defineix com a liberal, securitari, educatiu i científic, i s'inspira obertament en Javier Milei.",
+     "t": 61
+    },
+    {
+     "text": "Els mercats de predicció el situaven amb només un 3% de probabilitats de presidència fins al setembre; des de llavors ha pujat fins a igualar o superar Le Pen, i una enquesta de principis de desembre ja li dona un 53% davant del 47% de Le Pen en segona volta.",
+     "t": 155
+    },
+    {
+     "text": "Despesa pública: proposa retallar 80.000 milions d'euros el primer any i 200.000 milions (6,5% del PIB) durant tot el mandat, suprimint la meitat dels organismes públics, no reposant funcionaris i fusionant prestacions socials.",
+     "t": 342
+    },
+    {
+     "text": "Model 60-20-20 per repartir l'estalvi: el 60% a rebaixar IRPF i cotitzacions, el 20% a impostos sobre la producció i el 20% a reduir el dèficit; Rallo hi veu un problema de càlcul, perquè aquesta part no n'hi ha prou per tornar a l'equilibri pressupostari.",
+     "t": 436
+    },
+    {
+     "text": "Salaris i treball: vol que les cotitzacions baixin per pujar el salari net uns 200€ al mes d'entrada i més de 400€ al final del mandat, i planteja un contracte únic que fusioni l'indefinit i el temporal, amb més flexibilitat horària.",
+     "t": 557
+    },
+    {
+     "text": "Pensions: afegiria un pilar de capitalització obligatori i col·lectiu per cobrir un terç de les pensions, finançat amb inversió pública temporal i desindexant les pensions de més de 2.000€ mensuals.",
+     "t": 651
+    },
+    {
+     "text": "Immigració: vol concedir vuit vegades menys permisos de residència, acabar amb la nacionalitat automàtica per fills d'estrangers nascuts a França i limitar la sanitat gratuïta dels immigrants irregulars a les urgències.",
+     "t": 713
+    },
+    {
+     "text": "Rallo hi veu tres problemes seriosos: falta de concreció sobre d'on sortiran els estalvis, una seqüència inversa a la de Milei (que primer va equilibrar comptes i després va abaixar impostos) i la manca d'una majoria a l'Assemblea Nacional per aplicar-ho.",
+     "t": 898
+    }
+   ],
+   "dades": [
+    "81% dels vots a la reelecció de Cannes",
+    "200.000 milions d'euros de retallada (6,5% del PIB) en 5 anys",
+    "53% a 47% davant Le Pen en una enquesta de principis de desembre"
+   ],
+   "conclusio": "Rallo valora que per primer cop hi hagi un candidat francès amb un discurs clarament liberal que ataqui la mida de l'Estat, però avisa que el programa és poc concret, segueix una seqüència de reformes arriscada i necessitaria una majoria parlamentària que avui no existeix.",
+   "temes": [
+    "frança",
+    "eleccions",
+    "david lisnard",
+    "liberalisme",
+    "despesa pública",
+    "pensions"
+   ],
+   "lot": "2026-12-09"
+  },
+  {
+   "id": "Z5nMeZhM5go",
+   "titol": "Así se vació Roma sin cerrar el Senado, y ahora nos está pasando a nosotros | Análisis",
+   "data": "2026-12-08T19:00:24+00:00",
+   "canal": "vidal",
+   "durada": 1248,
+   "idioma": "es",
+   "resum": "Marc Vidal fa un repàs d'arqueologia econòmica: com August va buidar de poder el Senat romà sense abolir-lo, simplement pagant la pensió de les legions, i com aquest mateix patró -el control tou, les mesures provisionals que es tornen eternes- es repeteix al llarg de la història fins arribar a la cartera d'identitat digital europea.",
+   "punts": [
+    {
+     "text": "L'any 6 d.C. August va posar 170 milions de sestercis del seu propi patrimoni per fundar l'erario militar, un fons de pensions per als legionaris, de manera que el soldat ja sabia que qui li pagava el retir no era el Senat.",
+     "t": 32
+    },
+    {
+     "text": "El 27 a.C. August va anunciar que retornava la república al Senat i al poble romà, però es va quedar amb el govern de les províncies on hi havia les legions, en teoria per 10 anys; es va anar renovant fins a la seva mort, 40 anys després.",
+     "t": 342
+    },
+    {
+     "text": "El fons de pensions militar es va finançar amb un impost del 5% sobre les herències i un 1% sobre les vendes en subhasta, aquest últim tan odiat que el va suprimir Calígula.",
+     "t": 373
+    },
+    {
+     "text": "Explica el concepte de «control tou»: els sistemes que duren aprenen que és més barat que la gent obeeixi sense sentir-se obligada, mitjançant hàbits, rutines i incentius, en lloc d'imposició constant.",
+     "t": 155
+    },
+    {
+     "text": "Repassa altres mesures nascudes com a provisionals que s'han tornat permanents: l'impost colombià del 2x1000 sobre moviments financers de 1998, avui ja al 4x1000; l'impost argentí al xec de 2001, encara vigent 25 anys després; i el patrimoni espanyol, rescatat per Zapatero només per 2011-2012 i indefinit des de 2021.",
+     "t": 684
+    },
+    {
+     "text": "El 24 de desembre venç el termini perquè els països de la UE ofereixin la cartera d'identitat digital; segons Euronews 24 dels 27 estats l'incompliran, i al desembre de 2027 moltes empreses i serveis estaran obligats a acceptar-la.",
+     "t": 839
+    },
+    {
+     "text": "Adverteix que, encara que l'ús de la cartera digital sigui voluntari segons el reglament europeu, aquest dret només es manté mentre algú l'exerceixi activament; recomana demanar sempre la via alternativa quan un tràmit hi empenyi.",
+     "t": 1119
+    }
+   ],
+   "dades": [
+    "170 milions de sestercis per fundar el fons de pensions militar",
+    "24 dels 27 estats de la UE incompliran el termini del 24 de desembre",
+    "Impost colombià passat del 2x1000 (1998) al 4x1000 actual"
+   ],
+   "conclusio": "La lliçó és que el poder gairebé mai treu la llibertat de cop: la va canviant a poc a poc per comoditat i seguretat. Vidal recomana revisar les estructures que acceptem per inèrcia i exercir sempre que es pugui l'alternativa disponible, com no fer servir la cartera d'identitat digital quan hi hagi una altra via.",
+   "temes": [
+    "història",
+    "roma",
+    "august",
+    "identitat digital",
+    "impostos",
+    "poder"
+   ],
+   "lot": "2026-12-09"
+  },
+  {
    "id": "Ad0Hc2OLgrs",
    "titol": "Bitcoin. El rebote es débil aun, pero debería al menos llegar hasta 54.000. Reflexión sobre MSTR.",
    "data": "2026-12-08T10:11:04+00:00",
@@ -13906,9 +14080,18 @@
     "Traspàs de poders: Rallo detalla el document de 93 peticions que el PP ha enviat al PSOE, que tem indults d'última hora (cas García Ortiz), decrets de despesa aprovats abans del 23 de desembre i nomenaments blindats a l'administració.",
     "Fons europeus i comptes públics: Rallo apunta que Espanya té pendents de cobrar 25.800 milions d'euros de fons europeus i que Brussel·les podria exigir un ajust fiscal d'almenys 5.000 milions davant una desviació del 0,9% del PIB el 2026."
    ]
+  },
+  "2026-12-09": {
+   "titular": "L'ascens liberal de David Lisnard a França, l'alerta de Marc Vidal sobre la identitat digital europea i un bitcoin que espera la Fed després que GameStop es desfés de tot el seu bitcoin",
+   "punts": [
+    "Política: Rallo analitza David Lisnard, alcalde de Cannes, que en pocs mesos ha passat del 2% al 53% en una enquesta davant Le Pen, amb un programa liberal de retallada de despesa pública, reforma de pensions i descentralització.",
+    "Identitat digital: Marc Vidal adverteix que el 24 de desembre venç el termini de la cartera d'identitat digital europea i que, com altres mesures «provisionals» de la història, el risc és que acabi sent de facto obligatòria.",
+    "Mercats: Bitcoin al día destaca que GameStop ha liquidat tota la seva posició en bitcoin amb un 25% de pèrdues, mentre els ETF tornen a captar diners i el mercat espera el discurs de la Fed després de la decisió de tipus d'avui.",
+    "Estat i poder: tant Rallo (sobre la mida de l'Estat francès) com Vidal (sobre el control tou i les mesures que es tornen permanents) coincideixen a posar el focus en com el poder públic s'expandeix i es manté sense necessitar coerció directa."
+   ]
   }
  },
- "actualitzat": "2026-12-08T11:47:13.393Z",
+ "actualitzat": "2026-12-09T11:47:14.181Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
