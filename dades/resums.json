@@ -1,6 +1,171 @@
 {
  "videos": [
   {
+   "id": "fta6npUZta0",
+   "titol": "Bitcoin baja. El dato de IPC hoy será clave. La espera para criptografía postcuántica será larga.",
+   "data": "2026-12-10T09:36:31+00:00",
+   "canal": "btcdia",
+   "durada": 1507,
+   "idioma": "es",
+   "resum": "Bitcoin cau un 5,57% fins als 47.621 dòlars a l'espera del dat d'IPC d'avui, després que la Fed pugés tipus per unanimitat i avanci dues pujades més el 2027. L'autor explica que la por a la intel·ligència artificial i als ordinadors quàntics és FUD, però que igualment enfonsa el mercat perquè la gent s'ho creu, i que l'actualització postquàntica de bitcoin trigarà fins al 2027-2028.",
+   "punts": [
+    {
+     "text": "El mercat (bitcoin, borses i metalls) cau avui a l'espera del dat d'IPC dels EUA; ahir la Fed va pujar tipus per unanimitat i avisa de dues pujades més el 2027.",
+     "t": 6
+    },
+    {
+     "text": "MicroStrategy no es veurà mai obligada a vendre bitcoins: té liquiditat per pagar interessos 4 anys i està recomprant cada setmana les accions preferents STRC, que podria liquidar del tot a mitjans de 2027.",
+     "t": 134
+    },
+    {
+     "text": "L'amenaça de la IA i la computació quàntica sobre bitcoin és FUD segons els experts, però el pla formal d'actualització postquàntica no es presentarà fins al gener, amb suport de BlackRock, Coinbase i Strategy.",
+     "t": 438
+    },
+    {
+     "text": "Adam Back creu que una bifurcació suau podria activar-se el juny, però les probabilitats que l'actualització estigui activa són del 31% abans de finals de 2027 i del 67% abans de finals de 2028.",
+     "t": 498
+    },
+    {
+     "text": "Bitcoin cau un 5,57% avui fins als 47.621 dòlars i la vela setmanal porta 9 setmanes consecutives en negatiu.",
+     "t": 715
+    },
+    {
+     "text": "Les altcoins (Cardano, BNB, Tron, XRP, ZK) pugen mentre bitcoin cau, perquè són centralitzades i poden actualitzar-se amb facilitat contra l'amenaça quàntica, a diferència de bitcoin.",
+     "t": 900
+    },
+    {
+     "text": "L'autor es manté negatiu amb bitcoin pels pròxims dos anys perquè no veu cap pressa compradora per sobre dels 66.000-75.000 dòlars; preveu una possible millora cap al 2027-2028.",
+     "t": 1111
+    }
+   ],
+   "dades": [
+    "-5,57% avui (47.621 $)",
+    "31% de probabilitat d'actualització activa abans de 2027",
+    "67% abans de 2028",
+    "9 setmanes consecutives en negatiu"
+   ],
+   "conclusio": "L'autor recomana paciència: el mercat baixarà de forma irracional mentre persisteixi la por a la IA i la computació quàntica, i no espera un bon any 2027 per a bitcoin, amb una possible millora cap al 2027-2028.",
+   "temes": [
+    "bitcoin",
+    "ipc",
+    "fed",
+    "microstrategy",
+    "criptografia postquàntica",
+    "altcoins"
+   ],
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "R5pdeHcY5FU",
+   "titol": "Saltan las alarmas en Europa: Francia en recesión y Alemania comprando a China, ¿quién nos vendió?",
+   "data": "2026-12-09T19:00:00+00:00",
+   "canal": "vidal",
+   "durada": 1168,
+   "idioma": "es",
+   "resum": "Marc Vidal lliga tres notícies recents (recessió a França, dèficit comercial rècord d'Alemanya amb la Xina i la nova normativa Euro 7) per argumentar que Europa segueix inventant però ja no sap transformar aquestes invencions en indústria i riquesa pròpies. Repassa segles d'invents europeus i conclou que el problema és una gestió política que regula abans d'innovar i deixa fugir talent i capital.",
+   "punts": [
+    {
+     "text": "França entra oficialment en recessió, amb tres trimestres consecutius de caiguda del PIB i un dèficit públic del 5,6%, amb Le Pen com a favorita a les presidencials d'aquí 5 mesos.",
+     "t": 0
+    },
+    {
+     "text": "Des del 29 de novembre, els cotxes nous aprovats a la UE (normativa Euro 7) porten un comptador que, després de 2.400 km d'avisos sense revisar-se, pot limitar l'arrencada o bloquejar el repostatge.",
+     "t": 32
+    },
+    {
+     "text": "El dèficit comercial d'Alemanya amb la Xina superarà els 100.000 milions d'euros aquest any, set vegades més que el 2019: Alemanya ja li compra més maquinària a la Xina de la que li ven.",
+     "t": 63
+    },
+    {
+     "text": "ASML, l'única empresa del món que fabrica les màquines de litografia ultraviolada extrema per als xips més avançats, és el millor actiu tecnològic europeu, però ni així arriba al top-20 mundial per valor.",
+     "t": 645
+    },
+    {
+     "text": "Segons l'informe Draghi, cap empresa creada des de zero a la UE en els últims 50 anys ha arribat a valer 100.000 milions d'euros, mentre que sis empreses dels EUA sí que ho han fet.",
+     "t": 707
+    },
+    {
+     "text": "Cada any surten d'Europa uns 300.000 milions d'euros d'estalvi familiar que s'inverteixen sobretot als EUA, i prop del 30% dels unicorns europeus fundats entre 2008 i 2021 s'han endut la seu fora.",
+     "t": 771
+    },
+    {
+     "text": "La llei de xips europea de 2023 volia arribar al 20% de la producció mundial de semiconductors el 2030, però el Tribunal de Comptes Europeu ja preveu que només s'arribarà al 12%.",
+     "t": 864
+    }
+   ],
+   "dades": [
+    "Dèficit comercial Alemanya-Xina: >100.000 M€ (x7 des de 2019)",
+    "Dèficit públic francès: 5,6% del PIB",
+    "Objectiu de xips UE: 20% → previsió real 12%",
+    "300.000 M€ d'estalvi europeu surten cada any cap a l'estranger"
+   ],
+   "conclusio": "Vidal conclou que el problema d'Europa no és la invenció, en la qual segueix sent capdavantera, sinó el tercer esglaó, el de construir la indústria i quedar-se amb el valor: reclama un canvi de gestió política que prioritzi innovar i arriscar en lloc de regular i administrar.",
+   "temes": [
+    "unió europea",
+    "frança",
+    "alemanya",
+    "indústria",
+    "semiconductors",
+    "innovació"
+   ],
+   "lot": "2026-12-10"
+  },
+  {
+   "id": "zaWzCGoRpTg",
+   "titol": "¿Ha cometido el PSOE fraude electoral en el voto exterior?",
+   "data": "2026-12-09T18:52:26+00:00",
+   "canal": "rallo",
+   "durada": 981,
+   "idioma": "es",
+   "resum": "Rallo analitza si hi ha evidències de pucherazo en el vot exterior de les eleccions del 29 de novembre, on el PSOE va capgirar el resultat respecte al PP malgrat perdre per molt dins d'Espanya. Conclou que les dades no sostenen un gran frau, però sí indicis de que el PSOE va voler ampliar deliberadament el cens exterior, més inclinat a l'esquerra, mitjançant una aplicació irregular de la Llei de Nets.",
+   "punts": [
+    {
+     "text": "El PSOE ha guanyat en 42 de les 50 circumscripcions exteriors escrutades (116.000 vots davant els 102.000 del PP), capgirant el resultat de fa 3 anys, quan el PP guanyava el vot exterior per 8.000 vots i ara hi perd per 13.000.",
+     "t": 61
+    },
+    {
+     "text": "El creixement ha estat molt desproporcionat entre interior i exterior: el PSOE ha pujat un 4% dins d'Espanya però un 95% fora, mentre el PP ha pujat un 13% dins i un 52% fora.",
+     "t": 124
+    },
+    {
+     "text": "L'esquerra sol rendir millor que la dreta al cens exterior des del 2015 en totes les generals, un patró estructural que no és exclusiu d'aquestes eleccions.",
+     "t": 215
+    },
+    {
+     "text": "El vot exterior fluctua molt més que l'interior d'una elecció a l'altra; ja li va passar al PP el 2023, que va créixer un 61% dins però un 170% fora, el que explica en part salts grans sense necessitat de frau.",
+     "t": 311
+    },
+    {
+     "text": "Tres indicis juguen en contra de la tesi del pucherazo: el bloc de dreta encara treu més percentatge al cens exterior que l'esquerra (46% davant 43%), a Madrid (on més ha crescut el vot exterior) l'esquerra ha perdut pes, i el vot exterior només ha mogut un diputat, i dins del mateix bloc d'esquerres (del BNG al PSOE).",
+     "t": 434
+    },
+    {
+     "text": "Rallo creu versemblant que el PSOE sí tenia interès en ampliar el cens exterior, sabent que allà té més suport, mitjançant una aplicació irregular de la Llei de Nets per afavorir-se sense necessitat de falsejar vots.",
+     "t": 621
+    },
+    {
+     "text": "Compara l'estratègia amb el cas d'Orbán a Hongria, que va nacionalitzar hongaresos ètnics dels països veïns per guanyar vots; a Espanya, més de 2,6 milions de persones han sol·licitat la nacionalitat i ja s'han tramitat més de 550.000 passaports sota aquesta aplicació de la Llei de Memòria Democràtica.",
+     "t": 773
+    }
+   ],
+   "dades": [
+    "PSOE: 116.000 vots exteriors davant 102.000 del PP",
+    "Creixement PSOE: +4% interior / +95% exterior",
+    "Creixement PP: +13% interior / +52% exterior",
+    "+2,6 milions de sol·licituds de nacionalitat, +550.000 passaports tramitats"
+   ],
+   "conclusio": "Rallo conclou que no hi ha evidència d'un gran pucherazo en el vot exterior d'aquestes eleccions, però sí indicis que el PSOE va intentar ampliar el cens exterior mitjançant una aplicació irregular de la Llei de Nets, seguint una lògica de manipulació censal semblant a la d'Orbán a Hongria.",
+   "temes": [
+    "eleccions",
+    "psoe",
+    "vot exterior",
+    "llei de nets",
+    "frau electoral",
+    "vox"
+   ],
+   "lot": "2026-12-10"
+  },
+  {
    "id": "uE5Bc9dewRw",
    "titol": "Bitcoin. Decisión tipos en EE.UU. GameStop deja de confiar en Bitcoin como reserva de valor.",
    "data": "2026-12-09T10:13:44+00:00",
@@ -14089,9 +14254,17 @@
     "Mercats: Bitcoin al día destaca que GameStop ha liquidat tota la seva posició en bitcoin amb un 25% de pèrdues, mentre els ETF tornen a captar diners i el mercat espera el discurs de la Fed després de la decisió de tipus d'avui.",
     "Estat i poder: tant Rallo (sobre la mida de l'Estat francès) com Vidal (sobre el control tou i les mesures que es tornen permanents) coincideixen a posar el focus en com el poder públic s'expandeix i es manté sense necessitar coerció directa."
    ]
+  },
+  "2026-12-10": {
+   "titular": "Frau electoral al vot exterior, declivi industrial a Europa i nova caiguda de bitcoin per la por a la computació quàntica.",
+   "punts": [
+    "Vot exterior: Rallo conclou que no hi ha evidència d'un gran pucherazo en les eleccions del 29 de novembre, però sí indicis que el PSOE va voler ampliar deliberadament el cens exterior, més inclinat a l'esquerra, amb una aplicació irregular de la Llei de Nets.",
+    "Europa: Marc Vidal lliga la recessió francesa, el dèficit comercial rècord d'Alemanya amb la Xina i la nova normativa Euro 7 per argumentar que Europa segueix inventant però ja no sap convertir les seves invencions en indústria pròpia.",
+    "Bitcoin: el mercat cau un 5,57% a l'espera del dat d'IPC d'avui; l'autor explica que la por a la intel·ligència artificial i als ordinadors quàntics és FUD, però que l'actualització postquàntica real de bitcoin no es presentarà fins al gener i no estarà del tot activa fins al 2027-2028."
+   ]
   }
  },
- "actualitzat": "2026-12-09T11:47:14.181Z",
+ "actualitzat": "2026-12-10T11:47:44.069Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
