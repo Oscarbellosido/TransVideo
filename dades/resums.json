@@ -1,6 +1,179 @@
 {
  "videos": [
   {
+   "id": "lqaPph587p4",
+   "titol": "Bitcoin. Los mercados caen fuerte ayer y hoy y arrastran a Bitcoin a zona peligrosa de nuevo.",
+   "data": "2026-12-11T08:53:57+00:00",
+   "canal": "btcdia",
+   "durada": 1667,
+   "idioma": "es",
+   "resum": "Les borses i Bitcoin cauen amb força arran dels dubtes sobre el finançament de la IA i les pujades de tipus previstes per la Fed. L'autor es manté pessimista: creu que el mercat bàixista de Bitcoin pot durar encara un o dos anys.",
+   "punts": [
+    {
+     "text": "Alerta de seguretat: els dispositius Ledger antics podrien exposar la clau privada d'adreces Taproot si s'hi han fet moltes transaccions (unes 50); Ledger demana actualitzar.",
+     "t": 37
+    },
+    {
+     "text": "Els dubtes sobre com es rendibilitzarà la gran inversió en intel·ligència artificial fan caure les borses asiàtiques i arrosseguen Bitcoin.",
+     "t": 129
+    },
+    {
+     "text": "Bitcoin cau per sota dels 47.000 dòlars arran de les dades d'inflació dels EUA i les perspectives de la Reserva Federal, que preveu almenys dues pujades de tipus més l'any vinent.",
+     "t": 189
+    },
+    {
+     "text": "El Consell i el Parlament Europeu pacten les normes de l'euro digital; es garantirà també l'efectiu, pensant en un possible apagada digital.",
+     "t": 280
+    },
+    {
+     "text": "Anthropic adverteix que no pot garantir que el seu model més avançat no es desplegui per si mateix eludint els controls de l'empresa.",
+     "t": 404
+    },
+    {
+     "text": "Bitcoin es troba en una zona de suport crítica als 46.200 dòlars; si la perd, podria caure cap als 44.000-44.300.",
+     "t": 717
+    },
+    {
+     "text": "L'autor no espera una recuperació forta de la demanda en els propers dos anys; una pujada fins als 60.000 (un 50% des dels mínims) generaria molta venda, com ja va passar als 87.000.",
+     "t": 936
+    },
+    {
+     "text": "El tancament setmanal està en joc: si Bitcoin no remunta avui, seria la desena setmana consecutiva en negatiu.",
+     "t": 1371
+    }
+   ],
+   "dades": [
+    "Bitcoin cau fins als 46.700-47.000 dòlars",
+    "S&P 500 -0,85% i Nasdaq va caure més d'un 3% el dia abans",
+    "El petroli cau gairebé un 5%",
+    "Possible sostre de rebot entre 55.000 i 60.000 dòlars"
+   ],
+   "conclusio": "L'autor recomana prudència: no es declararà optimista fins veure senyals clars de sòl de mercat o de recuperació de la demanda, i creu que es podrà acumular a preus encara més baixos durant els propers mesos.",
+   "temes": [
+    "bitcoin",
+    "mercats",
+    "euro digital",
+    "intel·ligència artificial",
+    "tipus d'interès",
+    "altcoins"
+   ],
+   "lot": "2026-12-11"
+  },
+  {
+   "id": "s7D88jKdEu4",
+   "titol": "Alternativa para Alemania llega al poder: ¿qué quieren hacer?",
+   "data": "2026-12-10T19:06:15+00:00",
+   "canal": "rallo",
+   "durada": 1205,
+   "idioma": "es",
+   "resum": "Alternativa para Alemania (AfD) governa per primera vegada una regió alemanya, Saxònia-Anhalt, amb Ulrich Sigmund al capdavant i un programa de 17 punts. Rallo analitza el programa i conclou que barreja mesures liberals amb altres conservadores i etnonacionalistes, però que no es pot qualificar de nazi.",
+   "punts": [
+    {
+     "text": "El 8 de desembre el parlament de Saxònia-Anhalt va triar Ulrich Sigmund (AfD) com a president regional: és el primer cop que l'AfD lidera un Land, amb un programa de govern de 17 punts.",
+     "t": 0
+    },
+    {
+     "text": "En les eleccions regionals del 6 de setembre, l'AfD va obtenir el 43,8% dels vots (el seu millor resultat històric) mentre la CDU es va enfonsar del 37,1% al 17,2%.",
+     "t": 65
+    },
+    {
+     "text": "L'AfD no té majoria absoluta (39 de 83 diputats); va ser investida gràcies al suport secret de cinc diputats d'altres partits.",
+     "t": 158
+    },
+    {
+     "text": "Prioritats declarades del nou govern: immigració, ràdio-televisió pública, seguretat i educació.",
+     "t": 188
+    },
+    {
+     "text": "Mesures d'inspiració liberal: rebaixa de l'impost sobre compravenda d'habitatge del 5% al 2,5%, cap pujada d'impostos i intent de suprimir la quota obligatòria de la televisió pública.",
+     "t": 280
+    },
+    {
+     "text": "Agenda desreguladora: eliminar dues normes per cada nova que s'aprovi, silenci administratiu positiu, fi dels delictes d'odi i legalització de l'educació a casa (homeschooling).",
+     "t": 524
+    },
+    {
+     "text": "Mesures més controvertides: programa de remigració centrat en immigrants irregulars (retorn voluntari), rebuig a treballadors qualificats de cultures alienes i fort increment de les ajudes a la natalitat.",
+     "t": 679
+    },
+    {
+     "text": "Vincles amb Rússia: proposen aixecar les sancions, ampliar l'ensenyament de rus a les escoles i retirar l'estatus de refugiat de guerra als ucraïnesos residents.",
+     "t": 926
+    }
+   ],
+   "dades": [
+    "AfD: 43,8% dels vots a Saxònia-Anhalt",
+    "CDU cau del 37,1% al 17,2%",
+    "39 de 83 diputats per a l'AfD",
+    "Xecs de 2.000 a 4.000 € per fill proposats per fomentar la natalitat"
+   ],
+   "conclusio": "Rallo conclou que el programa de l'AfD no és nazi: combina mesures liberals (fiscalitat, desregulació, homeschooling) amb altres conservadores i etnonacionalistes. El principal risc és que la seva única aliança parlamentària viable, amb l'esquerra rusòfila BSW, l'empenyi cap al vessant més antiliberal del seu programa.",
+   "temes": [
+    "alemanya",
+    "afd",
+    "política",
+    "immigració",
+    "rússia",
+    "fiscalitat"
+   ],
+   "lot": "2026-12-11"
+  },
+  {
+   "id": "SBuaaoW31GM",
+   "titol": "Europa en shock: la AfD gobierna por primera vez una región alemana y no es una rareza",
+   "data": "2026-12-10T19:00:29+00:00",
+   "canal": "vidal",
+   "durada": 1250,
+   "idioma": "es",
+   "resum": "Marc Vidal analitza l'arribada de l'AfD al govern de Saxònia-Anhalt i sosté que el fenomen no és ideològic sinó el resultat del declivi industrial alemany i de dècades de \"cordó sanitari\" en lloc de polítiques reals. Hi veu un paral·lelisme amb el gir cap a la dreta a l'Amèrica Llatina.",
+   "punts": [
+    {
+     "text": "Ulrich Siegmund (AfD) jura com a primer president regional de l'AfD a Alemanya (Saxònia-Anhalt), amb el suport secret de cinc diputats d'altres partits.",
+     "t": 0
+    },
+    {
+     "text": "A les eleccions del 6 de setembre l'AfD va obtenir el 43,8% dels vots i la CDU es va enfonsar del 37% al 17%, amb una participació del 78%.",
+     "t": 161
+    },
+    {
+     "text": "La fàbrica de xips que Intel havia promès a Magdeburg el 2022 (30.000 milions d'euros, 3.000 llocs de treball) es va cancel·lar el 2025; el terreny és ara un camp buit que la regió ha hagut de recomprar.",
+     "t": 283
+    },
+    {
+     "text": "Alemanya va tancar les centrals nuclears i es va quedar sense gas rus gairebé a la vegada; des de febrer de 2022 la producció de la indústria més energo-intensiva ha caigut un 15,2% i s'han perdut 53.000 llocs de treball.",
+     "t": 440
+    },
+    {
+     "text": "El vot a l'AfD es concentra entre els obrers (59%) i entre qui diu que la seva economia va malament (65%); la immigració pesa molt menys que l'economia com a preocupació principal.",
+     "t": 593
+    },
+    {
+     "text": "El gir cap a la dreta no és exclusiu d'Alemanya: a Bolívia, Xile, Hondures, Perú i Colòmbia han guanyat recentment opcions de dreta, en un patró que Vidal relaciona amb governs que no responen a les demandes econòmiques dels ciutadans.",
+     "t": 843
+    },
+    {
+     "text": "L'AfD no és realment un partit liberal a Saxònia-Anhalt: promet xecs de 2.000-4.000 € per fill i serveis gratuïts sense pujar impostos ni endeutar-se, però el seu propi institut de referència calcula un forat de 2.500 milions d'euros anuals davant només 250 milions d'estalvi previst.",
+     "t": 938
+    }
+   ],
+   "dades": [
+    "AfD: 43,8% dels vots; CDU cau del 37% al 17%",
+    "Fàbrica d'Intel cancel·lada: 30.000 milions d'euros i 3.000 llocs perduts",
+    "Producció industrial energo-intensiva -15,2% des de febrer de 2022, -53.000 llocs",
+    "Forat fiscal del programa de l'AfD: calen 2.500 milions d'euros l'any, només n'estalvien 250 milions"
+   ],
+   "conclusio": "Vidal retreu als partits tradicionals haver substituït la política per l'aïllament (el \"cordó sanitari\") en lloc d'abordar el declivi industrial i econòmic; avisa que l'AfD arriba al govern sense un pla concret i que castigar-la ara seria repetir l'error, perquè el malestar econòmic que l'ha fet créixer continua sense resoldre's.",
+   "temes": [
+    "alemanya",
+    "afd",
+    "política",
+    "indústria",
+    "economia",
+    "amèrica llatina"
+   ],
+   "lot": "2026-12-11"
+  },
+  {
    "id": "fta6npUZta0",
    "titol": "Bitcoin baja. El dato de IPC hoy será clave. La espera para criptografía postcuántica será larga.",
    "data": "2026-12-10T09:36:31+00:00",
@@ -14262,9 +14435,20 @@
     "Europa: Marc Vidal lliga la recessió francesa, el dèficit comercial rècord d'Alemanya amb la Xina i la nova normativa Euro 7 per argumentar que Europa segueix inventant però ja no sap convertir les seves invencions en indústria pròpia.",
     "Bitcoin: el mercat cau un 5,57% a l'espera del dat d'IPC d'avui; l'autor explica que la por a la intel·ligència artificial i als ordinadors quàntics és FUD, però que l'actualització postquàntica real de bitcoin no es presentarà fins al gener i no estarà del tot activa fins al 2027-2028."
    ]
+  },
+  "2026-12-11": {
+   "titular": "L'AfD arriba al poder a Alemanya mentre els mercats i Bitcoin entren en zona de risc",
+   "punts": [
+    "AfD al poder: Ulrich Sigmund (Siegmund) es converteix en el primer president regional de l'AfD a Alemanya, a Saxònia-Anhalt, investit amb el suport secret de cinc diputats d'altres partits.",
+    "Dues lectures del mateix fet: Rallo (JR Rallo) analitza el programa de govern i conclou que no és nazi, sinó una barreja de mesures liberals i conservadores-etnonacionalistes; Vidal (Marc Vidal) sosté que el fenomen no és ideològic sinó la conseqüència del declivi industrial alemany i de dècades de \"cordó sanitari\" en lloc de polítiques reals.",
+    "Forat fiscal: tots dos canals coincideixen que les promeses de l'AfD (xecs i ajudes per fill, serveis gratuïts, sense pujar impostos) no quadren amb les xifres; Vidal xifra el forat en 2.500 milions d'euros anuals davant només 250 milions d'estalvi previst.",
+    "Mercats: Bitcoin cau per sota dels 47.000 dòlars arran dels dubtes sobre el finançament de la intel·ligència artificial i les pujades de tipus previstes per la Fed; les borses asiàtiques i europees també ho pateixen.",
+    "Alerta de seguretat: Ledger demana actualitzar els dispositius antics per una vulnerabilitat a les adreces Taproot de Bitcoin.",
+    "Euro digital: el Consell i el Parlament Europeu pacten les seves normes, mantenint també una garantia per a l'efectiu davant possibles apagades digitals."
+   ]
   }
  },
- "actualitzat": "2026-12-10T11:47:44.069Z",
+ "actualitzat": "2026-12-11T11:47:13.339Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
