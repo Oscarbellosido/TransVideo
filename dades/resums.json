@@ -1,6 +1,176 @@
 {
  "videos": [
   {
+   "id": "qy2p5T4ve7k",
+   "titol": "Bitcoin. Repunte para intentar seguir rebotando al inicio de la semana que viene.",
+   "data": "2026-12-12T10:30:53+00:00",
+   "canal": "btcdia",
+   "durada": 1137,
+   "idioma": "es",
+   "resum": "Anàlisi diària de Bitcoin al día: repàs de notícies (ETF de Goldman Sachs retirat, noves vulnerabilitats de Ledger, previsió baixista de Scaramucci) i anàlisi tècnic amb Bitcoin intentant rebotar després de la forta caiguda, amb el 15 de desembre com a possible data de pic.",
+   "punts": [
+    {
+     "text": "Permetre criptomonedes en els plans de pensions 401k dels EUA no tindrà, segons l'autor, gaire impacte real, igual que va passar amb altres anuncis similars que no es van materialitzar.",
+     "t": 5
+    },
+    {
+     "text": "Goldman Sachs ha retirat del mercat un ETF de Bitcoin que estava a punt d'aprovar-se.",
+     "t": 98
+    },
+    {
+     "text": "Ledger ha trobat set vulnerabilitats noves en altres xarxes (Kaspa, Qutun, Acre, Babylon, Vol, Core, Hashi i Solar), a més de la de Taproot en Bitcoin comentada el dia anterior.",
+     "t": 129
+    },
+    {
+     "text": "Anthony Scaramucci, històricament molt favorable a Bitcoin, diu que el preu podria caure fins als 30.000 dòlars; l'autor considera factible aquest escenari i no descarta anar encara més avall.",
+     "t": 223
+    },
+    {
+     "text": "El dia 15 de desembre se situa com a possible pic a curt termini, però l'autor avisa que els càlculs s'han de refer perquè el mínim real va arribar més tard i més baix del previst; podria haver-hi un repunt addicional entre el 15 de desembre i el 25 de gener.",
+     "t": 315
+    },
+    {
+     "text": "El mercat està en sobrevenda forta, el que pot generar un rebot per tancament de posicions curtes, encara que sobrevenda no vol dir que l'actiu estigui barat.",
+     "t": 561
+    },
+    {
+     "text": "Bitcoin cotitza a 47.681 dòlars amb resistències a 48.000, 48.600 i 50.500; si trenca aquesta última podria arribar a la zona de 53.000-55.000.",
+     "t": 1078
+    }
+   ],
+   "dades": [
+    "Bitcoin: 47.681 $",
+    "Resistència clau: 50.500 $ (abans del 15 de desembre)",
+    "Objectiu si trenca: 53.000-55.000 $",
+    "Previsió baixista de Scaramucci: ~30.000 $"
+   ],
+   "conclusio": "L'autor recomana vigilar si Bitcoin trenca la resistència dels 50.500 dòlars abans o durant el dimarts 15 de desembre; si ho fa, podria arribar fins als 53.000-55.000, però el risc baixista (fins a 30.000) segueix obert.",
+   "temes": [
+    "bitcoin",
+    "anàlisi tècnic",
+    "criptomonedes",
+    "etf",
+    "altcoins"
+   ],
+   "lot": "2026-12-12"
+  },
+  {
+   "id": "3o9YGF4r-EI",
+   "titol": "Algo grave está pasando con las tecnológicas, la IA y nuestros ahorros en medio mundo a la vez",
+   "data": "2026-12-11T19:00:09+00:00",
+   "canal": "vidal",
+   "durada": 1407,
+   "idioma": "es",
+   "resum": "Marc Vidal analitza l'article de Nouriel Roubini que nega que la IA sigui una bombolla insostenible. Hi està d'acord amb les dades, però creu que es fa la pregunta equivocada: no si hi ha bombolla, sinó qui es queda els guanys i a qui li han passat el risc del deute que la finança.",
+   "punts": [
+    {
+     "text": "Roubini (el mateix que va predir la crisi del 2008 dos anys abans) diu ara que el risc de bombolla en la IA s'exagera molt; Vidal ho troba inquietant precisament perquè Roubini sol encertar.",
+     "t": 0
+    },
+    {
+     "text": "Vidal recorda que ja al juliol va dir que si hi ha bombolla, esclatarà, però la infraestructura es quedarà; el problema no és la tecnologia sinó com s'ha pagat.",
+     "t": 182
+    },
+    {
+     "text": "Segons el propi informe que cita Roubini (Reserva Federal), el deute lligat a computació avançada superarà els 680.000 milions de dòlars aquest any, cinc vegades el del 2023, més 3 bilions en arrendaments i garanties.",
+     "t": 702
+    },
+    {
+     "text": "Nvidia ha garantit fins a 118.000 milions de dòlars d'obligacions dels seus socis, sobretot lloguers lligats a OpenAI: qui ven els xips avala qui els compra.",
+     "t": 732
+    },
+    {
+     "text": "Un professor de Chicago calcula 520.000 milions en bons de tecnològiques del núvol repartits entre fons de pensions i asseguradores, més 200.000 milions en crèdit privat opac: si hi ha pèrdues, els primers a pagar-les seran els estalviadors corrents.",
+     "t": 854
+    },
+    {
+     "text": "CoreWave, que lloga potència de càlcul, devia 51.600 milions de dòlars a finals de juny (el triple que fa un any); JPMorgan diu que la banca té bona garantia (xips i centres de dades), però el deute sense garantia recau en fons de pensions i asseguradores.",
+     "t": 917
+    },
+    {
+     "text": "El mateix Sam Altman (OpenAI) ha admès que els inversors estan sobreexcitats amb la IA i que algú perdrà una quantitat descomunal de diners, sense dir qui.",
+     "t": 979
+    },
+    {
+     "text": "Vidal proposa tres comprovacions: mirar si el pla de pensions o assegurança propis tenen crèdit privat, deute privat o infraestructures digitals; vigilar si el preu dels xips vells deixa de pujar; i comprovar si la demanda de xips la finança el mateix Nvidia amb avals.",
+     "t": 1133
+    }
+   ],
+   "dades": [
+    "Deute de computació avançada: +680.000 M$ el 2026 (5x el 2023)",
+    "+3 bilions $ en arrendaments i garanties",
+    "Nvidia: 118.000 M$ en avals a socis",
+    "520.000 M$ en bons tecnològics en fons de pensions/asseguradores + 200.000 M$ en crèdit privat",
+    "CoreWave: 51.600 M$ de deute (x3 en un any)"
+   ],
+   "conclusio": "Vidal recomana no discutir si la IA és o no una bombolla, sinó esbrinar qui assumeix el risc del deute: molt d'aquest acaba en fons de pensions d'estalviadors normals, no només en grans tecnològiques.",
+   "temes": [
+    "intel·ligència artificial",
+    "bombolla",
+    "deute",
+    "fons de pensions",
+    "nvidia",
+    "openai"
+   ],
+   "lot": "2026-12-12"
+  },
+  {
+   "id": "_Gd_0oyvToA",
+   "titol": "Estefanía Molina: «El proyecto del sanchismo ha muerto de éxito»",
+   "data": "2026-12-11T17:00:10+00:00",
+   "canal": "rallo",
+   "durada": 4382,
+   "idioma": "es",
+   "resum": "Juan Ramón Rallo entrevista la politòloga Estefanía Molina (autora de «Los hijos de los boomers») sobre el gir polític de les eleccions del 29 de novembre. Molina defensa que el cicle del 15M s'ha tancat perquè el PSOE, en absorbir l'espai de Podemos i Front Ampli, va adoptar un model d'estat assistencial d'arrel populista llatinoamericana que ja no convenç ningú, mentre la dreta ha sabut recollir el desig de prosperitat de les noves generacions.",
+   "punts": [
+    {
+     "text": "Tesi central: el projecte del sanchisme ha mort d'èxit. El PSOE s'ha menjat l'espai de Front Ampli (que ha perdut 1,3 milions de vots, front als 300.000 que ha guanyat el PSOE) i de Podemos, però en fer-ho ha adoptat la seva línia populista i assistencial, no una socialdemocràcia clàssica.",
+     "t": 221
+    },
+    {
+     "text": "Molina sosté que l'esquerra post-15M ha convertit en estructural el que havia de ser una resposta puntual a la crisi (ajudes, control de lloguers, ingrés mínim vital), renunciant a la idea d'ascensor social i normalitzant la pobresa.",
+     "t": 404
+    },
+    {
+     "text": "Critica el discurs de l'escassetat d'habitatge: l'esquerra gestiona i alhora promou l'escassetat (oposant-se a construir) i difon bulos, com l'estimació de l'INE de pisos buits basada en el consum elèctric de l'any 2020, en plena pandèmia, que estudis locals a Barcelona i Eivissa desmenteixen (es van trobar molt menys pisos buits dels esperats).",
+     "t": 1020
+    },
+    {
+     "text": "Contradicció denunciada: el govern ha portat mig milió d'immigrants l'any els últims cinc anys i en preveu 10 milions més en dues dècades per sostenir les pensions, sense haver construït habitatge suficient per a aquesta població nova.",
+     "t": 1446
+    },
+    {
+     "text": "Sobre el bloc de dreta (PP-Vox), Molina preveu frustració: Espanya està en rècord de recaptació fiscal però no hi ha marge per abaixar impostos de forma massiva perquè el sistema de pensions ja no s'aguanta sol (de sis treballadors per pensionista als anys 80 a dos o tres ara).",
+     "t": 2636
+    },
+    {
+     "text": "La remigració que proposa Vox és, segons Molina, inviable a la pràctica: no es sap a qui s'aplicaria, i hi ha una bretxa generacional dins el partit entre els joves (contraris a tota immigració) i els dirigents més grans (més tolerants amb la immigració hispanoamericana).",
+     "t": 2923
+    },
+    {
+     "text": "Pronòstic polític: l'esquerra espanyola afronta una travessia pel desert sense cap lideratge fort (ni Pedro Sánchez ni Irene Montero), mentre la dreta podria acabar fracturant-se per les mateixes tensions generacionals, sobretot si Vox no compleix les seves promeses.",
+     "t": 3796
+    }
+   ],
+   "dades": [
+    "Front Ampli: -1,3 milions de vots; PSOE: +300.000",
+    "Mig milió d'immigrants nous l'any durant els últims 5 anys",
+    "Pla del govern: 10 milions d'immigrants més en 20 anys per sostenir pensions",
+    "Ràtio treballadors per pensionista: de 6 (anys 80) a 2-3 (actualitat)"
+   ],
+   "conclusio": "Molina conclou que la clau del nou cicle polític no és tant l'eix esquerra-dreta clàssic com la capacitat de prometre (i, eventualment, oferir) prosperitat real a unes generacions joves cansades de l'assistencialisme; tant el PSOE com Vox arrosseguen contradiccions internes que poden limitar molt el seu marge de govern.",
+   "temes": [
+    "política espanyola",
+    "psoe",
+    "vox",
+    "habitatge",
+    "immigració",
+    "pensions",
+    "15m"
+   ],
+   "lot": "2026-12-12"
+  },
+  {
    "id": "lqaPph587p4",
    "titol": "Bitcoin. Los mercados caen fuerte ayer y hoy y arrastran a Bitcoin a zona peligrosa de nuevo.",
    "data": "2026-12-11T08:53:57+00:00",
@@ -14446,9 +14616,17 @@
     "Alerta de seguretat: Ledger demana actualitzar els dispositius antics per una vulnerabilitat a les adreces Taproot de Bitcoin.",
     "Euro digital: el Consell i el Parlament Europeu pacten les seves normes, mantenint també una garantia per a l'efectiu davant possibles apagades digitals."
    ]
+  },
+  "2026-12-12": {
+   "titular": "Rallo analitza el tomb polític després de les eleccions amb Estefanía Molina, Marc Vidal alerta del deute ocult de la IA i Bitcoin al día espera un rebot cap als 50.500 dòlars",
+   "punts": [
+    "Política: Estefanía Molina diu a Rallo que el sanchisme ha mort d'èxit per haver-se menjat l'espai de Podemos i Front Ampli adoptant un model assistencial, mentre la dreta (PP i Vox) arrosseguen les seves pròpies contradiccions sobre pensions, fiscalitat i remigració.",
+    "Intel·ligència artificial: Marc Vidal adverteix que el debat no hauria de ser si la IA és una bombolla, sinó qui assumeix el risc del deute que la finança; part d'aquest deute acaba en fons de pensions d'estalviadors corrents.",
+    "Mercats cripto: Bitcoin al día situa Bitcoin a 47.681 dòlars intentant rebotar, amb el 15 de desembre com a possible pic a curt termini i el risc baixista fins als 30.000 dòlars que ha esmentat Scaramucci encara obert."
+   ]
   }
  },
- "actualitzat": "2026-12-11T11:47:13.339Z",
+ "actualitzat": "2026-12-12T11:47:08.955Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
