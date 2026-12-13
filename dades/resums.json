@@ -1,6 +1,106 @@
 {
  "videos": [
   {
+   "id": "EXd3MTKCV0Y",
+   "titol": "Bitcoin. Parece que rompemos la racha de 9 semanas en negativo. Esperamos repunte esta semana.",
+   "data": "2026-12-13T10:13:45+00:00",
+   "canal": "btcdia",
+   "durada": 761,
+   "idioma": "es",
+   "resum": "El canal comenta les declaracions del director de Coinbase sobre les criptomonedes i la intel·ligència artificial, i després analitza el mercat: bitcoin sembla trencar una ratxa de nou setmanes seguides a la baixa i es dirigeix cap a zones de resistència clau.",
+   "punts": [
+    {
+     "text": "Brian Armstrong (Coinbase) diu que les criptomonedes seran la moneda preferida de la intel·ligència artificial, encara que l'autor creu que seran més aviat les stablecoins en dòlars les que s'utilitzin.",
+     "t": 36
+    },
+    {
+     "text": "Segons Armstrong, la IA ajudarà a actualitzar la criptografia de les blockchains abans que arribin els ordinadors quàntics, fent-la més robusta a llarg termini.",
+     "t": 98
+    },
+    {
+     "text": "Bitcoin talla la ratxa de nou setmanes consecutives en negatiu, amb una vela setmanal positiva encara que no gaire contundent.",
+     "t": 282
+    },
+    {
+     "text": "El nivell clau a vigilar és 51.100 dòlars: superar-lo portaria ràpidament cap a la zona de 54.000-55.000.",
+     "t": 586
+    },
+    {
+     "text": "Si bitcoin arriba a la zona de 60.000-66.000 dòlars, l'autor espera vendes importants perquè suposaria més d'un 50% de recuperació des de mínims.",
+     "t": 342
+    },
+    {
+     "text": "Per setmana vinent assenyala el dimarts 15 de desembre com a data clau per intentar trencar la línia baixista principal.",
+     "t": 251
+    }
+   ],
+   "dades": [
+    "Bitcoin a 48.125 $",
+    "Racha trencada de 9 setmanes en negatiu",
+    "Nivell clau: 51.100 $",
+    "Zona de venda: 60.000-66.000 $"
+   ],
+   "conclusio": "L'autor espera que bitcoin trenqui la línia de tendència baixista aquesta setmana i avanci cap a 55.000 dòlars, tot i que recomana estar atents a possibles vendes importants si arriba a zones més altes.",
+   "temes": [
+    "bitcoin",
+    "anàlisi tècnica",
+    "intel·ligència artificial",
+    "coinbase",
+    "altcoins"
+   ],
+   "lot": "2026-12-13"
+  },
+  {
+   "id": "MDzNXZPtET0",
+   "titol": "¿Dependen los salarios de la productividad? Réplica a Juan Cantero",
+   "data": "2026-12-12T17:36:32+00:00",
+   "canal": "rallo",
+   "durada": 1565,
+   "idioma": "es",
+   "resum": "Rallo respon a una crítica viral de l'economista Juan Cantero, que acusa els defensors del vincle salaris-productivitat de culpabilitzar els treballadors. Rallo defensa que els salaris depenen de la productivitat del conjunt de l'economia (capital, tecnologia, sector), no de l'esforç individual, i desmunta un per un els arguments de Cantero.",
+   "punts": [
+    {
+     "text": "La productivitat aparent (valor afegit per hora treballada) depèn del capital, la tecnologia i la gestió empresarial, no només de l'esforç del treballador; per això dir que els salaris depenen de la productivitat no culpa el treballador.",
+     "t": 91
+    },
+    {
+     "text": "En serveis amb productivitat física estancada (hostaleria, educació), els salaris poden pujar per l'efecte Baumol: els clients són més rics perquè treballen en sectors d'alt valor afegit i poden pagar preus més alts.",
+     "t": 500
+    },
+    {
+     "text": "Cantero invoca malament l'efecte Baumol: aquest fenomen explica per què pugen els salaris en sectors estancats, no per què no poden pujar.",
+     "t": 586
+    },
+    {
+     "text": "Comparant Alemanya i Espanya: la productivitat per hora alemanya sense ajustar pel diferencial de preus és un 60% superior, pràcticament igual que la diferència salarial del 70%, no un 30% com diu Cantero.",
+     "t": 1318
+    },
+    {
+     "text": "Ajustant per autònoms (comptats com a renda del capital), els salaris es queden amb el 59% del PIB a Espanya, el 61% a Alemanya i el 62% a França: la diferència de repartiment entre capital i treball és petita.",
+     "t": 1379
+    },
+    {
+     "text": "Comprimir marges empresarials en sectors competitius pot pujar salaris a curt termini, però redueix la inversió en capital i tecnologia i, per tant, frena la productivitat i els salaris a llarg termini.",
+     "t": 1470
+    }
+   ],
+   "dades": [
+    "Productivitat alemanya ~60% superior a l'espanyola (sense ajustar preus)",
+    "Salaris: 70% més alts a Alemanya que a Espanya",
+    "Pes salarial sobre el PIB: 59% Espanya, 61% Alemanya, 62% França (ajustat per autònoms)"
+   ],
+   "conclusio": "Rallo conclou que per pujar els salaris de manera sostinguda cal augmentar la productivitat (capital, tecnologia, mix sectorial), i que comprimir marges empresarials només permet pujades puntuals que acaben perjudicant la inversió i, per tant, els salaris futurs.",
+   "temes": [
+    "salaris",
+    "productivitat",
+    "economia espanyola",
+    "efecte baumol",
+    "mercat laboral",
+    "debat econòmic"
+   ],
+   "lot": "2026-12-13"
+  },
+  {
    "id": "qy2p5T4ve7k",
    "titol": "Bitcoin. Repunte para intentar seguir rebotando al inicio de la semana que viene.",
    "data": "2026-12-12T10:30:53+00:00",
@@ -14624,9 +14724,16 @@
     "Intel·ligència artificial: Marc Vidal adverteix que el debat no hauria de ser si la IA és una bombolla, sinó qui assumeix el risc del deute que la finança; part d'aquest deute acaba en fons de pensions d'estalviadors corrents.",
     "Mercats cripto: Bitcoin al día situa Bitcoin a 47.681 dòlars intentant rebotar, amb el 15 de desembre com a possible pic a curt termini i el risc baixista fins als 30.000 dòlars que ha esmentat Scaramucci encara obert."
    ]
+  },
+  "2026-12-13": {
+   "titular": "Rallo respon a les crítiques sobre salaris i productivitat mentre bitcoin intenta trencar nou setmanes de caigudes",
+   "punts": [
+    "Salaris i productivitat: Rallo rebat l'economista Juan Cantero i insisteix que els salaris depenen de la productivitat de l'economia (capital, tecnologia, sector), no de l'esforç individual del treballador.",
+    "Bitcoin: Bitcoin al día veu com es talla la ratxa de nou setmanes consecutives a la baixa i assenyala el dimarts 15 de desembre com a data clau per intentar superar la línia baixista principal."
+   ]
   }
  },
- "actualitzat": "2026-12-12T11:47:08.955Z",
+ "actualitzat": "2026-12-13T11:46:38.370Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
@@ -14932,6 +15039,34 @@
     "Chat control: la presidència irlandesa del Consell vol tancar l'acord el 8 de desembre (Marc Vidal, 2/12).",
     "BCE: Christine Lagarde deixa la presidència el 7 de febrer, amb Pablo Hernández de Cos com a successor (Marc Vidal, 5/12).",
     "Podemos: assemblea ciutadana extraordinària convocada per març per decidir si es dissol o es reconverteix el partit (Rallo, 6/12)."
+   ]
+  },
+  "2026-12-13": {
+   "des_de": "2026-12-07",
+   "titular": "Una setmana marcada per l'amenaça quàntica a bitcoin, l'ascens de l'AfD a Alemanya i el tomb polític espanyol després de les eleccions",
+   "punts": [
+    "Bitcoin: la setmana comença amb un rebot per por quàntica infundada (07) i acaba trencant una ratxa de nou setmanes consecutives a la baixa (13), després de passar per noves caigudes (10, 11) i un GameStop que liquida tota la seva posició amb pèrdues (09).",
+    "Alemanya i l'AfD: Ulrich Siegmund es converteix en el primer president regional de l'AfD, a Saxònia-Anhalt, amb suport secret d'altres partits (11).",
+    "Política espanyola: Rallo repassa el traspàs de poders entre PSOE i PP (08), els dubtes sobre el vot exterior (10) i el tomb post-electoral amb Estefanía Molina, que atribueix la caiguda de Podemos al «sanchisme» assistencial (12).",
+    "Europa en declivi: Marc Vidal lliga la recessió francesa, el dèficit comercial amb la Xina i la normativa Euro 7 a la incapacitat europea de convertir invenció en indústria (10), mentre adverteix sobre el termini del 24 de desembre per a la identitat digital europea (09).",
+    "Salaris i productivitat: Rallo tanca la setmana responent a l'economista Juan Cantero, defensant que els salaris només poden pujar sosteniblement si ho fa la productivitat del conjunt de l'economia (13).",
+    "Deute i IA: Marc Vidal alerta que el debat sobre la IA no hauria de ser si és una bombolla, sinó qui assumeix el deute que la finança, que arriba fins i tot a fons de pensions (12)."
+   ],
+   "coincideixen": [
+    "AfD i forat fiscal: Rallo i Vidal coincideixen que les promeses de l'AfD (xecs per fill, serveis gratuïts, sense pujar impostos) no quadren amb les xifres (11).",
+    "Expansió del poder: Rallo (sobre l'Estat francès) i Vidal (sobre el control tou i les mesures «provisionals») coincideixen que el poder públic creix i es manté sense necessitar coerció directa (09).",
+    "Amenaça quàntica: Marc Vidal i Bitcoin al día coincideixen que l'avís sobre debilitats criptogràfiques és un risc real però encara llunyà en la pràctica (08)."
+   ],
+   "discrepen": [
+    "AfD, ideologia o declivi industrial: Rallo conclou que el programa de l'AfD no és nazi sinó una barreja liberal i etnonacionalista; Vidal sosté que el fenomen no és ideològic sinó conseqüència del declivi industrial alemany i de dècades de «cordó sanitari» (11).",
+    "Per què cau bitcoin: Marc Vidal apunta que qui alerta de les amenaces quàntiques sovint també ven la solució; Bitcoin al día ho atribueix més aviat als miners que es passen als centres de dades d'IA (08)."
+   ],
+   "a_vigilar": [
+    "15 de desembre: data que Bitcoin al día assenyala com a possible pic a curt termini per intentar trencar la línia baixista.",
+    "23 de desembre: termini abans del qual el PSOE podria aprovar decrets de despesa durant el traspàs de poders, segons Rallo.",
+    "24 de desembre: venciment del termini de la cartera d'identitat digital europea, que Marc Vidal tem que acabi sent de facto obligatòria.",
+    "25 de gener: altra data clau que els analistes cripto vigilen per al mercat de bitcoin.",
+    "Actualització postquàntica real de bitcoin: no es presentarà fins al gener i no estarà del tot activa fins al 2027-2028."
    ]
   }
  }
