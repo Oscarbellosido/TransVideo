@@ -1,6 +1,171 @@
 {
  "videos": [
   {
+   "id": "hyd48aotin4",
+   "titol": "Bitcoin. Sigue débil. Datos de minería, los peores de la historia. Se necesita bifurcación urgente.",
+   "data": "2026-12-14T10:27:26+00:00",
+   "canal": "btcdia",
+   "durada": 1397,
+   "idioma": "es",
+   "resum": "El presentador de Bitcoin al día repassa dos problemes de fons del mercat: els ingressos dels miners de bitcoin, als pitjors nivells de la història, i la pressa d'una part dels criptògrafs perquè Bitcoin faci una bifurcació d'emergència contra l'amenaça quàntica. Amb aquest teló de fons, analitza un preu feble que no aconsegueix rebotar i ajorna la data del possible màxim de curt termini.",
+   "punts": [
+    {
+     "text": "El hash price dels miners de bitcoin ha caigut a 21,2 dòlars per petahash i dia, un 63% menys que el mínim del mercat baixista del 2022, tot i que el preu de bitcoin és ara més del doble que en aquell moment.",
+     "t": 37
+    },
+    {
+     "text": "Amb aquests ingressos insostenibles, només hi ha dues sortides: que pugi el preu de bitcoin o que es desconnectin miners (baixi el hash rate) perquè els que quedin tornin a ser rendibles; preocupa especialment com afectarà això al pròxim halving si els preus segueixen estancats.",
+     "t": 97
+    },
+    {
+     "text": "Els ETF de bitcoin van captar 571 milions de dòlars la setmana passada, trencant una ratxa de set setmanes de sortides (més de 7.000 milions en total), però la setmana ha tornat a començar fluixa.",
+     "t": 220
+    },
+    {
+     "text": "Criptògrafs reconeguts com Tim Ruffing i Gregory Maxwell demanen una bifurcació d'emergència per abandonar l'actual corba el·líptica de Bitcoin davant l'amenaça d'un atac clàssic, tot i que discrepen sobre quina solució tècnica (P521 o altres) aplicar.",
+     "t": 282
+    },
+    {
+     "text": "Segons investigadors d'Anthropic citats pel New York Times, un atac clàssic contra la criptografia de Bitcoin podria costar entre centenars de milions i milers de milions de dòlars, cosa que el deixaria a l'abast només d'estats, no d'atacants normals.",
+     "t": 490
+    },
+    {
+     "text": "Mac Corallo, un dels promotors de la bifurcació, té bitcoins des del 2011 i ha avisat que els vendrà si no hi ha consens sobre la bifurcació abans de març, perquè no es fia que es resolgui a temps.",
+     "t": 530
+    },
+    {
+     "text": "El preu cau un 1,43% fins als 46.921 dòlars, lluny de la línia de tendència baixista; descarta el 15 de desembre com a data de màxim del rebot i apunta com a noves possibles dates el 27-29 de desembre i el 25 de gener.",
+     "t": 654
+    }
+   ],
+   "dades": [
+    "Hash price dels miners: 21,2$/PH/dia, mínim històric i un 63% per sota del pitjor moment del 2022",
+    "Bitcoin: 46.921$, caient un 1,43% en el moment de l'anàlisi",
+    "ETFs de bitcoin: +571M$ la setmana passada, després de 7 setmanes de sortides (fins a uns 7.000M$)",
+    "Cost estimat d'un atac clàssic a la criptografia de Bitcoin: entre centenars de milions i milers de milions de dòlars"
+   ],
+   "conclusio": "El presentador insisteix que calen dues coses per revertir la debilitat del mercat: que pugi el preu (o es desconnectin miners) per sostenir la xarxa, i un consens ràpid —abans de març, segons un dels implicats— sobre la bifurcació de seguretat postquàntica; a curt termini manté una visió feble i trasllada el possible màxim del rebot al 27-29 de desembre o el 25 de gener.",
+   "temes": [
+    "bitcoin",
+    "mineria",
+    "criptografia postquàntica",
+    "mercat cripto",
+    "etf",
+    "anàlisi tècnica"
+   ],
+   "lot": "2026-12-14"
+  },
+  {
+   "id": "DsK67SWZQ34",
+   "titol": "Tres años de Milei en Argentina: ¿éxito o fracaso?",
+   "data": "2026-12-13T19:40:10+00:00",
+   "canal": "rallo",
+   "durada": 1706,
+   "idioma": "es",
+   "resum": "Juan Ramón Rallo fa balanç dels tres anys de Javier Milei a la presidència argentina: la majoria d'indicadors han millorat molt respecte al 2023, però els últims mesos han empitjorat una mica, amb una recessió tècnica inclosa. Explica que la causa d'aquest empitjorament recent és la caiguda de la inversió, arran de la incertesa política i dels tipus d'interès alts.",
+   "punts": [
+    {
+     "text": "El PIB va créixer un 4,5% el 2025 i va marcar un màxim històric; per al 2026 s'espera un creixement més modest (0,5-1%) després d'una recessió tècnica al segon i tercer trimestre.",
+     "t": 95
+    },
+    {
+     "text": "La inflació interanual ha passat d'més del 160% a prop del 30%, i la mensual del 12,8% (novembre 2023) al 2,2% actual.",
+     "t": 158
+    },
+    {
+     "text": "El risc país ha baixat d'uns 2000 punts bàsics quan va arribar Milei a uns 900 ara, tot i que ha repuntat des dels 400 punts que va arribar a tocar al juliol.",
+     "t": 189
+    },
+    {
+     "text": "Les comptes públiques s'han sanejat: el dèficit del 6,1% del PIB del 2023 s'ha convertit en superàvit primari (1,4% el 2025) i un dèficit total molt reduït, al voltant de l'1%.",
+     "t": 221
+    },
+    {
+     "text": "La inversió porta caient un 12% acumulat des de començaments de 2025, arrossegada per la incertesa sobre un possible retorn del peronisme («risc kuka») i pels tipus d'interès alts que el govern manté per sostenir el pes; aquesta caiguda d'inversió explica l'empitjorament recent d'altres variables.",
+     "t": 838
+    },
+    {
+     "text": "El govern ha aprovat dues reformes importants: la laboral (vigent des de març, similar a l'espanyola) i la del Banc Central (9 de desembre), que li dona independència i li prohibeix finançar el tresor.",
+     "t": 1179
+    },
+    {
+     "text": "Queda pendent la reforma tributària (IVA, impost al xec, ingressos bruts de les províncies) i la de pensions, totes dues anunciades però no fetes.",
+     "t": 1303
+    }
+   ],
+   "dades": [
+    "PIB: +4,5% el 2025 (màxim històric), després recessió tècnica al 2026",
+    "Inflació interanual: de més del 160% a prop del 30%",
+    "Risc país: de ~2000 a ~900 punts bàsics",
+    "Dèficit públic: del 6,1% del PIB al voltant de l'1%",
+    "Pobresa: del 41,7% (2023) al 32,3% actual, amb un mínim del 28,2%"
+   ],
+   "conclusio": "Rallo conclou que el balanç dels tres anys de Milei és clarament positiu respecte al 2023, però la millora s'ha alentit els últims mesos per la caiguda de la inversió; calen les reformes pendents (tributària, pensions) i que baixi la incertesa sobre un retorn del peronisme perquè la inversió i el creixement tornin a accelerar.",
+   "temes": [
+    "argentina",
+    "milei",
+    "economia",
+    "inflació",
+    "inversió",
+    "política"
+   ],
+   "lot": "2026-12-14"
+  },
+  {
+   "id": "6fLMk1sg2iQ",
+   "titol": "Cómo invertir en bonos: rentabilidad, riesgos y errores que debes evitar",
+   "data": "2026-12-13T17:00:34+00:00",
+   "canal": "pablogil",
+   "durada": 1472,
+   "idioma": "es",
+   "resum": "Pablo Gil explica com funcionen els bons i per què, encara que el cupó sigui fix, es pot acabar perdent diners segons el preu de compra o el moment de venda. Repassa conceptes com la TIR, la duració, el risc de crèdit, el de reinversió i el de tipus de canvi per saber si un bo encaixa amb els plans de cadascú.",
+   "punts": [
+    {
+     "text": "El preu al qual es compra un bo canvia completament la rendibilitat real: pagar per sobre o per sota del nominal pot convertir el mateix cupó en guany o en pèrdua.",
+     "t": 154
+    },
+    {
+     "text": "La TIR (rendibilitat a venciment) iguala tots els pagaments futurs del bo amb el preu actual i permet comparar bons amb preus i calendaris diferents.",
+     "t": 245
+    },
+    {
+     "text": "La duració modificada mesura quant es mou el preu d'un bo quan canvien els tipus d'interès: amb un punt de pujada, una duració de 2 anys cau prop d'un 2% i una de 8 anys, prop d'un 8%.",
+     "t": 550
+    },
+    {
+     "text": "El diferencial de crèdit és la rendibilitat extra que exigeixen els inversors per prestar a una empresa amb risc de no cobrar; si el mercat dubta de la seva solvència, el preu del bo pot caure alhora que la borsa.",
+     "t": 830
+    },
+    {
+     "text": "Risc de tipus de canvi: un bo en dòlars pot guanyar un 5% i acabar donant pèrdues si l'euro es revalora, perquè el que compta és el valor en la moneda pròpia.",
+     "t": 1047
+    },
+    {
+     "text": "Risc de reinversió: si es gasten els interessos i, en renovar el capital, els tipus disponibles han baixat, l'ingrés es pot reduir a la meitat tot i mantenir el mateix capital.",
+     "t": 1172
+    },
+    {
+     "text": "L'escala de venciments (repartir el capital en bons a 1, 2 i 3 anys) redueix el risc de dependre d'un sol moment per renovar, però no protegeix del risc d'impagament si tots els bons són del mateix emissor.",
+     "t": 1294
+    }
+   ],
+   "dades": [
+    "Bo d'exemple: nominal de 1000€ i cupó del 3% anual",
+    "Preu del mateix bo a 5 anys segons rendibilitat exigida: 913€ (5%), 1000€ (3%) o 1097€ (1%)",
+    "Amb un punt de pujada de tipus, una duració de 2 anys cau ~2% i una de 8 anys cau ~8%",
+    "Exemple de divisa: un guany del 5% en dòlars es converteix en una pèrdua del 5,5% en euros si el dòlar es deprecia un 10%"
+   ],
+   "conclusio": "Abans de comprar un bo, Pablo Gil recomana preguntar-se quan es necessitarà aquells diners, no només quant paga el cupó: el preu al qual es pot vendre abans del venciment pot fer perdre diners encara que l'emissor compleixi totes les seves obligacions.",
+   "temes": [
+    "bons",
+    "renda fixa",
+    "tipus d'interès",
+    "risc de crèdit",
+    "inversió"
+   ],
+   "lot": "2026-12-14"
+  },
+  {
    "id": "EXd3MTKCV0Y",
    "titol": "Bitcoin. Parece que rompemos la racha de 9 semanas en negativo. Esperamos repunte esta semana.",
    "data": "2026-12-13T10:13:45+00:00",
@@ -14731,9 +14896,19 @@
     "Salaris i productivitat: Rallo rebat l'economista Juan Cantero i insisteix que els salaris depenen de la productivitat de l'economia (capital, tecnologia, sector), no de l'esforç individual del treballador.",
     "Bitcoin: Bitcoin al día veu com es talla la ratxa de nou setmanes consecutives a la baixa i assenyala el dimarts 15 de desembre com a data clau per intentar superar la línia baixista principal."
    ]
+  },
+  "2026-12-14": {
+   "titular": "Tipus d'interès i risc: el fil comú entre els bons, l'Argentina de Milei i Bitcoin",
+   "punts": [
+    "Tipus d'interès. Pablo Gil explica que els tipus alts fan caure el preu dels bons ja emesos, mentre Rallo mostra que a l'Argentina els tipus alts que manté Milei per defensar el pes estan frenant la inversió i, per tant, el creixement.",
+    "Risc polític i de crèdit. Rallo detecta que la incertesa pel possible retorn del peronisme («risc kuka») encareix el finançament argentí de la mateixa manera que, segons Gil, els dubtes sobre la solvència d'una empresa li encareixen el deute (diferencial de crèdit).",
+    "Argentina. Als tres anys de Milei, el PIB, la inflació i la pobresa han millorat molt respecte al 2023, però els últims mesos hi ha hagut una lleu recessió tècnica provocada per la caiguda de la inversió.",
+    "Bitcoin. Els ingressos dels miners són als pitjors nivells de la història i part dels criptògrafs demana una bifurcació d'emergència per protegir la xarxa d'una futura amenaça quàntica.",
+    "Inversió. Rallo i Bitcoin al día coincideixen que la inversió és el motor que falta: a l'Argentina per la incertesa política, i a la xarxa de Bitcoin perquè els miners no poden sostenir la inversió en maquinari amb els preus actuals."
+   ]
   }
  },
- "actualitzat": "2026-12-13T11:46:38.370Z",
+ "actualitzat": "2026-12-14T11:48:00.595Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
