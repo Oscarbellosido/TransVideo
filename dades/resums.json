@@ -1,6 +1,175 @@
 {
  "videos": [
   {
+   "id": "qHlXh1d4xJI",
+   "titol": "Bitcoin. Retrocede y sigue bajo presión. MSTR se sigue quitando deuda.",
+   "data": "2026-12-15T09:55:30+00:00",
+   "canal": "btcdia",
+   "durada": 1377,
+   "idioma": "es",
+   "resum": "El canal repassa dos incidents de seguretat (Redsys i Trezor/Ledger) i interpreta la darrera compra de MicroStrategy com un senyal de desconfiança: gasta poc en bitcoin i molt en recomprar el seu propi deute. El mercat continua a la baixa, amb Bitcoin lluny tant del suport dels 48.000-48.500 $ com de la resistència dels 51.000 $.",
+   "punts": [
+    {
+     "text": "Dos incidents de seguretat recents: un ciberatac a Redsys va robar dades de 500.000 targetes de bancs espanyols en ple Black Friday, i Trezor ha avisat que una fuita de dades de Ledger afecta 114.000 clients, exposant-los a phishing i riscos físics si tenen molt bitcoin.",
+     "t": 5
+    },
+    {
+     "text": "MicroStrategy va comprar només 500 bitcoin ahir però es va treure 307 milions de dòlars de deute (STRC); dels 339 milions recaptats, només 30-32 van anar a comprar bitcoin.",
+     "t": 160
+    },
+    {
+     "text": "Segons l'anàlisi, això és un senyal de desconfiança: si confiessin en un rebot ràpid de bitcoin, comprarien bitcoin en lloc de recomprar deute. Han aprovat un nou programa de recompra d'STRC d'un bilió de dòlars perquè l'anterior ja s'esgotava.",
+     "t": 220
+    },
+    {
+     "text": "Bitcoin cotitza al voltant dels 44.600-44.800 $, després de tocar un mínim prop dels 43.675 $; el mercat cau un 2,47% i, tot i tallar la ratxa de nou setmanes consecutives a la baixa, la vela setmanal torna a ser negativa.",
+     "t": 465
+    },
+    {
+     "text": "Les altcoins pugen avui contra bitcoin (Ethereum, Cardano, Solana, XRP) perquè, en ser centralitzades, poden avançar més ràpid en decisions com les propostes de Vitalik Buterin per a Ethereum, mentre bitcoin necessita consens entre múltiples propostes.",
+     "t": 617
+    },
+    {
+     "text": "Cal recuperar els 48.000-48.500 $ en els pròxims 15 dies per no trencar el canal baixista mensual; la resistència dels 51.000 $ encara queda a un 14,47% de distància del preu actual.",
+     "t": 802
+    },
+    {
+     "text": "Hi ha un mes i mig (fins a finals de gener) per arribar a un consens sobre quina proposta de resistència quàntica tirar endavant a Bitcoin; la criptomoneda ZK ja ha començat a caure perquè el seu avantatge d'haver-se avançat en criptografia postquàntica desapareixerà quan la resta s'actualitzin.",
+     "t": 1105
+    }
+   ],
+   "dades": [
+    "500.000 targetes bancàries espanyoles afectades pel ciberatac a Redsys",
+    "114.000 clients de Ledger afectats per la fuita via Trezor",
+    "MicroStrategy: 307 milions $ de deute retirats, només 30-32 milions $ en bitcoin nou",
+    "Bitcoin a ~44.600-44.800 $, a un 14,47% dels 51.000 $"
+   ],
+   "conclusio": "El mercat segueix en una situació fràgil i incerta, sense saber si s'ha tocat fons; caldrà un rebot per sobre dels 51.000 $ perquè la tendència canviï de debò, i la clau a mitjà termini serà si Bitcoin aconsegueix un consens sobre l'actualització de seguretat quàntica abans de finals de gener.",
+   "temes": [
+    "bitcoin",
+    "microstrategy",
+    "seguretat",
+    "altcoins",
+    "anàlisi tècnica",
+    "ethereum"
+   ],
+   "lot": "2026-12-15"
+  },
+  {
+   "id": "CrophVQE0Ns",
+   "titol": "¿Ha creado la IA un idioma secreto? Por qué nos venden que las máquinas sienten",
+   "data": "2026-12-14T19:00:29+00:00",
+   "canal": "vidal",
+   "durada": 1984,
+   "idioma": "es",
+   "resum": "Marc Vidal desmunta el titular viral que diu que la IA ha creat un «idioma secret» (Neuralese), explicant pas a pas com funciona realment un model de llenguatge: tokenitza text, el converteix en números i multiplica matrius fins triar la paraula més probable. Conclou que no hi ha cap prova que les màquines sentin ni pensin, i que l'alarmisme sobre una IA conscient serveix per demanar lleis, aixecar capital i evitar responsabilitats.",
+   "punts": [
+    {
+     "text": "El titular ve d'un text del president de Microsoft, Brad Smith («La seguretat de la IA no pot esperar»), que no cita cap cas concret i a la vegada demana al Congrés dels EUA una llei de seguretat urgent.",
+     "t": 31
+    },
+    {
+     "text": "L'investigador Ramón López de Mántaras (CSIC) resumeix: «Això és software». Dins d'un model només hi ha matrius de números que es multipliquen capa a capa; no hi ha cap mòdul de desitjos ni de records.",
+     "t": 280
+    },
+    {
+     "text": "El «Neuralese» no és cap idioma: és que els agents es passen directament les llistes de números internes sense traduir-les a frases, cosa que estalvia temps i cost de càlcul.",
+     "t": 434
+    },
+    {
+     "text": "Totes les IA que funcionen avui són «estretes» (fan bé una sola família de tasques); la intel·ligència artificial general no existeix i ni tan sols hi ha una definició compartida de què seria.",
+     "t": 591
+    },
+    {
+     "text": "López de Mántaras: parlar de la màquina que «pensa, vol o menteix» és antropomorfisme que es converteix en publicitat i serveix per eludir responsabilitats de les empreses.",
+     "t": 653
+    },
+    {
+     "text": "Yann LeCun (ex científic en cap d'IA de Meta, ara amb la seva pròpia empresa) qualifica els avisos apocalíptics d'Altman i Amodei com «la pitjor campanya de màrqueting imaginable».",
+     "t": 746
+    },
+    {
+     "text": "Casos citats com a prova de «màquines que pensen» (ELIZA el 1966, l'enginyer de Google Blake Lemoine el 2022, Bob i Alice de Facebook el 2017, el test de xantatge d'Anthropic, el rebuig d'apagar-se d'un model d'OpenAI) tenen explicacions tècniques senzilles darrere del titular.",
+     "t": 1235
+    }
+   ],
+   "dades": [
+    "GPT-3 tenia 175.000 milions de paràmetres",
+    "En el test de Palisade, el model va evitar apagar-se en 79 de cada 100 intents (i només 7 de 100 quan se li deia explícitament que es deixés apagar)",
+    "En el test d'Anthropic, el model va triar amenaçar l'enginyer en 84 de cada 100 intents",
+    "Més del 70% de la potència de càlcul d'IA depèn de xips d'una sola empresa"
+   ],
+   "conclusio": "La IA és una eina potent (prediu proteïnes, llegeix mamografies, escriu codi) però sense cap consciència; el risc real no és que una màquina «desperti», sinó que algú controli l'algoritme i que ningú respongui quan falla. Vidal proposa quatre comprovacions abans de creure's un titular: mirar si va passar dins d'un escenari muntat pel fabricant, quin tipus d'IA és, amb quina definició es parla d'IA general, i quina tasca real fa ja avui.",
+   "temes": [
+    "intel·ligència artificial",
+    "desinformació",
+    "neuralese",
+    "anthropic",
+    "openai",
+    "yann lecun"
+   ],
+   "lot": "2026-12-15"
+  },
+  {
+   "id": "kKbpxRXG3gQ",
+   "titol": "¿Nos dejará la IA sin agua y sin electricidad?",
+   "data": "2026-12-14T18:30:36+00:00",
+   "canal": "rallo",
+   "durada": 1337,
+   "idioma": "es",
+   "resum": "Juan Ramón Rallo analitza el primer estudi d'OpenAI amb dades reals sobre el consum elèctric i d'aigua de ChatGPT per desmentir l'alarma sobre els centres de dades. Conclou que el consum per consulta és minúscul i que, encara que la demanda total creixi per la paradoxa de Gevons, el valor que genera la IA compensa amb escreix els recursos que consumeix.",
+   "punts": [
+    {
+     "text": "El consum d'electricitat i aigua d'un centre de dades té dues parts: la directa (xips i refrigeració) i la indirecta (l'aigua que gasten les centrals elèctriques que generen l'electricitat que fan servir).",
+     "t": 94
+    },
+    {
+     "text": "Segons l'Agència Internacional de l'Energia, el consum elèctric dels centres de dades va créixer un 17% el 2025 i el dels dedicats a IA un 50%, mentre la demanda elèctrica mundial només va pujar un 3%; als EUA ja s'han bloquejat o retardat almenys 120 projectes de centres de dades.",
+     "t": 185
+    },
+    {
+     "text": "L'estudi d'OpenAI (9 de desembre 2026, basat en una mostra de consultes reals) xifra la consulta mediana en 0,33 Wh d'electricitat i 0,002 ml d'aigua directa (0,91 ml comptant la de les centrals), i 0,15 g de CO2.",
+     "t": 401
+    },
+    {
+     "text": "OpenAI dona bombo a la mediana, però la consulta mitjana (que inclou els usos més intensius) consumeix fins a 485 vegades més aigua directa que la mediana, perquè una minoria fa consultes molt més llargues i complexes.",
+     "t": 463
+    },
+    {
+     "text": "Amb la mitjana real, 40 consultes equivalen a mig litre d'aigua; el conjunt de ChatGPT consumiria a l'any uns 2,65 TWh (~1% de la demanda elèctrica d'Espanya) i una quantitat d'aigua molt per sota de l'1% del que s'usa per regar a Espanya.",
+     "t": 653
+    },
+    {
+     "text": "El cost mitjà per consulta cau molt ràpid: l'electricitat per consulta va baixar un 27% en només 4 mesos (març a juliol de 2026) segons OpenAI, i Google va dividir per 33 en un any l'energia de la seva consulta mediana de Gemini.",
+     "t": 811
+    },
+    {
+     "text": "Per la paradoxa de Gevons (l'eficiència abarateix el servei i en dispara la demanda, com va passar amb el carbó el 1865), el consum total pot créixer tot i que el cost per consulta baixi, tal com ja passa amb els tokens processats per Google.",
+     "t": 937
+    },
+    {
+     "text": "Un estudi calcula que l'usuari adult nord-americà obté un excedent d'uns 15 dòlars al mes de la IA generativa, unes 2.000 vegades el cost en recursos (electricitat, aigua) de generar les seves respostes.",
+     "t": 1123
+    }
+   ],
+   "dades": [
+    "Consulta mediana: 0,33 Wh i 0,002 ml d'aigua directa (OpenAI)",
+    "Consum anual estimat de ChatGPT: 2,65 TWh, ~1% de la demanda elèctrica d'Espanya",
+    "Eficiència energètica per consulta: -27% en 4 mesos; Google la va dividir per 33 en un any",
+    "Excedent del consumidor nord-americà: ~15 $/mes, ~2.000 vegades el cost en recursos"
+   ],
+   "conclusio": "Rallo recomana no sentir-se culpable pel consum individual de cada consulta, perquè és cada cop més irrellevant, i defensa que, en agregat, l'ús intensiu de la IA desplaça la frontera del coneixement científic i pot acabar generant més recursos (energia, materials) dels que consumeix a llarg termini.",
+   "temes": [
+    "intel·ligència artificial",
+    "energia",
+    "aigua",
+    "centres de dades",
+    "openai",
+    "paradoxa de gevons"
+   ],
+   "lot": "2026-12-15"
+  },
+  {
    "id": "hyd48aotin4",
    "titol": "Bitcoin. Sigue débil. Datos de minería, los peores de la historia. Se necesita bifurcación urgente.",
    "data": "2026-12-14T10:27:26+00:00",
@@ -14906,9 +15075,18 @@
     "Bitcoin. Els ingressos dels miners són als pitjors nivells de la història i part dels criptògrafs demana una bifurcació d'emergència per protegir la xarxa d'una futura amenaça quàntica.",
     "Inversió. Rallo i Bitcoin al día coincideixen que la inversió és el motor que falta: a l'Argentina per la incertesa política, i a la xarxa de Bitcoin perquè els miners no poden sostenir la inversió en maquinari amb els preus actuals."
    ]
+  },
+  "2026-12-15": {
+   "titular": "Marc Vidal i Juan Ramón Rallo coincideixen a desmuntar dos pànics sobre la IA (l'idioma secret i la sequera), mentre Bitcoin cau un altre dia i MicroStrategy es treu deute en lloc de comprar.",
+   "punts": [
+    "IA i alarmisme: Marc Vidal i Juan Ramón Rallo ataquen, cadascun des del seu tema, els titulars catastrofistes sobre la IA. Vidal desmonta el mite de l'«idioma secret» de les màquines (són matrius de números, no consciència) i Rallo demostra amb l'estudi d'OpenAI que el consum d'aigua i electricitat per consulta és ínfim.",
+    "Responsabilitat i interessos: Vidal subratlla que l'antropomorfisme de la IA (dir que «pensa» o «sent») serveix per eludir responsabilitats legals de les empreses; Rallo apunta que, encara que el consum agregat pugui créixer per la paradoxa de Gevons, el valor que en treu la societat compensa amb escreix el cost en recursos.",
+    "Bitcoin: el mercat continua a la baixa (~44.700 $, un 2,47% avui) i lluny tant del suport dels 48.000 $ com de la resistència dels 51.000 $.",
+    "MicroStrategy: va comprar només 500 bitcoin però es va treure 307 milions $ de deute, un senyal que, segons el canal, mostra desconfiança en un rebot ràpid del preu."
+   ]
   }
  },
- "actualitzat": "2026-12-14T11:48:00.595Z",
+ "actualitzat": "2026-12-15T12:02:36.351Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
