@@ -1,6 +1,334 @@
 {
  "videos": [
   {
+   "id": "EcwCxz6yMIE",
+   "titol": "Bitcoin. Siguen dudas sobre criptografía, pero el mercado se toma un respiro ayudado por la bolsa.",
+   "data": "2026-12-17T10:07:09+00:00",
+   "canal": "btcdia",
+   "durada": 1651,
+   "idioma": "es",
+   "resum": "L'autor segueix analitzant l'error de MicroStrategy amb les accions preferents STRC, calcula quant trigaria i costaria desfer tot aquest deute, i comenta dues notícies: un avís de l'Ethereum Foundation sobre un possible atac a la criptografia que fa servir Tornado Cash i una previsió que la mineria de bitcoin podria rellançar-se gràcies a l'economia de la IA. El mercat, mentrestant, rebota un 2% ajudat per la borsa.",
+   "punts": [
+    {
+     "text": "MicroStrategy es va apalancar comprant bitcoin a preus alts de cop en lloc de fer compres periòdiques durant anys; ara té un preu mitjà molt alt i pèrdues de més del 50% en els bitcoin comprats amb deute STRC, que paga un 12% d'interès.",
+     "t": 38
+    },
+    {
+     "text": "Segons els càlculs de l'autor, al ritme actual de compra (330 milions $/setmana a 92 $), MicroStrategy trigaria unes 18,6 setmanes (4,3 mesos, fins a finals d'abril) i necessitaria 6.143,5 milions de dòlars per retirar del mercat totes les accions preferents STRC.",
+     "t": 587
+    },
+    {
+     "text": "L'estratègia correcta, segons l'autor, hauria estat vendre accions o bitcoin periòdicament per acumular liquiditat i només endeutar-se quan es pot treure més rendiment que el 12% d'interès, desfent el deute de seguida que es ven amb benefici.",
+     "t": 742
+    },
+    {
+     "text": "Justin Drake, de la Fundació Ethereum, demana als usuaris de Tornado Cash que retirin els seus fons en els pròxims dies per un possible atac greu contra la corba el·líptica BN254; l'autor sospita que també pot ser FUD interessat, ja que Drake pertany a Ethereum.",
+     "t": 803
+    },
+    {
+     "text": "Un estrateg de Swan diu que els miners de bitcoin, que ja tenen contractes relacionats amb la IA per valor d'uns 150.000 milions de dòlars, podrien tornar a minar bitcoin a partir del 2028 si la computació per IA es torna menys rendible; l'autor ho veu molt especulatiu i a molt llarg termini.",
+     "t": 955
+    },
+    {
+     "text": "El mercat rebota un 2% ajudat per la recuperació de la borsa (S&P 500, Dow Jones, DAX); bitcoin cotitza a 44.971 $ i la clau per a un rebot més ampli és superar els 51.000 $ marcats els dies 9 i 10 de desembre.",
+     "t": 1260
+    }
+   ],
+   "dades": [
+    "Bitcoin cotitza a 44.971 $",
+    "Pèrdues de més del 50% en els bitcoin comprats amb deute STRC",
+    "Interès del deute STRC: 12%",
+    "Caldrien 6.143,5 milions $ més per retirar tot el deute STRC",
+    "Contractes de mineria relacionats amb IA: ~150.000 milions $"
+   ],
+   "conclusio": "L'autor dubta que MicroStrategy sigui capaç de corregir del tot el seu error, i recorda que tant l'avís sobre Tornado Cash com la notícia optimista sobre la mineria s'han d'agafar amb cura, mentre el mercat intenta superar els 51.000 $ per confirmar un rebot més ampli.",
+   "temes": [
+    "bitcoin",
+    "microstrategy",
+    "criptografia",
+    "mineria",
+    "anàlisi tècnica",
+    "criptomonedes"
+   ],
+   "lot": "2026-12-17"
+  },
+  {
+   "id": "WBKahU3ACzE",
+   "titol": "La mafia del PP: cómo utilizó a la Policía para encubrir su corrupción",
+   "data": "2026-12-16T19:19:20+00:00",
+   "canal": "rallo",
+   "durada": 1194,
+   "idioma": "es",
+   "resum": "L'Audiència Nacional ha condemnat l'exministre de l'Interior Jorge Fernández Díaz i el seu número dos, Francisco Martínez, a 12 anys de presó per muntar l'operació Kitchen: una trama que va fer servir policies i fons reservats de l'Estat per robar il·legalment a Luis Bárcenas la informació que podia incriminar el PP en el cas Gürtel. L'autor celebra la condemna però la considera insuficient, perquè deixa fora Rajoy i Cospedal i ha trigat 13 anys a arribar.",
+   "punts": [
+    {
+     "text": "L'Audiència Nacional condemna l'exministre de l'Interior Jorge Fernández Díaz i el seu número dos Francisco Martínez a 12 anys i 3 mesos de presó per haver fet servir policies i fons de l'Estat per tapar proves de corrupció del PP en el cas Bárcenas.",
+     "t": 0
+    },
+    {
+     "text": "El 2013, amb Bárcenas a presó preventiva i amenaçant amb col·laborar amb la justícia, l'operació cloaquera es va idear des de la cúpula de l'Interior per robar-li tota la informació incriminatòria contra el PP.",
+     "t": 63
+    },
+    {
+     "text": "Van fer servir com a confident el xofer de Bárcenas, Sergio Ríos (d'aquí el nom Kitchen), pagat amb 2.000 euros mensuals de fons reservats de l'Estat i premiat després amb una plaça a la Policia Nacional.",
+     "t": 187
+    },
+    {
+     "text": "Condemnes: 12 anys i 3 mesos per al ministre i el seu número dos, 11 anys i 11 mesos per als comandaments policials Pino, Villarejo i Gómez Gordo, i 9 anys i 4 mesos per al xofer; absolts, en canvi, d'organització criminal i cohecho.",
+     "t": 310
+    },
+    {
+     "text": "La sentència deixa fora Mariano Rajoy (que només va declarar com a testimoni) i María Dolores de Cospedal, la imputació de la qual va ser arxivada el 2021 per falta d'indicis, en contra del criteri de la Fiscalia Anticorrupció.",
+     "t": 405
+    },
+    {
+     "text": "Els fets van passar entre 2013 i 2015, van sortir a la llum el 2018 i la sentència no arriba fins al 2026: 13 anys de retard que, a més, rebaixa la pena dels condemnats per l'atenuant de dilacions extraordinàries.",
+     "t": 559
+    },
+    {
+     "text": "L'autor adverteix que aquest comportament mafiós no és exclusiu del PP: recorda els GAL de Felipe González i apunta a les suposades clavegueres del PSOE, que haurien anat més enllà, intentant extorsionar guàrdies civils, fiscals i jutges per frenar la investigació sobre la corrupció del govern de Pedro Sánchez.",
+     "t": 923
+    }
+   ],
+   "dades": [
+    "12 anys i 3 mesos de presó per a Jorge Fernández Díaz i Francisco Martínez",
+    "2.000 euros mensuals pagats al confident amb fons reservats de l'Estat",
+    "13 anys entre els fets (2013) i la sentència (2026)",
+    "9 anys i 4 mesos de condemna per al xofer de Bárcenas"
+   ],
+   "conclusio": "L'autor conclou que corrupció i mafia són elements estructurals del poder de l'Estat i celebra que encara hi hagi una justícia prou independent per anar condemnant un a un aquests mafiosos, tot i la lentitud i els buits de la sentència.",
+   "temes": [
+    "corrupció",
+    "partit popular",
+    "justícia",
+    "política espanyola",
+    "estat"
+   ],
+   "lot": "2026-12-17"
+  },
+  {
+   "id": "Ux0ChJm_H34",
+   "titol": "5 soluciones para que los jóvenes de hoy no vivan peor que sus padres (y por qué nadie las aplica)",
+   "data": "2026-12-16T19:00:27+00:00",
+   "canal": "vidal",
+   "durada": 1010,
+   "idioma": "es",
+   "resum": "L'autor explica per què els joves d'avui tenen pitjors oportunitats que els seus pares per comprar casa i prosperar, i proposa cinc mesures concretes (habitatge, capital inicial, fiscalitat del primer sou, representació política i formació) que ja funcionen en altres països però que cap govern aplica perquè els seus fruits triguen més que un mandat electoral.",
+   "punts": [
+    {
+     "text": "Una enquesta al Regne Unit mostra que el 52% dels joves de 18 a 29 anys voldria que el preu de l'habitatge caigués un 20%, davant només un 11% dels de 55 a 64 anys.",
+     "t": 0
+    },
+    {
+     "text": "L'edat típica de compra del primer habitatge als EUA ha passat dels vint-i-pocs anys als 40; a Espanya un jove cobra de mitjana 1.190 euros nets i el lloguer mitjà en costa 1.176.",
+     "t": 60
+    },
+    {
+     "text": "Segons l'OCDE, en dues dècades el preu de l'habitatge als països rics ha crescut tres vegades més ràpid que els ingressos d'una família mitjana.",
+     "t": 123
+    },
+    {
+     "text": "Primer esglaó, habitatge assequible: proposa sòl públic per a cooperatives i lloguer a preu de cost, seguint l'exemple d'Uruguai (llei del 1970) i Dinamarca (20% de l'habitatge és d'entitats sense ànim de lucre).",
+     "t": 430
+    },
+    {
+     "text": "Segon esglaó, capital inicial: Israel (des del 2017) i Alemanya (des d'octubre) ingressen cada mes una petita quantitat en un compte a nom de cada nen fins als 18 anys.",
+     "t": 525
+    },
+    {
+     "text": "Tercer esglaó, un primer sou que no vagi mossegat: a Espanya la cunya fiscal arriba al 41,4% del cost del lloc de treball, el nivell més alt en 25 anys; Portugal exempt l'impost sobre la renda als menors de 35 anys el primer any.",
+     "t": 619
+    },
+    {
+     "text": "Quart esglaó, representar els que encara no voten: Gal·les té des del 2015 un comissionat per a les generacions futures i Suècia té un fre automàtic a les pensions que salta sol quan els números no quadren.",
+     "t": 742
+    },
+    {
+     "text": "Cinquè esglaó, formació útil: un de cada cinc titulats superiors de la UE treballa en un lloc que no requereix el seu títol, i a Suïssa dos de cada tres joves opten per formació professional amb contracte i sou des dels 16 anys.",
+     "t": 835
+    }
+   ],
+   "dades": [
+    "52% dels joves britànics de 18-29 anys vol que l'habitatge caigui un 20%",
+    "Preu de l'habitatge: creixement 3x més ràpid que els ingressos en 2 dècades (OCDE)",
+    "Cunya fiscal a Espanya: 41,4%, la més alta en 25 anys",
+    "1 de cada 5 titulats superiors de la UE treballa per sota del seu títol"
+   ],
+   "conclusio": "L'autor demana recuperar aquests cinc esglaons perquè els joves puguin tornar a pujar l'escala social, i avisa que cap govern ho fa perquè els fruits triguen anys a veure's i no donen rèdit electoral immediat.",
+   "temes": [
+    "habitatge",
+    "joves",
+    "pensions",
+    "fiscalitat",
+    "educació",
+    "economia"
+   ],
+   "lot": "2026-12-17"
+  },
+  {
+   "id": "BUZ4k24sp-A",
+   "titol": "Bitcoin. MSTR admite su error con las STRC. La debilidad se mantendrá durante mucho tiempo.",
+   "data": "2026-12-16T10:31:07+00:00",
+   "canal": "btcdia",
+   "durada": 1340,
+   "idioma": "es",
+   "resum": "MicroStrategy ha admès que va emetre massa accions preferents STRC quan el mercat estava eufòric i ara es dedica a recomprar deute en lloc de comprar bitcoin, cosa que dilueix l'acció. L'autor creu que bitcoin seguirà feble durant molt de temps i que cal oblidar els 126.000 dòlars com a referència.",
+   "punts": [
+    {
+     "text": "El responsable de relació amb inversors de Strategy (MicroStrategy), CJ Jain, admet en un pòdcast que van emetre entre 5.000 i 6.000 milions de dòlars en STRC entre febrer i maig sense destinar tot el capital a comprar bitcoin.",
+     "t": 35
+    },
+    {
+     "text": "Segons el seu últim formulari 8-K, Strategy va recaptar 364,9 milions de dòlars venent accions MSTR i en va gastar 307 a recomprar STRC; bitcoin només va rebre 23,8 milions d'aquesta recaptació.",
+     "t": 65
+    },
+    {
+     "text": "L'autor considera que l'estratègia correcta seria vendre bitcoin en guanys per cancel·lar deute, i que fer-ho ara, amb bitcoin en pèrdues, només dilueix l'acció i és un gest simbòlic.",
+     "t": 125
+    },
+    {
+     "text": "Empreses com Metaplanet ja plantegen vendes; l'autor no espera una nova onada de compres corporatives massives com la de 2025 en els pròxims anys.",
+     "t": 341
+    },
+    {
+     "text": "Recomana oblidar els 126.000 dòlars com a referència: aquell preu es va justificar per compres massives de MicroStrategy i ETF que difícilment es repetiran mentre el capital gran prefereixi la intel·ligència artificial.",
+     "t": 371
+    },
+    {
+     "text": "Ja hi ha una proposta formal (BIP 363) per fer la xarxa de bitcoin resistent a ordinadors quàntics, però això no resol la manca de demanda ni la feblesa de la xarxa minera.",
+     "t": 476
+    },
+    {
+     "text": "Als gràfics, bitcoin cau mentre les borses reboten: preveu molta feblesa durant el 2026, sobretot als primers 6-9 mesos, amb un sostre de rebot cap a 55.000-58.000 i risc de nous mínims.",
+     "t": 683
+    }
+   ],
+   "dades": [
+    "364,9 milions $ recaptats per Strategy venent MSTR, 307 destinats a recomprar STRC",
+    "Bitcoin va rebre només 23,8 milions $ d'aquella recaptació",
+    "Bitcoin cau un 1,22% i arriba a mínims de 43.400 (-4% en poques hores)",
+    "Suport mensual clau als 48.100"
+   ],
+   "conclusio": "L'autor recomana oblidar els preus de 126.000 dòlars i acceptar un escenari llarg de debilitat: qui vulgui acumular tindrà temps durant el 2026 i no ha de precipitar-se.",
+   "temes": [
+    "bitcoin",
+    "microstrategy",
+    "strc",
+    "anàlisi tècnica",
+    "criptomonedes"
+   ],
+   "lot": "2026-12-17"
+  },
+  {
+   "id": "KBWuHr-RqeQ",
+   "titol": "Wall Street Journal: \"Europa está al borde de la guerra\". ¿Por qué ahora y a quién le interesa?",
+   "data": "2026-12-15T19:00:26+00:00",
+   "canal": "vidal",
+   "durada": 1123,
+   "idioma": "es",
+   "resum": "Davant l'onada de titulars que parlen d'una Tercera Guerra Mundial a Europa, l'autor defensa que el que hi ha és una agressió russa sense declarar (sabotatges, ciberatacs, incidents al cel ucraïnès) que no arriba a activar l'article 5 de l'OTAN, però que ja costa diners i divideix Europa. Avisa que el pànic mediàtic beneficia el Kremlin i amaga el cost real del rearmament.",
+   "punts": [
+    {
+     "text": "El 20 de novembre tres míssils de creuer russos van caure al sud-est de Polònia a prop de maniobres de soldats polonesos, britànics i francesos; Polònia ni tan sols va activar l'article de consultes de l'OTAN.",
+     "t": 62
+    },
+    {
+     "text": "L'article original del Wall Street Journal del 12 de desembre parla de guerra en l'ombra (sabotatges, ciberatacs, plans d'assassinat) però mai esmenta \"tercera guerra mundial\"; alguns mitjans ho han exagerat.",
+     "t": 183
+    },
+    {
+     "text": "Putin ha dit el 10 de desembre que caldria estar boig per atacar l'OTAN, i el 13 que Rússia respondria qualsevol acció militar europea amb totes les seves forces, incloses les estratègiques (nuclears).",
+     "t": 339
+    },
+    {
+     "text": "Rússia va signar el 1994 el memoràndum de Budapest respectant les fronteres d'Ucraïna a canvi que aquesta entregués el seu arsenal nuclear, i tot i així es va annexionar Crimea el 2014 i va envair Ucraïna el 2022.",
+     "t": 401
+    },
+    {
+     "text": "L'Institut Internacional d'Estudis Estratègics de Londres documenta que els sabotatges atribuïts a Rússia a Europa van pujar un 16% fins al setembre, amb incendis duplicats i explosius gairebé triplicats en fàbriques d'armament a Alemanya, Polònia, Estònia, Eslovàquia i Bulgària.",
+     "t": 598
+    },
+    {
+     "text": "La intel·ligència britànica conclou que Rússia no vol una guerra amb Occident però que el 2027 probablement intensificarà els sabotatges per dividir els aliats.",
+     "t": 711
+    },
+    {
+     "text": "El cost ja és real: les primes d'assegurança per vaixells al Mar Negre han pujat fins al 20% del valor del vaixell, les alertes de drons van costar 160 milions d'euros a l'aviació alemanya, i l'OTAN vol portar la despesa de defensa fins al 5% del PIB el 2035, cosa que l'FMI avisa que obligarà a retallar sanitat i educació si no es finança amb deute.",
+     "t": 895
+    }
+   ],
+   "dades": [
+    "Sabotatges russos a Europa: +16% fins al setembre",
+    "Primes d'assegurança al Mar Negre: fins al 20% del valor del vaixell",
+    "Despesa de defensa de la UE: 381.000 milions d'euros l'any passat",
+    "Objectiu OTAN: 5% del PIB en defensa el 2035"
+   ],
+   "conclusio": "L'autor demana no deixar-se portar pel pànic dels titulars de guerra mundial i exigir una resposta europea comuna i transparent sobre com es finançarà el rearmament, perquè la por beneficia tant el Kremlin com els governs que no volen explicar els seus pressupostos.",
+   "temes": [
+    "geopolítica",
+    "rússia",
+    "otan",
+    "ucraïna",
+    "defensa",
+    "unió europea"
+   ],
+   "lot": "2026-12-17"
+  },
+  {
+   "id": "_JY_5gsg7aA",
+   "titol": "La IA conducirá por ti: Europa da luz verde",
+   "data": "2026-12-15T18:21:41+00:00",
+   "canal": "rallo",
+   "durada": 1029,
+   "idioma": "es",
+   "resum": "La Unió Europea ha aprovat per als 27 països el sistema de conducció assistida de nivell 2 de Tesla, que permet conduir sense mans al volant també per ciutat. L'autor celebra l'avenç però el fa servir per criticar com la regulació prèvia europea (homologació abans de vendre) ha endarrerit anys aquesta tecnologia respecte als EUA i la Xina, perjudicant consumidors i la pròpia indústria europea de l'automòbil.",
+   "punts": [
+    {
+     "text": "El Comitè Tècnic de Vehicles de Motor de la UE ha votat convertir l'homologació provisional holandesa del sistema de conducció assistida de Tesla en una homologació vàlida per als 27 països; només falta que la Comissió Europea ho publiqui.",
+     "t": 31
+    },
+    {
+     "text": "És un sistema autònom de nivell 2: el conductor ha de supervisar sempre i és responsable de tot el que faci el cotxe, però el sistema condueix de punt a punt també per ciutat, gira a les cruïlles, para a semàfors i canvia de carril sense mans al volant.",
+     "t": 154
+    },
+    {
+     "text": "La versió europea serà més limitada que l'americana: la velocitat configurable només podrà superar el límit un 10% (abans un 50% a Holanda) i només funcionarà en Tesla amb l'ordinador HW4 (venuts des de finals del 2023).",
+     "t": 246
+    },
+    {
+     "text": "Als EUA aquest sistema de Tesla existeix des de novembre del 2022 i ha arribat abans a la Xina, Austràlia, Nova Zelanda i Corea del Sud; Europa és, com sempre, l'última.",
+     "t": 430
+    },
+    {
+     "text": "L'autor denuncia que el 2019 Tesla va haver d'empitjorar amb una actualització l'autopilot dels seus cotxes europeus per adaptar-se a una norma de l'ONU pensada per a tecnologia anterior, deixant els conductors europeus amb una versió pitjor del mateix cotxe.",
+     "t": 523
+    },
+    {
+     "text": "Segons dades de la mateixa Tesla, entre abril i agost, en 102 milions de quilòmetres per carreteres europees, els cotxes amb el sistema activat van tenir quatre vegades menys accidents que els conduïts manualment.",
+     "t": 707
+    },
+    {
+     "text": "El retard europeu també perjudica la indústria: Mercedes ha hagut de llançar primer el seu sistema equivalent a la Xina i als EUA, i no el comercialitzarà a Alemanya fins al 2027; BMW ha anunciat el mateix per al 2027.",
+     "t": 892
+    }
+   ],
+   "dades": [
+    "Tesla ha recorregut més de 27.000 milions de km amb aquest sistema, gairebé 11.000 milions en ciutat",
+    "4 vegades menys accidents amb el sistema actiu (dades de Tesla, 102 milions de km)",
+    "El 2025 un 15% dels cotxes venuts a la Xina ja portaven conducció assistida urbana, gairebé 20% a la primera meitat del 2026",
+    "Límit de velocitat configurable a Europa: +10% (abans +50% a Holanda)"
+   ],
+   "conclusio": "L'autor conclou que la regulació europea d'homologació prèvia, en lloc de la nord-americana de certificació pròpia i sanció posterior, té un biaix clar contra la innovació: endarrereix tecnologies que podrien evitar accidents sense que ningú en demani responsabilitats al regulador, i demana que no torni a passar amb la resta d'indústries.",
+   "temes": [
+    "intel·ligència artificial",
+    "tesla",
+    "regulació",
+    "unió europea",
+    "automoció"
+   ],
+   "lot": "2026-12-17"
+  },
+  {
    "id": "qHlXh1d4xJI",
    "titol": "Bitcoin. Retrocede y sigue bajo presión. MSTR se sigue quitando deuda.",
    "data": "2026-12-15T09:55:30+00:00",
@@ -15086,7 +15414,7 @@
    ]
   }
  },
- "actualitzat": "2026-12-15T12:02:36.351Z",
+ "actualitzat": "2026-12-17T13:27:39.783Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
