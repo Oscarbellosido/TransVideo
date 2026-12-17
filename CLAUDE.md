@@ -41,7 +41,7 @@ No fa servir API de pagament: els resums els escriu Claude en una tasca programa
    Cada punt comença amb una etiqueta curta acabada en punt o dos punts (la pàgina la posa en negreta).
    Creua els canals: on coincideixen i on discrepen. Si avui no hi ha cap vídeo nou, no l'escriguis.
 4. **Resum setmanal**: `baixa.mjs` acaba amb una línia "📅 Avui: AAAA-MM-DD (dia). Resum setmanal: TOCA / no toca".
-   Fes-li cas: NO calculis la data ni el dia de la setmana amb cap ordre (date, node -e… no tenen permís i la tasca s'encalla).
+   Fes-li cas: NO calculis la data ni el dia de la setmana amb cap ordre (date, node -e…): fes servir aquesta línia.
    Si TOCA, escriu `pendents/setmana.json` a partir dels resums (no de les transcripcions) dels vídeos publicats
    els últims 7 dies, inclosos els d'avui:
    ```json
@@ -58,10 +58,19 @@ No fa servir API de pagament: els resums els escriu Claude en una tasca programa
    (la pàgina avisa si fa més de 36 h que no canvia) i fa ell mateix git add/commit/push de `dades/`. No facis cap commit a mà.
 
 ## Permisos (la tasca s'executa sense ningú davant)
-`.claude/settings.local.json` (no es puja al repo) autoritza NOMÉS: `node scripts/baixa.mjs`, `node scripts/publica.mjs --push`,
-i Read/Write/Edit a `pendents/` i Read a `dades/`. El commit i el push els fa publica.mjs (un commit a mà
-amb missatge de diverses línies no encaixa amb cap permís i la tasca s'encalla). Qualsevol altra ordre (node -e, Get-Content,
-cat…) es queda esperant un permís que ningú no dona. Si afegeixes un pas nou al procediment, afegeix-ne el permís.
+Des del 17/12/2026 la tasca programada funciona en mode **Automàtic** (a l'app de Claude, «Siempre permitido: Automático»):
+Claude aprova sol les ordres segures. Abans tenia una llista fixa de permisos a `.claude/settings.local.json` (no es puja al
+repo) i el 16 i el 17/12 es va quedar «Bloqueada · Bash» esperant que algú aprovés una ordre fora de la llista.
+Tot i així, fes servir NOMÉS les ordres del procediment: `node scripts/baixa.mjs`, `node scripts/publica.mjs --push`, i les
+eines Read/Write/Edit per a `pendents/` i Read per a `dades/`. Res de node -e, Get-Content, cat… El commit i el push els fa
+publica.mjs: no en facis cap a mà.
+
+## Si la web no s'actualitza
+`git status` a la carpeta TransVideo (al PC) diu on s'ha aturat:
+- «ahead of 'origin/main' by N commits» → ha fallat el push: la sessió de GitHub del PC ha caducat (ha passat el 8/11 i el
+  29/11). `git push` i iniciar sessió al navegador; els commits pendents es pugen tots alhora.
+- «up to date» però amb fitxers a `pendents/` → la tasca s'ha aturat a mitges (mira l'historial de la tasca programada:
+  «Bloqueada» = esperava un permís). `node scripts/publica.mjs --push` publica els `.resum.json` que ja hi hagi.
 
 ## Qui depèn de les dades (no trencar)
 L'app **Economia** (`Programacio/Economia`, https://oscarbellosido.github.io/Economia/) llegeix cada dia
