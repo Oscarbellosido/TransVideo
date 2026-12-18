@@ -1,6 +1,172 @@
 {
  "videos": [
   {
+   "id": "Ev0BaB3PnxA",
+   "titol": "Bitcoin. Rebote queda muy corto para la fuerte subida del nasdaq ayer. Se necesita vela contundente.",
+   "data": "2026-12-18T07:37:00+00:00",
+   "canal": "btcdia",
+   "durada": 828,
+   "idioma": "es",
+   "resum": "El presentador constata que Bitcoin ha desaprofitat la fortíssima pujada d'ahir de les borses nord-americanes i segueix mostrant debilitat tècnica. Calen veles contundents que superin els 48.000-51.000 dòlars per confirmar un rebot seriós, mentre les altcoins pugen relativament més gràcies a la notícia sobre l'actualització quàntica d'Ethereum.",
+   "punts": [
+    {
+     "text": "Actualització quàntica: Circle demana als desenvolupadors d'Ethereum que donin suport a l'esquema de firma MLDSA-65, i tot i els dubtes sobre la seva seguretat a llarg termini, s'està reconsiderant per a la propera actualització de la xarxa.",
+     "t": 35
+    },
+    {
+     "text": "Ahir el Nasdaq va pujar un 4,14% i l'S&P 500 va tenir una vela alcista molt forta, però Bitcoin només va pujar poc més de l'1% i va tancar per sota de la línia de tendència clau.",
+     "t": 129
+    },
+    {
+     "text": "Cal una vela contundent que superi la zona dels 48.000-49.000 dòlars, envolupant les veles baixistes dels dies 14 i 15, per començar a sortir de la debilitat actual.",
+     "t": 223
+    },
+    {
+     "text": "Les veles setmanal i mensual segueixen sent negatives; ahir es podia haver recuperat la vela setmanal pujant fins als 47.600 dòlars i no es va aconseguir.",
+     "t": 346
+    },
+    {
+     "text": "En el gràfic horari hi ha un patró d'espatlla-cap-espatlla invertit que dona certa esperança si es superen els 46.500 dòlars i després els 48.000.",
+     "t": 439
+    },
+    {
+     "text": "Per a un rebot consistent calen dues coses: una vela envolupant a la zona dels dies 14-15 i, després, trencar amb claredat els 51.000 dòlars.",
+     "t": 529
+    },
+    {
+     "text": "Entre les altcoins, Cardano, BGB, Solana i XRP pugen relativament més que Bitcoin per la notícia de l'actualització quàntica, mentre que ZK cau perquè perdria l'avantatge d'haver-se avançat en aquesta protecció si la resta de xarxes es posa al dia.",
+     "t": 654
+    }
+   ],
+   "dades": [
+    "Nasdaq +4,14% ahir",
+    "Bitcoin només va pujar poc més de l'1%",
+    "zona clau de 48.000-49.000 dòlars per confirmar el rebot",
+    "cal trencar els 51.000 dòlars per a un rebot consistent"
+   ],
+   "conclusio": "El presentador conclou que Bitcoin mostra una debilitat clara davant el comportament de les borses i que, fins que no aparegui una vela contundent que superi els 48.000-51.000 dòlars, no es pot parlar d'un rebot seriós, més enllà del rebot tècnic per sobrevenda actual.",
+   "temes": [
+    "bitcoin",
+    "criptomonedes",
+    "ethereum",
+    "altcoins",
+    "anàlisi tècnica",
+    "nasdaq"
+   ],
+   "lot": "2026-12-18"
+  },
+  {
+   "id": "r6B3LgTe0FA",
+   "titol": "Argentina entra en recesión: ¿qué está pasando?",
+   "data": "2026-12-17T19:16:09+00:00",
+   "canal": "rallo",
+   "durada": 1560,
+   "idioma": "es",
+   "resum": "Juan Ramón Rallo analitza les dades oficials que confirmen la recessió tècnica argentina del segon i tercer trimestre de 2026 i conclou que no és excepcional per al país, però que sí és preocupant perquè la caiguda la causa la inversió, no el consum ni les exportacions. Darrere hi ha la incertesa pel possible retorn del peronisme a les eleccions de 2027 i uns tipus d'interès reals molt alts.",
+   "punts": [
+    {
+     "text": "Una recessió tècnica són dos trimestres consecutius de caiguda del PIB; en aquest cas és la novena que pateix Argentina en 17 anys, i si ja hagués acabat seria la menys profunda de totes excepte la de 2022.",
+     "t": 62
+    },
+    {
+     "text": "La caiguda acumulada en aquests dos trimestres ha estat del 2,5% del PIB, i els indicadors d'agost i setembre ja apunten a una recuperació.",
+     "t": 247
+    },
+    {
+     "text": "No la causa la caiguda del consum (que és un 5% més alt que abans de Milei) ni les exportacions (en màxims històrics), com diu la majoria de comentaristes.",
+     "t": 434
+    },
+    {
+     "text": "La inflació de novembre de 2026 ha estat la més baixa de l'era Milei, de l'1,5% mensual (12,8% el novembre de 2023), gràcies a la consolidació fiscal, no a una caiguda del consum.",
+     "t": 556
+    },
+    {
+     "text": "La veritable causa és la inversió, que porta sis trimestres caient i ha perdut gairebé un 17% des de començaments de 2025, sobretot en maquinària i vehicles.",
+     "t": 588
+    },
+    {
+     "text": "El risc polític explica bona part d'això: el risc país ha passat d'uns 400 punts bàsics el juliol a prop de 1.000 ara, i un bo argentí que venç el 2027 (amb Milei encara president) paga un 3,4% de rendibilitat mentre que un gairebé idèntic que venç el 2028 (amb govern nou) en paga un 20,8%.",
+     "t": 649
+    },
+    {
+     "text": "La sortida del cep cambiari ha fet que surtin estalvis i beneficis del país (uns 30.000 milions de dòlars comprats en divises i una reinversió de les multinacionals caiguda un 30%), perquè empreses i estalviadors aprofiten ara per treure diners davant la por que torni el cep si guanya el peronisme.",
+     "t": 1018
+    }
+   ],
+   "dades": [
+    "caiguda acumulada del PIB del 2,5% en dos trimestres",
+    "risc país d'uns 400 a uns 1.000 punts bàsics des del juliol",
+    "bo argentí de 2027 al 3,4% i el de 2028 al 20,8% de rendibilitat",
+    "inversió caient un 17% des de començaments de 2025",
+    "inflació de novembre de l'1,5% mensual, enfront del 12,8% del novembre de 2023"
+   ],
+   "conclusio": "Rallo conclou que la recessió en si no és una notícia excepcional per a Argentina, però que la trajectòria de la inversió sí és preocupant, perquè reflecteix que ni els argentins ni els estrangers confien que el país sigui estable a llarg termini mentre existeixi el risc que torni el peronisme el 2027; el canvi real, diu, l'ha de fer la mentalitat de la societat argentina, no només la política de Milei.",
+   "temes": [
+    "argentina",
+    "milei",
+    "recessió",
+    "inversió",
+    "risc país",
+    "peronisme"
+   ],
+   "lot": "2026-12-18"
+  },
+  {
+   "id": "MfHvZXcnoo0",
+   "titol": "Hackeo masivo en 6 países a la vez: ¿qué nos van a vender con este miedo? | Análisis",
+   "data": "2026-12-17T19:00:16+00:00",
+   "canal": "vidal",
+   "durada": 1454,
+   "idioma": "es",
+   "resum": "Marc Vidal repassa una onada de ciberatacs a Espanya i a mig món la setmana del 14 de desembre i defensa que, encara que ningú els hagi orquestrat, aquesta por s'aprofitarà per vendre l'euro digital i per normalitzar més vigilància dels pagaments. Posa l'exemple de Redsys, que va trigar 14 dies a avisar, i del precedent del Canadà, on el 2022 es van congelar comptes de manifestants sense ordre judicial.",
+   "punts": [
+    {
+     "text": "Onada de ciberatacs la setmana del 14 de desembre: a Espanya, Redsys (mig milió de targetes), Indra/Noe, ENA, l'Agència Tributària de Balears i SEUR; a fora, 80 organismes dels EUA (NASA, Departament de Justícia, Cibercomandament), Maryland, AJ Bell al Regne Unit, Trend Micro al Japó, Woolworths a Austràlia i el Tresor francès.",
+     "t": 0
+    },
+    {
+     "text": "Vidal creu que no cal que ningú hagi organitzat els atacs per aprofitar-se'n: els models d'IA actuals fan molt més fàcil trobar fallades de seguretat que abans.",
+     "t": 217
+    },
+    {
+     "text": "Redsys va trigar 14 dies a fer públic l'atac (del 30 de novembre al 14 de desembre) i va avisar abans als clients d'Andorra que als espanyols; el Banc d'Espanya exigeix ara registrar els motius per informar o no un client.",
+     "t": 431
+    },
+    {
+     "text": "Santander, BBVA i CaixaBank tenen cada un el 24,9% de Redsys i alhora seuen al consell que l'hauria de fiscalitzar; l'Estat espanyol controla el 28% d'Indra a través de la SEPI.",
+     "t": 522
+    },
+    {
+     "text": "Precedent històric: la por sempre deixa un control permanent que no es retira, com les dades bancàries Swift cedides als EUA després de l'11-S, pensades com a temporals.",
+     "t": 643
+    },
+    {
+     "text": "Al Canadà, el 2022, durant les protestes de camioners, els bancs van congelar prop de 280 productes financers sense ordre judicial adaptant sistemes antifrau ja existents; un tribunal no ha confirmat fins al 2026 que el govern es va extralimitar declarant l'emergència.",
+     "t": 705
+    },
+    {
+     "text": "L'acord polític sobre l'euro digital es va tancar el 10 de desembre, quatre dies abans que Redsys fes públic l'atac; l'esborrany obliga els bancs a demanar una puntuació de risc de frau en cada pagament en línia, encara que puguin ignorar-la.",
+     "t": 1074
+    }
+   ],
+   "dades": [
+    "mig milió de targetes exposades per Redsys",
+    "14 dies de silenci de Redsys abans de fer públic l'atac",
+    "24,9% d'accions de Redsys en mans de cadascun de Santander, BBVA i CaixaBank",
+    "uns 280 productes financers congelats al Canadà el 2022"
+   ],
+   "conclusio": "Vidal no afirma que hi hagi un pla conscient darrere els atacs, però avisa que la por que generen es farà servir per vendre l'euro digital i per fer que la gent demani més vigilància dels seus propis pagaments; recomana mantenir efectiu i no concentrar els pagaments en un sol sistema.",
+   "temes": [
+    "ciberseguretat",
+    "euro digital",
+    "redsys",
+    "banca",
+    "privacitat",
+    "canadà"
+   ],
+   "lot": "2026-12-18"
+  },
+  {
    "id": "EcwCxz6yMIE",
    "titol": "Bitcoin. Siguen dudas sobre criptografía, pero el mercado se toma un respiro ayudado por la bolsa.",
    "data": "2026-12-17T10:07:09+00:00",
@@ -15412,9 +15578,17 @@
     "Bitcoin: el mercat continua a la baixa (~44.700 $, un 2,47% avui) i lluny tant del suport dels 48.000 $ com de la resistència dels 51.000 $.",
     "MicroStrategy: va comprar només 500 bitcoin però es va treure 307 milions $ de deute, un senyal que, segons el canal, mostra desconfiança en un rebot ràpid del preu."
    ]
+  },
+  "2026-12-18": {
+   "titular": "Vidal alerta de l'euro digital enmig d'una onada de ciberatacs, Rallo diu que la inversió frena Argentina i Bitcoin segueix sense reaccionar a la pujada de les borses",
+   "punts": [
+    "Ciberseguretat i euro digital: Marc Vidal repassa una onada d'atacs a Espanya (Redsys, Indra, Hisenda de Balears) i a l'estranger (EUA, Regne Unit, Austràlia, França) i avisa que la por generada s'aprofitarà per vendre l'euro digital i per normalitzar més vigilància dels pagaments, posant com a exemple el precedent del Canadà el 2022.",
+    "Argentina: Juan Ramón Rallo explica que la recessió tècnica del segon i tercer trimestre de 2026 no la causen el consum ni les exportacions (tots dos en màxims), sinó la caiguda sostinguda de la inversió, lligada a la por que torni el peronisme a les eleccions de 2027.",
+    "Bitcoin: el mercat cripto es manté feble; ahir Bitcoin només va pujar poc més de l'1% malgrat la fortíssima pujada del Nasdaq (+4,14%), i calen veles contundents per sobre dels 48.000-51.000 dòlars per confirmar un rebot seriós."
+   ]
   }
  },
- "actualitzat": "2026-12-17T13:27:39.783Z",
+ "actualitzat": "2026-12-18T11:47:31.566Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
