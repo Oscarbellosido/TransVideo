@@ -1,6 +1,177 @@
 {
  "videos": [
   {
+   "id": "jLdwOLNtTDE",
+   "titol": "Sanción a Kucoin. Si Bitcoin rompe 51.000 tendríamos rebote fuerte a corto. Dinero sigue en IA.",
+   "data": "2026-12-19T10:53:47+00:00",
+   "canal": "btcdia",
+   "durada": 1818,
+   "idioma": "es",
+   "resum": "El canal analitza la sanció de la UE a KuCoin dins del 22è paquet contra Rússia i la defensa que en fa l'exchange, i després passa a l'anàlisi tècnica de Bitcoin: creu que ha tocat mínims a curt termini i que, si trenca els 51.000 $, hi podria haver un rebot fort, però insisteix que els diners continuen entrant a la intel·ligència artificial i no a Bitcoin.",
+   "punts": [
+    {
+     "text": "KuCoin ha quedat inclosa al 22è paquet de sancions de la UE contra Rússia: es prohibeixen les transaccions a usuaris amb nacionalitat de la UE, que hauran de retirar els fons de l'exchange abans del 7 de gener. No afecta els usuaris no europeus.",
+     "t": 6
+    },
+    {
+     "text": "KuCoin discrepa de la sanció: assegura que els actius dels clients estan segurs (no és una congelació), que verifica tots els usuaris contra les llistes de sancions des de l'agost de 2023 i que havia anunciat la seva sortida de Rússia i Bielorússia el 29 d'octubre, dos mesos abans de la decisió del Consell.",
+     "t": 98
+    },
+    {
+     "text": "Binance ha restringit les transaccions amb KuCoin arran de la sanció, cosa que el presentador interpreta com un intent de Binance de seguir optant a la llicència MiCA.",
+     "t": 432
+    },
+    {
+     "text": "Bitcoin puja un 2,72-2,74% avui, després de tres dies en què l'S&P 500 ha pujat fort; si Bitcoin trenca la zona de 50.500-51.000 $, es podrien tancar posicions curtes i provocar un rebot ràpid fins a la zona de 55.000-58.000 $.",
+     "t": 555
+    },
+    {
+     "text": "La tesi central: Bitcoin s'està comportant com el «valor chicharro» d'aquest cicle de la intel·ligència artificial (com ho eren les altcoin en cicles anteriors de Bitcoin). Posa d'exemple Anthropic, que ha pujat un 12% només ahir i s'ha duplicat de preu en 16 sessions borsàries des del 25 de novembre.",
+     "t": 925
+    },
+    {
+     "text": "Creu que Bitcoin no pujarà per demanda real (com el 2025, quan compraven empreses) sinó per una futura pujada especulativa quan el diner surti saturat de la IA; recomana, si en un parell d'anys es tornen a tocar nivells de 90.000-100.000 $, vendre'n una gran part.",
+     "t": 1142
+    },
+    {
+     "text": "A mitjà termini preveu un comportament feble de Bitcoin durant el 2027: només per recuperar la resistència dels 66.000 $ caldria pujar un 40% des dels 48.000 $ aproximats de tancament d'any, i el màxim de 126.000 $ el veu difícil de superar durant molt de temps.",
+     "t": 1416
+    }
+   ],
+   "dades": [
+    "7 de gener: data límit per retirar fons de KuCoin per a usuaris de la UE",
+    "zona clau 50.500-51.000 $ per a un possible rebot de Bitcoin",
+    "Anthropic: x2 en 16 sessions borsàries des del 25 de novembre, +12% en una sola sessió",
+    "caldria pujar un 40% des de ~48.000 $ per recuperar la resistència dels 66.000 $"
+   ],
+   "conclusio": "Per al presentador, Bitcoin podria tenir un rebot tècnic a curt termini si trenca els 51.000 $, però el fons del problema —la manca de demanda real perquè els diners estan a la IA— continuarà pesant durant bona part de l'any vinent.",
+   "temes": [
+    "bitcoin",
+    "kucoin",
+    "sancions ue",
+    "mica",
+    "intel·ligència artificial",
+    "mercat cripto",
+    "anàlisi tècnica"
+   ],
+   "lot": "2026-12-19"
+  },
+  {
+   "id": "5Ja9rjrygGw",
+   "titol": "El fin del coche en propiedad: por qué vas a pagar hasta por no conducir | Análisis",
+   "data": "2026-12-18T19:00:06+00:00",
+   "canal": "vidal",
+   "durada": 1270,
+   "idioma": "es",
+   "resum": "La UE ha aprovat la conducció assistida de nivell 2 (no un cotxe autònom real), però Marc Vidal reflexiona sobre qui es quedarà amb l'hora diària que avui dediquem a conduir. La seva tesi: cada cop que una tecnologia ens estalvia temps, algú acaba cobrant-lo, i identifica quatre candidats a quedar-se amb aquesta hora: l'empresa, el fabricant, les immobiliàries i les empreses de dades.",
+   "punts": [
+    {
+     "text": "El 15 de desembre la UE va aprovar la conducció assistida de nivell 2 de Tesla als 27 països (sense cap vot en contra), però el conductor segueix sent legalment responsable de tot.",
+     "t": 184
+    },
+    {
+     "text": "El físic Cesare Marchetti va demostrar el 1994 que, siguin quines siguin l'època i la ciutat, la gent dedica de mitjana una hora al dia a desplaçar-se: la velocitat no ens dona temps, ens dona quilòmetres (ens allunyem més).",
+     "t": 398
+    },
+    {
+     "text": "Un experiment de la Universitat de Califòrnia amb xofer gratuït per a 43 famílies de Sacramento va fer pujar els quilòmetres recorreguts un 60%, part en cotxe buit: quan conduir no costa esforç, deixem de comptar quilòmetres.",
+     "t": 491
+    },
+    {
+     "text": "L'exemple d'Arturo Soria (Madrid, 1894): va fundar una companyia de tramvies i de compravenda de terrenys alhora, perquè el negoci real del transport és la terra que queda a prop. Avui els robotaxis fan proves precisament al carrer que porta el seu nom.",
+     "t": 523
+    },
+    {
+     "text": "Un estudi britànic de 2018 amb 5.000 viatgers dels trens de Londres va trobar que, en tenir Wi-Fi gratis, més de la meitat l'usava per contestar correus de feina: l'hora recuperada pot acabar sent hora de treball no pagada.",
+     "t": 667
+    },
+    {
+     "text": "El cas de Mischa Sichterman (Holanda): va pagar 6.400 € el 2019 pel paquet de conducció autònoma de Tesla i, set anys després, l'ordinador del seu cotxe ja no és compatible amb la versió aprovada; més de 10.000 propietaris europeus s'han unit a la seva reclamació.",
+     "t": 828
+    },
+    {
+     "text": "Elon Musk ha anunciat que Tesla deixarà de vendre el paquet FSD després del 14 de febrer: només estarà disponible per subscripció mensual (uns 99 € al mes a Europa, gairebé 1.200 € l'any).",
+     "t": 892
+    },
+    {
+     "text": "Des del juliol, tots els cotxes nous matriculats a la UE porten per llei una càmera que vigila l'atenció del conductor; extreballadors de Tesla van explicar a Reuters (2023) que entre 2019 i 2022 es compartien internament vídeos gravats per aquestes càmeres als clients.",
+     "t": 985
+    }
+   ],
+   "dades": [
+    "+60% de quilòmetres recorreguts amb xofer gratuït (estudi de Sacramento)",
+    "6.400 € pagats per un propietari pel paquet FSD avui obsolet",
+    "~99 €/mes (gairebé 1.200 €/any) pel nou model de subscripció FSD",
+    "27 jornades laborals a l'any dedicades a conduir una hora diària"
+   ],
+   "conclusio": "Vidal conclou que la tecnologia no regala temps, només el desplaça a unes altres mans: l'empresa, el fabricant o qui controla les dades poden acabar quedant-se amb l'hora que l'autoconducció ens estalvia. Ell diu que pensa aprofitar-la per llegir.",
+   "temes": [
+    "cotxe autònom",
+    "tesla",
+    "privacitat",
+    "mobilitat",
+    "immobiliari",
+    "treball",
+    "regulació europea"
+   ],
+   "lot": "2026-12-19"
+  },
+  {
+   "id": "KL509QOMjk0",
+   "titol": "¿Corrupción en Vox? Esto es lo que investiga la Fiscalía Europea",
+   "data": "2026-12-18T18:30:00+00:00",
+   "canal": "rallo",
+   "durada": 1112,
+   "idioma": "es",
+   "resum": "Rallo explica la investigació de la Fiscalia Europea a Vox: si els seus eurodiputats haurien desviat el sou dels assistents locals, pagat pel Parlament Europeu, perquè en realitat treballessin per al partit. Conclou que, si es demostra, seria un cas de malversació, i denuncia la doble hipocresia de dreta i esquerra en comparar-lo amb el cas Begoña Gómez.",
+   "punts": [
+    {
+     "text": "La policia (UDEF i dos enviats de la Fiscalia Europea) va passar més de 10 hores a la seu de Vox a Madrid; no va ser un registre sinó un requeriment d'informació: es van emportar contractes i correus dels assessors investigats.",
+     "t": 0
+    },
+    {
+     "text": "El 16 de desembre, la presidenta de l'Eurocambra, Roberta Metsola, va anunciar que la Fiscalia Europea demanava retirar la immunitat a Jorge Buxadé (cap de la delegació de Vox a Brussel·les), a tres eurodiputats d'Alternativa per Alemanya i a Angelika Niebler, de la CSU.",
+     "t": 61
+    },
+    {
+     "text": "Cada eurodiputat rep 32.070 € mensuals per pagar el seu equip d'assistents; Vox, amb 6 eurodiputats, en rep uns 200.000 € al mes. L'empresa que gestiona els contractes dels assistents locals de Vox és Mayorer Consulting.",
+     "t": 153
+    },
+    {
+     "text": "La sospita: alguns assistents contractats per treballar per als eurodiputats a Brussel·les feien en realitat feina orgànica del partit a la seu de la calle Bambú, mentre cobraven del Parlament Europeu; això constituiria frau, malversació i falsedat documental.",
+     "t": 336
+    },
+    {
+     "text": "Vox es defensa dient que els contractes estan validats pel Parlament i la Seguretat Social, que els assistents treballaven per a Vox Europa, que ningú s'ha quedat diners i que tot plegat és una persecució del govern de Sánchez i de poders europeus.",
+     "t": 428
+    },
+    {
+     "text": "Rallo argumenta que cap d'aquests tres contraarguments prova res: validar un contracte només en demostra la forma, no a què es dedicava realment la jornada laboral d'aquestes persones, que és precisament el que investiga la fiscalia.",
+     "t": 676
+    },
+    {
+     "text": "Compara el cas amb el de Begoña Gómez, que serà jutjada entre altres motius per malversació per usar la seva assessora de la Moncloa en interès privat; denuncia la doble hipocresia: la dreta que considerava greu el cas Begoña ara minimitza el de Vox, i l'esquerra que ridiculitzava el cas Begoña ara el tracta com l'escàndol del segle.",
+     "t": 753
+    }
+   ],
+   "dades": [
+    "32.070 € mensuals per eurodiputat per a assistents",
+    "~200.000 € mensuals que rep Vox (6 eurodiputats)",
+    "més de 10 hores de requeriment policial a la seu de Vox",
+    "3 eurodiputats d'AfD + 1 de la CSU també investigats"
+   ],
+   "conclusio": "Rallo defensa que s'ha d'investigar tot i que caigui qui hagi de caure, sense renunciar a la coherència: qui considerava greu el cas Begoña Gómez hauria de considerar igual de greu el de Vox, i a l'inrevés.",
+   "temes": [
+    "vox",
+    "fiscalia europea",
+    "corrupció",
+    "eurodiputats",
+    "malversació",
+    "política espanyola"
+   ],
+   "lot": "2026-12-19"
+  },
+  {
    "id": "Ev0BaB3PnxA",
    "titol": "Bitcoin. Rebote queda muy corto para la fuerte subida del nasdaq ayer. Se necesita vela contundente.",
    "data": "2026-12-18T07:37:00+00:00",
@@ -15586,9 +15757,18 @@
     "Argentina: Juan Ramón Rallo explica que la recessió tècnica del segon i tercer trimestre de 2026 no la causen el consum ni les exportacions (tots dos en màxims), sinó la caiguda sostinguda de la inversió, lligada a la por que torni el peronisme a les eleccions de 2027.",
     "Bitcoin: el mercat cripto es manté feble; ahir Bitcoin només va pujar poc més de l'1% malgrat la fortíssima pujada del Nasdaq (+4,14%), i calen veles contundents per sobre dels 48.000-51.000 dòlars per confirmar un rebot seriós."
    ]
+  },
+  "2026-12-19": {
+   "titular": "La Fiscalia Europea investiga Vox per fons europeus, la UE sanciona KuCoin i Marc Vidal reflexiona sobre qui es quedarà l'hora que ens estalviï el cotxe autònom.",
+   "punts": [
+    "Vox sota lupa: la Fiscalia Europea demana retirar la immunitat a Jorge Buxadé per suposat desviament de fons d'assistents del Parlament Europeu cap a tasques del partit; Rallo hi veu paral·lelismes (i hipocresia creuada) amb el cas Begoña Gómez.",
+    "Regulació europea i cripto: la UE inclou KuCoin al 22è paquet de sancions contra Rússia i obliga els usuaris europeus a retirar fons abans del 7 de gener; Bitcoin al día ho veu com una repetició del cas Binance-MiCA.",
+    "Mobilitat autònoma: Marc Vidal adverteix que l'hora diària que ens estalviarà el cotxe autònom no serà gratuïta, sinó que la disputaran l'empresa, el fabricant i les immobiliàries.",
+    "Mercats: Bitcoin al día espera un possible rebot tècnic si Bitcoin trenca els 51.000 $, però insisteix que els diners del mercat continuen a la intel·ligència artificial (Anthropic s'ha duplicat en 16 sessions)."
+   ]
   }
  },
- "actualitzat": "2026-12-18T11:47:31.566Z",
+ "actualitzat": "2026-12-19T11:47:24.910Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
