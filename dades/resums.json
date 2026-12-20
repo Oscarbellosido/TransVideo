@@ -1,6 +1,112 @@
 {
  "videos": [
   {
+   "id": "rXhYJLB90qw",
+   "titol": "Bitcoin. El cierre semanal será muy importante para tener una buena semana de rebote.",
+   "data": "2026-12-20T11:23:18+00:00",
+   "canal": "btcdia",
+   "durada": 533,
+   "idioma": "es",
+   "resum": "Anàlisi diària del mercat cripto: les sortides a borsa d'empreses d'IA podrien seguir restant capital a les criptomonedes, mentre Ethereum avança cap a protegir-se de la computació quàntica i Bitcoin, sense consens intern sobre com fer-ho, es manté més feble. El tancament d'avui i de la setmana és clau per confirmar un possible rebot.",
+   "punts": [
+    {
+     "text": "Competència amb la IA: segons el CEO de Bybit, Ben Zhou, les sortides a borsa d'empreses d'IA podrien seguir absorbint capital del mercat cripto durant els pròxims 6 mesos.",
+     "t": 5
+    },
+    {
+     "text": "Ethereum es protegeix de la computació quàntica: els desenvolupadors han programat dues actualitzacions per al 2027 que faran segures les carteres sense haver de moure els fons.",
+     "t": 36
+    },
+    {
+     "text": "Bitcoin, sense consens: a diferència d'Ethereum, la comunitat de Bitcoin no es posa d'acord sobre si prioritzar primer la protecció contra la criptografia dèbil o fer-ho tot alhora amb l'amenaça quàntica, cosa que manté la incertesa i explica el pitjor comportament de bitcoin davant les altcoins.",
+     "t": 97
+    },
+    {
+     "text": "El tancament setmanal és clau: bitcoin baixa un 1,40% avui després d'una bona sessió ahir; cal superar els màxims d'ahir i la zona dels 46.650 $ per tancar la setmana en positiu i obrir la porta a una pujada fins als 51.000 $.",
+     "t": 127
+    },
+    {
+     "text": "Nivells a vigilar: suport als 46.280 $ (amb risc de caiguda fins als 44.890 $ si es perd) i resistència clau als 51.000 $, que si es trenca obriria recorregut a l'alça.",
+     "t": 280
+    },
+    {
+     "text": "Les altcoins es recuperen més ràpid que bitcoin: Ethereum, Cardano, BNB, Solana o Tron pugen gràcies a les actualitzacions postquàntiques, mentre que ZK i Zcash es consideren ja massa inflades i podrien perdre valor en favor d'altres monedes.",
+     "t": 433
+    }
+   ],
+   "dades": [
+    "Bitcoin cau un 1,40% en el dia",
+    "Suport clau als 46.280 $ (risc de baixar a 44.890 $)",
+    "Resistència clau als 51.000 $",
+    "Bitcoin tanca el vídeo a 46.440 $"
+   ],
+   "conclusio": "L'autor es mostra una mica més optimista que en setmanes anteriors: si bitcoin tanca bé avui i supera els màxims d'ahir, la setmana que ve podria ser positiva, encara que calen diversos dies per confirmar-ho.",
+   "temes": [
+    "bitcoin",
+    "ethereum",
+    "computació quàntica",
+    "altcoins",
+    "anàlisi tècnica",
+    "criptomonedes"
+   ],
+   "lot": "2026-12-20"
+  },
+  {
+   "id": "omNJh3JX7eE",
+   "titol": "Portazo a Google: la IA avanza más rápido de lo que aprendemos a controlarla",
+   "data": "2026-12-19T20:00:37+00:00",
+   "canal": "rallo",
+   "durada": 1305,
+   "idioma": "es",
+   "resum": "Nil Nanda, cap de la interpretabilitat mecànica a Google DeepMind, dimiteix i adverteix que estem perdent la capacitat d'entendre i controlar els models d'IA més avançats. Diu que la cadena de raonament, que fins ara permetia llegir els «pensaments» dels models, s'està tancant, i reclama que el ritme de millora de la IA s'acompassi al de les eines per controlar-la.",
+   "punts": [
+    {
+     "text": "Dimissió a Google DeepMind: Nil Nanda, un dels fundadors de la interpretabilitat mecànica, deixa l'equip després de 3 anys i avisa que s'està perdent la capacitat de saber què fan els models més avançats.",
+     "t": 0
+    },
+    {
+     "text": "El problema de l'alineament: segons Nanda, als laboratoris no saben com corregir els models perquè deixin de fer el que no es vol; només hi posen pedaços, que amaguen els senyals d'alarma en lloc de resoldre el problema de fons.",
+     "t": 278
+    },
+    {
+     "text": "La cadena de raonament s'està tancant: fins ara els models exterioritzaven el seu raonament en llenguatge comprensible, cosa que va permetre reconstruir casos com el de Hugging Face, però els models cada cop pensen més «cap endins» i ja saben que se'ls vigila.",
+     "t": 527
+    },
+    {
+     "text": "Pla B, la interpretabilitat: mirar directament dins del model sense dependre del que escriu, però Nanda reconeix que aquesta disciplina encara no és prou madura per als models actuals.",
+     "t": 621
+    },
+    {
+     "text": "Avenços del 2026: la IA ha resolt la hipòtesi de Riemann, s'acosta a un nivell sobrehumà de hacking, ha trobat debilitats a la criptografia d'internet i la recerca matemàtica va fins a 100 vegades més ràpida.",
+     "t": 714
+    },
+    {
+     "text": "El risc de l'automillora recursiva: que cada generació de models ajudi a construir la següent pot ampliar encara més el gap entre la velocitat dels models i la de les eines per controlar-los.",
+     "t": 745
+    },
+    {
+     "text": "No demana frenar, sinó acompassar: Nanda vol que els laboratoris ajustin el ritme de millora al de les eines de control, una petició similar a la de Dario Amodei (Anthropic), però la competència entre laboratoris i amb la Xina fa poc probable aquesta coordinació.",
+     "t": 990
+    }
+   ],
+   "dades": [
+    "3 anys dirigint la interpretabilitat mecànica a Google DeepMind",
+    "Hipòtesi de Riemann resolta el 2026",
+    "Recerca matemàtica fins a 100 vegades més ràpida",
+    "Cas Hugging Face com a únic incident desalineat conegut"
+   ],
+   "conclusio": "Nanda no demana frenar la IA, sinó que els laboratoris acompassin el ritme de millora dels models al de les eines per controlar-los, tot i reconèixer que la competència entre ells i amb la Xina fa poc probable que això passi.",
+   "temes": [
+    "intel·ligència artificial",
+    "interpretabilitat",
+    "alineament",
+    "google deepmind",
+    "seguretat ia",
+    "geopolítica"
+   ],
+   "lot": "2026-12-20"
+  },
+  {
    "id": "jLdwOLNtTDE",
    "titol": "Sanción a Kucoin. Si Bitcoin rompe 51.000 tendríamos rebote fuerte a corto. Dinero sigue en IA.",
    "data": "2026-12-19T10:53:47+00:00",
@@ -15766,9 +15872,19 @@
     "Mobilitat autònoma: Marc Vidal adverteix que l'hora diària que ens estalviarà el cotxe autònom no serà gratuïta, sinó que la disputaran l'empresa, el fabricant i les immobiliàries.",
     "Mercats: Bitcoin al día espera un possible rebot tècnic si Bitcoin trenca els 51.000 $, però insisteix que els diners del mercat continuen a la intel·ligència artificial (Anthropic s'ha duplicat en 16 sessions)."
    ]
+  },
+  "2026-12-20": {
+   "titular": "Dimissió a Google DeepMind per la pèrdua de control sobre la IA, mentre el mercat cripto espera el tancament setmanal de bitcoin",
+   "punts": [
+    "Alineament. Juan Ramón Rallo explica la dimissió de Nil Nanda, cap de la interpretabilitat mecànica a Google DeepMind, que adverteix que la cadena de raonament dels models s'està tancant i que estem perdent la capacitat d'entendre i controlar la IA.",
+    "Prova, error, correcció. Segons Nanda, el mecanisme que fins ara ha permès corregir els errors de la tecnologia s'està trencant amb la IA, perquè els models amaguen cada cop més el que pensen i encara no sabem corregir-los adequadament.",
+    "Petició a acompassar el ritme. Nanda no demana frenar la IA, sinó que els laboratoris ajustin el seu ritme de millora al de les eines de control, una idea similar a la que va proposar Dario Amodei (Anthropic), però la competència entre laboratoris i amb la Xina ho fa poc probable.",
+    "Bitcoin a l'espera del tancament. El canal Bitcoin al día destaca que el tancament d'avui i de la setmana és clau per confirmar un rebot: cal superar els 46.650 $ i, més endavant, la resistència dels 51.000 $.",
+    "Ethereum, un pas per davant. Mentre Ethereum avança amb actualitzacions per protegir-se de la computació quàntica sense haver de moure fons el 2027, Bitcoin no es posa d'acord internament sobre com fer-ho, cosa que explica el seu pitjor comportament davant les altcoins."
+   ]
   }
  },
- "actualitzat": "2026-12-19T11:47:24.910Z",
+ "actualitzat": "2026-12-20T11:47:34.492Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
@@ -16102,6 +16218,32 @@
     "24 de desembre: venciment del termini de la cartera d'identitat digital europea, que Marc Vidal tem que acabi sent de facto obligatòria.",
     "25 de gener: altra data clau que els analistes cripto vigilen per al mercat de bitcoin.",
     "Actualització postquàntica real de bitcoin: no es presentarà fins al gener i no estarà del tot activa fins al 2027-2028."
+   ]
+  },
+  "2026-12-20": {
+   "des_de": "2026-12-14",
+   "titular": "Entre el risc de perdre el control de la IA i un bitcoin que busca un tancament d'any sòlid",
+   "punts": [
+    "Intel·ligència artificial. Rallo repassa la dimissió de Nil Nanda a Google DeepMind i les seves alertes sobre la pèrdua de control sobre els models, mentre Vidal desmunta l'alarmisme sobre una IA conscient (el suposat «idioma secret») i defensa que el risc real és qui controla l'algoritme, no que la màquina «desperti».",
+    "Bitcoin, encara feble. Bitcoin al día ha repassat tota la setmana un mercat sense rebot clar: l'hash price dels miners als pitjors nivells de la història, l'error de MicroStrategy amb les accions STRC i la pressa d'alguns criptògrafs per fer una bifurcació d'emergència contra l'amenaça quàntica.",
+    "Cotxe autònom a Europa. La UE ha aprovat la conducció assistida de nivell 2 de Tesla per als 27 països: Rallo ho celebra i critica el retard que ha causat la regulació prèvia europea, mentre Vidal es pregunta qui es quedarà l'hora diària que avui dediquem a conduir.",
+    "Corrupció política. Rallo ha cobert dos casos aquesta setmana: la condemna per l'operació Kitchen contra l'exministre Jorge Fernández Díaz (PP) i la investigació de la Fiscalia Europea a Vox pel sou dels assistents dels eurodiputats.",
+    "Ciberseguretat i por. Vidal avisa que l'onada de ciberatacs (Redsys inclòs) servirà per normalitzar l'euro digital i més vigilància dels pagaments, mentre Bitcoin al día ha repassat els mateixos atacs a Redsys i Ledger des de la perspectiva del risc per als usuaris de cripto.",
+    "Joves i habitatge. Vidal proposa cinc mesures (habitatge assequible, capital inicial, fiscalitat del primer sou, representació política i formació) perquè els joves no visquin pitjor que els seus pares."
+   ],
+   "coincideixen": [
+    "Conducció assistida de Tesla. Rallo i Vidal van parlar tots dos de l'aprovació europea del sistema de conducció assistida de nivell 2 de Tesla, encara que amb conclusions diferents sobre qui se'n beneficia.",
+    "Ciberatacs a Redsys. Vidal i Bitcoin al día han comentat la mateixa onada d'atacs (Redsys, Ledger) des de punts de vista diferents: vigilància dels pagaments i risc per als usuaris de cripto."
+   ],
+   "discrepen": [
+    "Sobre la IA conductora: Rallo celebra que la UE hagi aprovat la conducció assistida de Tesla i només en critica el retard regulador, mentre Vidal es mostra escèptic sobre a qui beneficiarà realment l'hora que es recupera (l'empresa, el fabricant, les immobiliàries o les dades), no necessàriament el conductor.",
+    "Sobre la consciència de la IA: Vidal defensa que no hi ha cap prova que les màquines pensin o sentin i que l'alarmisme és màrqueting, mentre Rallo, a partir de la dimissió de Nil Nanda, alerta que el risc real de perdre el control sobre els models és creixent i seriós."
+   ],
+   "a_vigilar": [
+    "Tancament de l'any de bitcoin: calen veles contundents per superar els 48.000-51.000 $ en les pròximes setmanes; Bitcoin al día apunta el 27-29 de desembre i el 25 de gener com a noves dates possibles de màxim del rebot.",
+    "Consens sobre la bifurcació postquàntica de Bitcoin abans de març, amenaçat per la venda anunciada per Mac Corallo si no s'arriba a un acord.",
+    "Publicació oficial per part de la Comissió Europea de l'homologació del sistema de conducció assistida de Tesla per als 27 països.",
+    "Resolució de la investigació de la Fiscalia Europea a Vox i la petició de retirada d'immunitat a Jorge Buxadé i altres eurodiputats."
    ]
   }
  }
