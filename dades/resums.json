@@ -1,6 +1,224 @@
 {
  "videos": [
   {
+   "id": "VOVC6hMwFxU",
+   "titol": "Bitget consigue la licencia MICA. Bitcoin sigue mostrando una debilidad extrema frente a la bolsa.",
+   "data": "2026-12-21T10:24:40+00:00",
+   "canal": "btcdia",
+   "durada": 800,
+   "idioma": "es",
+   "resum": "El presentador explica que Bitget EU ha aconseguit la llicència MiCA a Àustria i repassa els comentaris de Michael Saylor sobre la migració post-quàntica de bitcoin. Després analitza el mercat: bitcoin baixa amb força mentre les borses pugen, un comportament que qualifica de debilitat extrema.",
+   "punts": [
+    {
+     "text": "Bitget EU ha rebut l'autorització MiCA de l'autoritat financera austríaca (FMA); el servei encara no és operatiu i el canal publicarà l'enllaç quan ho estigui.",
+     "t": 5
+    },
+    {
+     "text": "Michael Saylor defensa que els posseïdors de bitcoin no haurien de ser obligats a migrar a adreces resistents a la computació quàntica, sinó que la transició sigui voluntària i progressiva.",
+     "t": 129
+    },
+    {
+     "text": "Argument sobre la seguretat de bitcoin: si algú el trenqués per robar-lo, el seu valor cauria automàticament a zero, cosa que elimina l'incentiu econòmic per atacar-lo.",
+     "t": 255
+    },
+    {
+     "text": "Bitcoin baixa un 2,45% mentre les borses pugen (S&P 500 +0,42%, Nasdaq +0,72%); amb el rebot borsari hauria d'estar prop dels 55.000 dòlars i està als 45.300.",
+     "t": 348
+    },
+    {
+     "text": "Per atacar la primera resistència important (uns 51.000 dòlars) bitcoin hauria de pujar un 11%, mentre l'S&P 500 ja ha trencat la seva pròpia resistència fa dies.",
+     "t": 501
+    },
+    {
+     "text": "Entre les altcoins, BGB puja un 2,12% aprofitant la notícia de la llicència MiCA i Ethereum, tot i baixar en dòlars, continua pujant contra bitcoin per la seva millor adaptació a un entorn post-quàntic.",
+     "t": 653
+    }
+   ],
+   "dades": [
+    "Bitcoin: -2,45% al voltant dels 45.300 dòlars",
+    "S&P 500 +0,42%, Nasdaq +0,72%, Dow Jones +0,13%",
+    "Caldria pujar un 11% per atacar la resistència dels 51.000"
+   ],
+   "conclusio": "Bitcoin mostra una debilitat extrema davant el rebot de la borsa; si les borses corregeixen abans que bitcoin reaccioni, la situació es podria complicar encara més.",
+   "temes": [
+    "bitcoin",
+    "mica",
+    "bitget",
+    "post-quàntic",
+    "mercat cripto",
+    "altcoins"
+   ],
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "IdtPC967Lro",
+   "titol": "La primera guerra entre PP y Vox: ¿qué significa ser español?",
+   "data": "2026-12-20T20:00:18+00:00",
+   "canal": "rallo",
+   "durada": 2395,
+   "idioma": "es",
+   "resum": "Juan Ramón Rallo analitza el debat obert entre Cayetana Álvarez de Toledo i el sector comunitarista de Vox sobre què significa ser espanyol, i defensa l'individualisme filosòfic enfront del comunitarisme identitari, encara que sense compartir el marc il·lustrat-socialdemòcrata de Cayetana.",
+   "punts": [
+    {
+     "text": "El debat ha esclatat perquè Cayetana Álvarez de Toledo defineix Espanya com una nació cívica de ciutadans lliures i iguals davant la llei, no com una ètnia, i el sector comunitarista de Vox l'acusa de buidar la identitat històrica espanyola.",
+     "t": 0
+    },
+    {
+     "text": "Per a Cayetana, qualsevol persona, inclòs un musulmà, pot arribar a ser espanyola si accepta les regles de convivència (separació Església-Estat, igualtat davant la llei), no cal assimilar-se a una cultura concreta.",
+     "t": 152
+    },
+    {
+     "text": "Els comunitaristes li dirigeixen cinc crítiques: la comunitat és prèvia a l'individu, el ciutadà abstracte no existeix, els valors liberals són fruit de tradicions culturals concretes, la democràcia liberal erosiona els seus propis pilars culturals, i la posició de Cayetana seria antiespanyola.",
+     "t": 402
+    },
+    {
+     "text": "Rallo es defineix liberal libertari, no socialdemòcrata com Cayetana ni fervent de la Il·lustració francesa, però coincideix amb el seu individualisme filosòfic: l'individu és el subjecte de dret, no la comunitat.",
+     "t": 652
+    },
+    {
+     "text": "Resposta a la primera crítica: que la comunitat sigui antropològicament prèvia a l'individu (llengua, diners, normes heretades) no implica que tingui preeminència moral; el subjecte ètic mínim segueix sent l'individu.",
+     "t": 776
+    },
+    {
+     "text": "Diverses comunitats polítiques independents (Espanya, França, Itàlia, Alemanya, i també Japó o Taiwan sense tradició il·lustrada) han arribat a valors similars de llibertat i igualtat, cosa que mostra que aquests valors no són patrimoni exclusiu d'una sola cultura.",
+     "t": 1554
+    },
+    {
+     "text": "La identitat espanyola ha canviat al llarg de la història (Constitució del 78, escola de Salamanca, catolicisme universalista); triar arbitràriament quina part és «l'autèntica» espanyolitat acaba repartint drets de manera arbitrària.",
+     "t": 2013
+    }
+   ],
+   "dades": [
+    "PP i Vox van guanyar les eleccions el 29 de novembre",
+    "Cinc crítiques comunitaristes resumides contra l'individualisme de Cayetana"
+   ],
+   "conclusio": "Rallo defensa l'individualisme filosòfic (l'individu com a subjecte de dret) enfront del comunitarisme identitari de Vox, i conclou que la dreta espanyola no és un bloc ideològic homogeni més enllà de l'oposició al sanchisme.",
+   "temes": [
+    "política espanyola",
+    "pp",
+    "vox",
+    "liberalisme",
+    "comunitarisme",
+    "immigració",
+    "identitat"
+   ],
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "LV3IkSuT9hM",
+   "titol": "El fin de la escuela francesa y el peligro real de la deuda (España va detrás)",
+   "data": "2026-12-20T19:05:13+00:00",
+   "canal": "vidal",
+   "durada": 1348,
+   "idioma": "es",
+   "resum": "Marc Vidal explica per què s'ha desinflat la protesta dels armilles grogues a França i com, mentre el govern hi destina només uns 1.000 milions d'euros, els interessos del deute creixeran 10.300 milions en un any. A partir d'aquí analitza el mecanisme pel qual el deute creix sol i com Espanya segueix el mateix camí.",
+   "punts": [
+    {
+     "text": "La protesta de les armilles grogues s'ha desinflat; el govern francès hi va destinar uns 1.000 milions en salaris mentre els interessos del deute pujaran 10.300 milions en un any.",
+     "t": 61
+    },
+    {
+     "text": "Els interessos del deute de l'Estat francès superaran els 70.000 milions el 2027; comptant totes les administracions, la factura arriba a 91.200 milions.",
+     "t": 247
+    },
+    {
+     "text": "El 2027 França pagarà més en interessos (uns 72.000 milions) que en tota l'ensenyament escolar (65.500 milions) o en defensa (63.400 milions).",
+     "t": 308
+    },
+    {
+     "text": "El diferencial amb el bo alemany va arribar a 174,6 punts el 22 d'octubre i havia baixat a 125 a principis de desembre, per raons electorals més que per la protesta.",
+     "t": 523
+    },
+    {
+     "text": "El mecanisme pel qual el deute creix sol: el tipus mitjà que paga França (2,3%) ja supera el creixement nominal (2%), amb un dèficit primari del 2,8% del PIB.",
+     "t": 586
+    },
+    {
+     "text": "Segons Reinhart i Sbrancia hi ha cinc vies històriques per reduir un deute alt (créixer, ajustar despesa, impagar/reestructurar, inflació, repressió financera); a França només li queda la cinquena.",
+     "t": 772
+    },
+    {
+     "text": "Espanya pagarà uns 43.500 milions en interessos aquest any, que la Fedea preveu que pugin a 63.700 milions el 2031, 20.000 milions més.",
+     "t": 955
+    },
+    {
+     "text": "Proposa cinc solucions: pressupost real a 5 anys amb superàvit primari, revisar la despesa automàtica, créixer amb productivitat, allargar els terminis del deute i votar cada any la factura d'interessos.",
+     "t": 1168
+    }
+   ],
+   "dades": [
+    "Interessos del deute francès: +10.300 milions en un any, fins a 91.200 milions amb totes les administracions",
+    "Diferencial amb el bo alemany: 174,6 punts (22/10) → 125 punts (desembre)",
+    "Deute francès: 119,3% → 121,7% del PIB",
+    "Espanya: 43.500 milions en interessos aquest any, 63.700 milions previstos el 2031"
+   ],
+   "conclusio": "Protestar assenyala l'avaria del deute públic però no l'arregla; només decisions polítiques concretes (pressupost real, creixement, allargar terminis, transparència) poden fer-ho, tant a França com a Espanya.",
+   "temes": [
+    "deute públic",
+    "frança",
+    "espanya",
+    "tipus d'interès",
+    "pressupostos",
+    "política econòmica"
+   ],
+   "lot": "2026-12-21"
+  },
+  {
+   "id": "iBTPrOadL4E",
+   "titol": "Cómo crear tu CARTERA DE INVERSIÓN desde cero, paso a paso",
+   "data": "2026-12-20T17:00:24+00:00",
+   "canal": "pablogil",
+   "durada": 1176,
+   "idioma": "es",
+   "resum": "Pablo Gil explica com construir una cartera d'inversió des de zero combinant diferents tipus d'actius perquè cadascun compleixi una funció diferent, en lloc de buscar l'actiu perfecte. Fa servir la metàfora d'una orquestra: cap instrument sol pot sostenir tota la peça.",
+   "punts": [
+    {
+     "text": "Fons d'emergència: abans d'invertir cap euro cal tenir reservats entre 3 i 12 mesos de despeses, en un producte líquid i sense risc.",
+     "t": 216
+    },
+    {
+     "text": "L'error més habitual és concentrar tots els estalvis en una sola empresa; diversificar amb poques empreses addicionals ja redueix molt el risc específic.",
+     "t": 339
+    },
+    {
+     "text": "Cinc grans famílies d'actius per a una cartera equilibrada: renda variable, renda fixa, or i matèries primeres, criptomonedes i efectiu.",
+     "t": 523
+    },
+    {
+     "text": "La renda variable (p. ex. S&P 500) ha donat de mitjana prop del 10% anual a llarg termini, però amb caigudes intermèdies del 20-30%; cal un horitzó de dècades.",
+     "t": 555
+    },
+    {
+     "text": "Les criptomonedes (Bitcoin, Ethereum) han tingut pujades espectaculars però també caigudes de més del 80%; recomana que siguin un percentatge reduït de la cartera.",
+     "t": 675
+    },
+    {
+     "text": "Els fons indexats i ETFs permeten accedir a una cartera molt diversificada amb una sola inversió i comissions més baixes que la gestió activa.",
+     "t": 768
+    },
+    {
+     "text": "Explica la història de Ronald Read, mecànic i conserge sense sou extraordinari que, diversificant, reinvertint dividends i sense vendre mai, va acumular 8 milions de dòlars.",
+     "t": 890
+    }
+   ],
+   "dades": [
+    "S&P 500: ~10% de rendibilitat mitjana anual a llarg termini",
+    "Fons d'emergència: 3-12 mesos de despeses",
+    "Criptomonedes: caigudes històriques de més del 80%",
+    "Ronald Read va deixar un patrimoni d'uns 8 milions de dòlars"
+   ],
+   "conclusio": "El patrimoni es construeix més per mantenir una bona estratègia diversificada durant molts anys que per encertar la inversió perfecta.",
+   "temes": [
+    "inversió",
+    "diversificació",
+    "fons indexats",
+    "criptomonedes",
+    "estalvi",
+    "finances personals"
+   ],
+   "lot": "2026-12-21"
+  },
+  {
    "id": "rXhYJLB90qw",
    "titol": "Bitcoin. El cierre semanal será muy importante para tener una buena semana de rebote.",
    "data": "2026-12-20T11:23:18+00:00",
@@ -15882,9 +16100,18 @@
     "Bitcoin a l'espera del tancament. El canal Bitcoin al día destaca que el tancament d'avui i de la setmana és clau per confirmar un rebot: cal superar els 46.650 $ i, més endavant, la resistència dels 51.000 $.",
     "Ethereum, un pas per davant. Mentre Ethereum avança amb actualitzacions per protegir-se de la computació quàntica sense haver de moure fons el 2027, Bitcoin no es posa d'acord internament sobre com fer-ho, cosa que explica el seu pitjor comportament davant les altcoins."
    ]
+  },
+  "2026-12-21": {
+   "titular": "El deute públic de França i Espanya segueix creixent sol mentre Pablo Gil explica com construir una cartera d'inversió i bitcoin es manté feble davant el rebot de la borsa",
+   "punts": [
+    "Inversió. Pablo Gil detalla com construir una cartera diversificada des de zero (fons d'emergència, cinc famílies d'actius, fons indexats) i l'exemple de Ronald Read, que va acumular 8 milions de dòlars sense cap sou extraordinari.",
+    "Deute públic. Marc Vidal explica que els interessos del deute francès creixeran 10.300 milions en un any, molt més del que el govern ha destinat a calmar les protestes de les armilles grogues, i que Espanya segueix la mateixa pendent amb 43.500 milions aquest any.",
+    "Política espanyola. Juan Ramón Rallo analitza el debat entre Cayetana Álvarez de Toledo i el sector comunitarista de Vox sobre què significa ser espanyol, i es posiciona a favor de l'individualisme filosòfic enfront de l'identitarisme.",
+    "Criptomonedes. Bitget EU aconsegueix la llicència MiCA a Àustria, però bitcoin continua mostrant una debilitat extrema: cau mentre les borses pugen amb força."
+   ]
   }
  },
- "actualitzat": "2026-12-20T11:47:34.492Z",
+ "actualitzat": "2026-12-21T11:47:15.414Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
