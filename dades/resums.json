@@ -1,6 +1,171 @@
 {
  "videos": [
   {
+   "id": "lXt5byRUG7k",
+   "titol": "Bitcoin. Repunte por nota de Anthropic de como blindar la seguridad de Bitcoin.",
+   "data": "2026-12-23T09:57:45+00:00",
+   "canal": "btcdia",
+   "durada": 855,
+   "idioma": "es",
+   "resum": "Bitcoin ha pujat un 7% després que Anthropic publiqués una nota sobre defenses postquàntiques per a Bitcoin i Zcash, cosa que el mercat ha interpretat com un pas cap a la solució del risc quàntic. L'autor analitza si aquest rebot pot confirmar un trencament de la línia baixista.",
+   "punts": [
+    {
+     "text": "Bitcoin va pujar un 7% i va superar els 49.000$ arran d'una nota d'Anthropic sobre defenses postquàntiques; Zcash va arribar als 811$. Claude va identificar limitacions tècniques en dues xarxes davant l'amenaça quàntica.",
+     "t": 36
+    },
+    {
+     "text": "El mercat ho ha llegit com un senyal positiu: la IA tant accelera els atacs dels hackers com el desenvolupament de solucions de seguretat.",
+     "t": 66
+    },
+    {
+     "text": "El S&P 500 i el Nasdaq estan trencant les seves línies baixistes, però bitcoin va endarrerit; si es confirma el trencament, el camí queda obert cap als 55.000-58.000$.",
+     "t": 128
+    },
+    {
+     "text": "En gràfic horari, un tancament per sobre de 48.765$ indicaria continuació del rebot i possible trencament de la línia baixista diària.",
+     "t": 464
+    },
+    {
+     "text": "Preveu un pic entre el 27 i el 29 de desembre si es trenca la baixista, consolidació després, i un altre màxim relatiu entre el 25 de gener i el 6 de febrer.",
+     "t": 495
+    },
+    {
+     "text": "Per sobre dels 58.000$ hi ha molts stops en curt: una ruptura podria disparar el preu cap a 62.000-63.000$ abans d'una nova correcció, bon moment per vendes parcials.",
+     "t": 554
+    },
+    {
+     "text": "Les altcoins van retrocedir ahir amb el repunt de bitcoin (dominància); ZK va caure un 7% avui després de pujar per haver estat esmentada a la nota d'Anthropic.",
+     "t": 712
+    }
+   ],
+   "dades": [
+    "+7% bitcoin",
+    "49.000$ màxim",
+    "811$ Zcash",
+    "objectiu 55.000-58.000$"
+   ],
+   "conclusio": "Cal esperar la confirmació del trencament de la línia baixista; si es confirma, l'autor espera un rebot cap als 55.000-58.000$ en les properes setmanes, amb possibilitat de prendre beneficis parcials en aquesta zona per tornar a comprar més barat durant l'any.",
+   "temes": [
+    "bitcoin",
+    "anthropic",
+    "seguretat postquàntica",
+    "anàlisi tècnica",
+    "altcoins",
+    "zcash"
+   ],
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "OBJ7fdbruak",
+   "titol": "La IA dispara los ciberataques: ¿pueden vaciarte la cuenta bancaria?",
+   "data": "2026-12-22T21:15:01+00:00",
+   "canal": "rallo",
+   "durada": 1418,
+   "idioma": "es",
+   "resum": "El BCE i el Banc de Portugal recomanen tenir diners en efectiu davant l'onada de ciberatacs contra el sistema financer. Rallo explica per què s'estan disparant aquests atacs (la IA els abarateix) i qui respon legalment quan et buiden el compte.",
+   "punts": [
+    {
+     "text": "El BCE i el Banc de Portugal han recomanat tenir efectiu a mà davant el risc que un ciberatac deixi sense funcionar els sistemes de pagament.",
+     "t": 0
+    },
+    {
+     "text": "Onada de ciberatacs recents: Renfe, AENA, l'Agència Tributària, Caixa General de Depósitos a Portugal i, sobretot, Redsys, on el 30 de novembre van robar dades d'unes 500.000 targetes (unes 400.000 espanyoles).",
+     "t": 62
+    },
+    {
+     "text": "Les dades confirmen la tendència: l'AEPD va rebre 2.765 avisos de fuites el 2025, i el 2026 ja en porta més de 8.800 (sense comptar desembre); el BCE ha rebut 90 ciberincidents bancaris el 2026, el doble que el 2025.",
+     "t": 152
+    },
+    {
+     "text": "La causa és la IA: Anthropic va anunciar l'abril de 2026 el model Mitos, tan capaç de trobar vulnerabilitats que no el va fer públic; mesos després, eines connectades a models xinesos oberts i barats (com DeepSeek) permeten automatitzar ciberatacs les 24 hores.",
+     "t": 214
+    },
+    {
+     "text": "Rallo defensa que amagar un model perillós no serveix de res a escala global: si Anthropic no desenvolupa ni avisa de les vulnerabilitats, altres laboratoris (dels EUA o de fora) hi arribaran igualment en pocs mesos, sense que ningú s'hagi pogut preparar.",
+     "t": 585
+    },
+    {
+     "text": "Responsabilitat legal: si el banc pateix l'atac, et segueix devent els diners igual; si et roben les claus, a la UE el banc també respon perquè és el seu mecanisme de seguretat; però si la IA t'enganya (per exemple clonant la veu d'un familiar) perquè facis tu la transferència, la pèrdua és teva.",
+     "t": 1020
+    },
+    {
+     "text": "Recomana mesures pràctiques: paraules clau secretes entre familiars que canviïn amb el temps, i tenir efectiu a casa per si hi ha una suspensió temporal dels sistemes de pagament.",
+     "t": 1238
+    }
+   ],
+   "dades": [
+    "500.000 targetes robades a Redsys",
+    "8.800 avisos AEPD el 2026",
+    "90 ciberincidents bancaris al BCE (el doble que el 2025)",
+    "118 milions d'euros perduts pel Crédit Mutuel Arkéa"
+   ],
+   "conclusio": "No esperis que la política resolgui aquest problema: cal aprendre a conviure amb el risc, saber que una estafa per enginyeria social amb IA (veu clonada, transferència induïda) la pagues tu i no el banc, i prendre mesures com paraules clau familiars i tenir efectiu a casa.",
+   "temes": [
+    "ciberseguretat",
+    "intel·ligència artificial",
+    "bancs",
+    "estafes",
+    "anthropic",
+    "regulació"
+   ],
+   "lot": "2026-12-23"
+  },
+  {
+   "id": "S-rIIsnORMI",
+   "titol": "437 personas abrieron la misma app a la vez y vieron precios distintos: el fin del precio único",
+   "data": "2026-12-22T19:00:02+00:00",
+   "canal": "vidal",
+   "durada": 1140,
+   "idioma": "es",
+   "resum": "Marc Vidal explica com els preus personalitzats, calculats per algoritmes a partir de dades com la bateria del mòbil o la ubicació, estan substituint el preu únic. Repassa experiments que ho demostren i com afecta tant a compradors com a conductors de plataformes.",
+   "punts": [
+    {
+     "text": "La governadora de Nova York, Kathy Hochul, va vetar la llei estatal que prohibia cobrar preus diferents segons les dades del mòbil, tot i que la ciutat de Nova York sí que ho ha prohibit des del 12 de desembre.",
+     "t": 0
+    },
+    {
+     "text": "L'economista d'Uber Keith Chen va reconèixer el 2016 que la bateria baixa prediu si algú acceptarà una tarifa alta; un diari belga va provar el 2023 el mateix trajecte amb dos mòbils (84% i 12% de bateria) i va obtenir preus diferents (16,60€ vs 17,56€).",
+     "t": 186
+    },
+    {
+     "text": "Experiment de Consumer Reports (setembre 2025): 437 voluntaris van obrir Instacart a la vegada amb el mateix carret; gairebé 3 de cada 4 productes tenien més d'un preu, amb diferències de fins al 23%.",
+     "t": 529
+    },
+    {
+     "text": "Altres casos: a l'Argentina, dos comptes de MercadoLibre van veure preus amb un 20% de diferència; Brasil va multar l'agència de viatges Decolar/Despegar el 2018 per tractar pitjor els clients brasilers que els estrangers en el mateix hotel.",
+     "t": 621
+    },
+    {
+     "text": "També afecta els conductors: la professora Veena Dubal en diu «discriminació salarial algorítmica»; un estudi d'Oxford amb 1,5 milions de viatges a Uber al Regne Unit mostra que el passatger paga més i el conductor cobra menys, mentre la comissió d'Uber ha pujat del 25% a prop del 29%.",
+     "t": 746
+    },
+    {
+     "text": "A Europa i Espanya la normativa només obliga a avisar que el preu s'ha personalitzat i amb quins paràmetres, però no a revelar el que paga una altra persona; el projecte de llei espanyol més complet es va quedar en anteprojecte.",
+     "t": 903
+    },
+    {
+     "text": "El mode incògnit no serveix de gaire: un informe holandès sobre bitllets d'avió va trobar entre 30 i 35 preus de mitjana per plaça sense relació amb les cookies ni el dispositiu.",
+     "t": 964
+    }
+   ],
+   "dades": [
+    "437 voluntaris de l'experiment",
+    "fins a 23% de diferència de preu",
+    "comissió d'Uber del 25% al 29%",
+    "30-35 preus mitjans per un mateix vol"
+   ],
+   "conclusio": "El problema real no és que et personalitzin el preu a tu, sinó que no saps què paga la persona del costat. Recomana exigir que el preu torni a ser públic i, mentrestant, comparar-lo amb dos comptes diferents al mateix minut (amb captura de pantalla i hora) i demanar per escrit si i amb quins paràmetres s'ha personalitzat.",
+   "temes": [
+    "preus dinàmics",
+    "privacitat",
+    "consum",
+    "regulació",
+    "uber",
+    "algoritmes"
+   ],
+   "lot": "2026-12-23"
+  },
+  {
    "id": "EO7rtEE4K8U",
    "titol": "Bitcoin. Está intentando despegar, pero está lejos aun de resistencias importantes.",
    "data": "2026-12-22T10:00:41+00:00",
@@ -16278,9 +16443,18 @@
     "Supervisió humana. Marc Vidal exigeix tres condicions abans de confiar decisions a una IA: un registre que la màquina no pugui manipular, una persona amb autoritat real per dir que no, i saber si hi ha temps per aturar-la abans que el dany sigui irreversible; posa com a exemple el bo social espanyol (BOSCO) i el cas Knight Capital de Wall Street.",
     "Bitcoin. Strategy ha triplicat la compra setmanal de bitcoin (1.500 BTC) però es desfà del seu deute STRC a marxes forçades i acumula liquiditat per por a un mercat baixista llarg; el preu intenta repuntar però encara no ha trencat les resistències clau cap a 46.000-49.000 dòlars."
    ]
+  },
+  "2026-12-23": {
+   "titular": "La IA, a la vegada arma i escut: ciberatacs bancaris, seguretat postquàntica de Bitcoin i preus personalitzats",
+   "punts": [
+    "Intel·ligència artificial: Rallo i Bitcoin al día coincideixen que la IA d'Anthropic talla pels dos costats. Rallo explica que models com Mitos disparen tant la capacitat d'atacar com de defensar-se, mentre Bitcoin al día destaca que una nota d'Anthropic sobre defenses postquàntiques ha fet pujar bitcoin un 7%.",
+    "Ciberseguretat: Rallo repassa l'onada d'atacs recents (Redsys amb 500.000 targetes robades, Renfe, AENA, l'Agència Tributària) i aclareix qui respon legalment si et buiden el compte: el banc, llevat que caiguis víctima d'una estafa per enginyeria social amb IA.",
+    "Mercats: Bitcoin al día espera un rebot cap als 55.000-58.000$ si es confirma el trencament de la línia baixista, amb un possible pic entre el 27 i el 29 de desembre.",
+    "Consum: Marc Vidal denuncia que els preus personalitzats per algoritme (bateria del mòbil, ubicació, historial) estan acabant amb el preu únic, amb l'exemple dels 437 voluntaris que van veure fins a un 23% de diferència al mateix carret d'Instacart."
+   ]
   }
  },
- "actualitzat": "2026-12-22T11:46:35.998Z",
+ "actualitzat": "2026-12-23T11:39:19.053Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
