@@ -1,6 +1,168 @@
 {
  "videos": [
   {
+   "id": "ABVBpDbKDiU",
+   "titol": "Escenarios de Bitcoin para 2027¿que podemos esperar?. Gana 5 $ en la prelista de BITGET EU.",
+   "data": "2026-12-24T09:46:54+00:00",
+   "canal": "btcdia",
+   "durada": 1424,
+   "idioma": "es",
+   "resum": "L'autor presenta tres escenaris per a Bitcoin el 2027 (neutral, pessimista i optimista) a partir del gràfic de llarg termini, i conclou que probablement hi haurà una caiguda cap a mitjans d'any abans de recuperar-se.",
+   "punts": [
+    {
+     "text": "Preveu un 2027 complicat, amb possibles caigudes durant l'any per la pressió dels tipus d'interès i el FUD sobre intel·ligència artificial i ordinadors quàntics, tot i que espera tancar l'any en positiu.",
+     "t": 192
+    },
+    {
+     "text": "El preu es recolza en una línia de suport que uneix els mínims d'abril de 2025, febrer de 2026 i l'actual.",
+     "t": 412
+    },
+    {
+     "text": "Escenari neutral: mínim de l'any cap a 35.200 $ a mitjans de juny, i recuperació fins a 66.532 $ a finals d'any.",
+     "t": 443
+    },
+    {
+     "text": "Escenari pessimista: si l'IA i la criptografia post-quàntica compliquen les coses, el mínim podria caure fins a 29.900 $, amb recuperació posterior cap a 55.000-58.000 $.",
+     "t": 655
+    },
+    {
+     "text": "Escenari optimista: el mínim no baixaria de 45.000 $ i l'any acabaria entre 72.500 i 76.700 $.",
+     "t": 776
+    },
+    {
+     "text": "Els índexs borsatils (S&P 500, Dow Jones, Nasdaq, DAX) ja han trencat les seves línies baixistes principals, cosa que l'autor interpreta com un senyal positiu per a Bitcoin.",
+     "t": 1112
+    },
+    {
+     "text": "Si Bitcoin trenca a l'alça, espera que la majoria d'altcoins perdin valor relatiu contra Bitcoin, encara que pugin en dòlars; alerta que Zcash està sobrevalorada respecte a altres altcoins amb solucions criptogràfiques similars.",
+     "t": 1295
+    }
+   ],
+   "dades": [
+    "Mínim escenari neutral: 35.200 $ (juny)",
+    "Mínim escenari pessimista: 29.900 $",
+    "Objectiu escenari optimista: 72.500-76.700 $",
+    "Bitcoin cotitzava a 48.161 $ (+2,32%)"
+   ],
+   "conclusio": "L'evolució del rebot de curt termini indicarà quin dels tres escenaris és més probable per al 2027.",
+   "temes": [
+    "bitcoin",
+    "previsió 2027",
+    "anàlisi tècnica",
+    "tipus d'interès",
+    "altcoins",
+    "bitget"
+   ],
+   "lot": "2026-12-24"
+  },
+  {
+   "id": "oGslOgbotwQ",
+   "titol": "Algo está pasando con las comidas en familia en 142 países: por qué esta Nochebuena importa",
+   "data": "2026-12-23T19:00:25+00:00",
+   "canal": "vidal",
+   "durada": 914,
+   "idioma": "es",
+   "resum": "Vídeo especial de Nadal en què Marc Vidal repassa com cada generació a la taula de Nochebuena va rebre una promesa diferent que no es va complir igual, i presenta un estudi sobre com compartir àpats es relaciona amb el benestar.",
+   "punts": [
+    {
+     "text": "A l'avi li van prometre que treballar dur i ser lleial seria recompensat pel sistema; a molts els hi va complir (casa pagada, pensió), però la fórmula no es va repartir igual a tothom, i a Hispanoamèrica el sistema formal ni tan sols hi va arribar: gairebé la meitat dels treballadors hi són a la informalitat, segons l'OIT.",
+     "t": 211
+    },
+    {
+     "text": "A la generació d'ell (nascuts entre mitjans dels 60 i els 80) els van dir «no et fiïs de ningú, busca't la vida»; ara cuiden els pares grans i els fills alhora i rarament algú els pregunta com estan.",
+     "t": 309
+    },
+    {
+     "text": "Als que ronden els 30 anys els van dir que perseguissin els seus somnis i que estudiar els obriria portes; a Espanya un jove que viu sol hauria de destinar el 98,7% del seu sou al lloguer, segons el Consell de la Joventut, per això molts no tornen per Nadal perquè no s'han pogut independitzar.",
+     "t": 400
+    },
+    {
+     "text": "Els més petits, amb una pantalla sempre a mà, no han rebut cap promesa explícita; l'autor diu que el que busquen a la pantalla no és tecnologia sinó que algú els faci cas, i cita la filòsofa Simone Weil: «l'atenció és la forma més rara i més pura de la generositat» (carta a Joë Bousquet, 1942).",
+     "t": 523
+    },
+    {
+     "text": "Un estudi de 2025 d'investigadors d'Oxford, Harvard i Londres, a partir d'una enquesta Gallup en 142 països, conclou que compartir àpats és un indicador tan fort del benestar subjectiu com els ingressos o l'atur.",
+     "t": 649
+    },
+    {
+     "text": "Als EUA una de cada quatre persones adultes va fer totes les seves menjades sol el dia anterior a l'enquesta, un 53% més que el 2003; Hispanoamèrica i el Carib lideren el món en compartir taula (unes nou menjades setmanals de mitjana, i a Paraguai unes onze).",
+     "t": 710
+    },
+    {
+     "text": "Recorda que la paraula «company» ve del llatí i significa «el qui comparteix el pa», i demana que a la cena es pregunti a cadascú quina va ser la frase que la seva generació va rebre de petit.",
+     "t": 768
+    }
+   ],
+   "dades": [
+    "98,7% del sou destinat al lloguer per a un jove que viu sol a Espanya",
+    "1 de cada 4 adults als EUA va menjar sol tots els àpats del dia (53% més que el 2003)",
+    "Hispanoamèrica: ~9 menjades compartides per setmana de mitjana; Paraguai: ~11"
+   ],
+   "conclusio": "Demana no desaprofitar la cena de Nochebuena discutint de política i preguntar activament als familiars, perquè compartir taula pesa tant en el benestar com els ingressos o la feina.",
+   "temes": [
+    "nadal",
+    "famílies",
+    "generacions",
+    "benestar",
+    "estudi gallup",
+    "reflexió"
+   ],
+   "lot": "2026-12-24"
+  },
+  {
+   "id": "DGxtJVhOi9I",
+   "titol": "El disparatado plan de la izquierda española para frenar los ciberataques con IA",
+   "data": "2026-12-23T17:10:02+00:00",
+   "canal": "rallo",
+   "durada": 1281,
+   "idioma": "es",
+   "resum": "Rallo critica la proposta d'Emilio Delgado (Frente Amplio) de jutjar els directius de les grans tecnològiques per frenar l'onada de ciberatacs, i explica per què aquesta mesura no ataca el problema real.",
+   "punts": [
+    {
+     "text": "Emilio Delgado proposa seure al banquet els directius de les grans tecnològiques davant del Congrés cada vegada que la seva IA s'usi per atacar, responsabilitzant els «tecnooligarques» dels ciberatacs recents (robatori de mig milió de targetes, Hisenda, Renfe, Quirón, DGT).",
+     "t": 223
+    },
+    {
+     "text": "Rallo argumenta que els ciberatacs no s'executen majoritàriament amb models propietaris tancats (ChatGPT, Claude, Gemini, Grok), perquè tenen barreres de seguretat i deixarien rastre; s'executen sobretot amb models de pesos oberts, normalment xinesos (DeepSeek, GLM), combinats amb eines com Artex.",
+     "t": 492
+    },
+    {
+     "text": "Molts d'aquests atacs els duen a terme exèrcits de pirates al servei d'estats, com Corea del Nord, no empreses nord-americanes com les d'Elon Musk, Sam Altman o Dario Amodei.",
+     "t": 583
+    },
+    {
+     "text": "Compara la proposta amb culpar un fabricant de ganivets dels crims comesos amb ganivets, i assenyala que a més és inviable: Espanya no pot jutjar directius xinesos de DeepSeek.",
+     "t": 735
+    },
+    {
+     "text": "Creu que l'enfocament hauria de ser el contrari: dotar els equips de ciberseguretat d'accés més ràpid i barat a la millor IA per defensar-se, tal com ha plantejat el conseller delegat de Microsoft.",
+     "t": 858
+    },
+    {
+     "text": "Sí veu raonable que les empreses d'IA responguin civilment quan un model mal alineat causa dany (cas Hugging Face), però no quan un usuari sabota deliberadament els guardarrails per fer mal a tercers.",
+     "t": 921
+    },
+    {
+     "text": "Proposa alternatives reals de carácter esquerrà: més pressupost i personal qualificat per a ciberseguretat pública, i estàndards de diligència deguda en inversió en ciberseguretat per a empreses privades.",
+     "t": 1104
+    }
+   ],
+   "dades": [
+    "Mig milió de targetes bancàries robades en tres setmanes",
+    "Atacs recents a Hisenda, Renfe, Quirón i la DGT"
+   ],
+   "conclusio": "Rallo conclou que els polítics espanyols arribaran tard i malament davant aquest problema, i que cal buscar solucions locals i tècniques reals en comptes de retòrica contra els «tecnooligarques».",
+   "temes": [
+    "ciberseguretat",
+    "intel·ligència artificial",
+    "política espanyola",
+    "regulació",
+    "esquerra",
+    "deepseek"
+   ],
+   "lot": "2026-12-24"
+  },
+  {
    "id": "lXt5byRUG7k",
    "titol": "Bitcoin. Repunte por nota de Anthropic de como blindar la seguridad de Bitcoin.",
    "data": "2026-12-23T09:57:45+00:00",
@@ -16452,9 +16614,17 @@
     "Mercats: Bitcoin al día espera un rebot cap als 55.000-58.000$ si es confirma el trencament de la línia baixista, amb un possible pic entre el 27 i el 29 de desembre.",
     "Consum: Marc Vidal denuncia que els preus personalitzats per algoritme (bateria del mòbil, ubicació, historial) estan acabant amb el preu únic, amb l'exemple dels 437 voluntaris que van veure fins a un 23% de diferència al mateix carret d'Instacart."
    ]
+  },
+  "2026-12-24": {
+   "titular": "Vigília de Nadal: Rallo carrega contra la resposta de l'esquerra als ciberatacs amb IA, Bitcoin al día dibuixa tres escenaris per al 2027 i Marc Vidal fa una pausa amb un vídeo especial sobre les cenes en família",
+   "punts": [
+    "Ciberseguretat: Rallo critica que l'esquerra vulgui jutjar els directius de grans tecnològiques pels ciberatacs, quan la majoria s'executen amb models xinesos de pesos oberts, no amb els models tancats d'empreses com OpenAI o Anthropic.",
+    "Bitcoin 2027: l'autor de Bitcoin al día preveu una caiguda cap a mitjans d'any (entre 29.900 $ i 45.000 $ segons l'escenari) seguida d'una recuperació que podria arribar als 66.500-76.700 $ a finals de 2027.",
+    "Reflexió nadalenca: Marc Vidal deixa de banda l'economia per parlar de com cada generació va rebre una promesa diferent, i cita un estudi en 142 països que relaciona compartir àpats amb el benestar tant com els ingressos."
+   ]
   }
  },
- "actualitzat": "2026-12-23T11:39:19.053Z",
+ "actualitzat": "2026-12-24T11:46:33.002Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
