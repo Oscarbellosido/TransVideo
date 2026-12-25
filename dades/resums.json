@@ -1,6 +1,109 @@
 {
  "videos": [
   {
+   "id": "t7cNSq3iPHg",
+   "titol": "Bitcoin. Nos de una alegría en Navidad al romper al alza linea bajista y atacar los 51.000.",
+   "data": "2026-12-25T10:40:56+00:00",
+   "canal": "btcdia",
+   "durada": 671,
+   "idioma": "es",
+   "resum": "El presentador fa l'anàlisi tècnica de Nadal: Bitcoin ha trencat la línia baixista i ataca la resistència dels 50.500-51.000 dòlars, el màxim del 9 de desembre. Si la supera, veu el camí relativament lliure fins als 55.000 i després fins a la zona dels 58.000-62.000, on hi ha moltes posicions curtes que podrien desencadenar un repunt fort abans d'una nova correcció.",
+   "punts": [
+    {
+     "text": "Bitcoin s'acosta a la resistència dels 50.500-51.000 $, el màxim marcat el 9 de desembre; si la supera, no hi ha resistències clares fins als 55.000.",
+     "t": 37
+    },
+    {
+     "text": "Per sobre dels 55.000, la resistència seriosa és la zona dels 58.000-58.500 $, on va començar el desplom dels dies 3, 4 i 5 de desembre.",
+     "t": 68
+    },
+    {
+     "text": "Els índexs borsaris (Dow Jones, S&P 500, Nasdaq, DAX alemany) també han trencat les seves línies baixistes els últims dies, cosa que ajuda el sentiment del mercat.",
+     "t": 129
+    },
+    {
+     "text": "A la zona dels 58.000-62.000/63.000 hi ha moltes posicions curtes; si Bitcoin hi arriba amb força, podria produir-se una caça de stops que dispari el preu per sobre, abans d'una nova correcció.",
+     "t": 160
+    },
+    {
+     "text": "En gràfic mensual, si Bitcoin tanca desembre per sobre de la línia de suport blava, millora l'escenari per als pròxims mesos; tancar per sota hauria obert risc de desplom al gener.",
+     "t": 221
+    },
+    {
+     "text": "Les altcoins (Cardano, BGB, BNB, Solana, Tron, XRP) cauen contra Bitcoin en aquest repunt, un cop s'ha anat dissipant la por pel tema de la computació quàntica que havia castigat Bitcoin.",
+     "t": 465
+    }
+   ],
+   "dades": [
+    "Resistència clau: 51.000 $",
+    "Primera resistència per sobre: 55.000 $",
+    "Zona de caça de stops: 58.000-62.000/63.000 $",
+    "1.300 milions de $ en curts liquidats en les últimes 10 hores"
+   ],
+   "conclusio": "El presentador recomana vigilar la ruptura de la zona dels 58.000-62.000 $, on es podrien liquidar moltes posicions curtes, com a possible punt de gir del mercat; fins aleshores, considera el camí relativament lliure cap als 55.000 $.",
+   "temes": [
+    "bitcoin",
+    "anàlisi tècnica",
+    "criptomonedes",
+    "altcoins",
+    "mercats"
+   ],
+   "lot": "2026-12-25"
+  },
+  {
+   "id": "INE_8HnqjVg",
+   "titol": "¿El capital nos explota o nos hace libres?",
+   "data": "2026-12-24T15:00:03+00:00",
+   "canal": "rallo",
+   "durada": 2322,
+   "idioma": "es",
+   "resum": "Rallo defineix el capital, seguint Menger, com el valor dels actius orientats a obtenir lucre monetari al mercat, i explica que només pot existir amb propietat privada dels mitjans de producció i càlcul econòmic. A partir d'aquí argumenta que, encara que pugui haver-hi llibertat sense capital, en societats complexes el capital és imprescindible perquè la llibertat floreixi i es protegeixi.",
+   "punts": [
+    {
+     "text": "Capital: és el valor dels actius (o estructures d'actius) que es destinen a obtenir un lucre monetari a través del mercat, no simplement estalvi o béns personals.",
+     "t": 30
+    },
+    {
+     "text": "Mercat: el capital només pot emergir en una economia de mercat amb propietat privada descentralitzada dels mitjans de producció, perquè sense preus de mercat no hi ha càlcul econòmic (Mises).",
+     "t": 124
+    },
+    {
+     "text": "Estalvi: és consustancial a l'espècie humana; citant Keynes, serveix per derrotar «les forces fosques del temps i de la ignorància» (consum ajornat i incertesa).",
+     "t": 404
+    },
+    {
+     "text": "Estalvi vs. capital: atresorar diners o tenir béns de consum (com un cotxe) és estalvi, però no capital, perquè no s'exposa al mercat buscant lucre; el capital, en canvi, és un estalvi que creix de forma composta.",
+     "t": 466
+    },
+    {
+     "text": "Triple funció del capitalista: dona temps (espera que acabi la producció), assumeix el risc de fracàs, i aporta informació productiva en decidir, de forma descentralitzada, quines combinacions d'actius es proven al mercat.",
+     "t": 1268
+    },
+    {
+     "text": "Llibertat i Estat del benestar: qui no té patrimoni capitalitzat queda desprotegit davant la incertesa i acaba depenent de l'Estat; posa l'exemple de Bismarck, que va crear les pensions a Prússia per comprar la lleialtat dels treballadors.",
+     "t": 1606
+    },
+    {
+     "text": "Sense capital privat, qui decideix quines combinacions d'actius es produeixen són els polítics i buròcrates, no els consumidors; cita l'economista János Kornai i la seva idea de la «tirania del productor».",
+     "t": 1789
+    }
+   ],
+   "dades": [
+    "Conferència de 39 minuts",
+    "Exemple: el sistema logístic d'Amancio Ortega (Inditex) com a capital en reinversió continuada"
+   ],
+   "conclusio": "Rallo conclou que la llibertat en una societat complexa necessita una estructura descentralitzada i competitiva de mitjans de producció orientada a satisfer les necessitats alienes mitjançant el càlcul econòmic, és a dir, necessita capital.",
+   "temes": [
+    "capital",
+    "llibertat",
+    "economia austríaca",
+    "marxisme",
+    "estalvi",
+    "estat del benestar"
+   ],
+   "lot": "2026-12-25"
+  },
+  {
    "id": "ABVBpDbKDiU",
    "titol": "Escenarios de Bitcoin para 2027¿que podemos esperar?. Gana 5 $ en la prelista de BITGET EU.",
    "data": "2026-12-24T09:46:54+00:00",
@@ -16622,9 +16725,18 @@
     "Bitcoin 2027: l'autor de Bitcoin al día preveu una caiguda cap a mitjans d'any (entre 29.900 $ i 45.000 $ segons l'escenari) seguida d'una recuperació que podria arribar als 66.500-76.700 $ a finals de 2027.",
     "Reflexió nadalenca: Marc Vidal deixa de banda l'economia per parlar de com cada generació va rebre una promesa diferent, i cita un estudi en 142 països que relaciona compartir àpats amb el benestar tant com els ingressos."
    ]
+  },
+  "2026-12-25": {
+   "titular": "Rallo defensa el paper del capital com a garantia de llibertat davant l'Estat, mentre Bitcoin trenca la línia baixista i ataca els 51.000 $ per Nadal.",
+   "punts": [
+    "Capital i llibertat: Juan Ramón Rallo argumenta que el capital, en acumular i reinvertir l'estalvi, protegeix de la incertesa i evita que les persones acabin depenent de l'Estat del benestar com a únic recurs.",
+    "Mercat davant política: Rallo sosté que sense capitalistes privats que decideixin descentralitzadament quines combinacions d'actius es produeixen, són els polítics qui acaben imposant-les, amb la «tirania del productor» que descrivia János Kornai.",
+    "Bitcoin: segons Bitcoin al día, la criptomoneda ha trencat la línia baixista i s'acosta als 50.500-51.000 $, amb el camí relativament lliure fins als 55.000 $ si supera aquest nivell.",
+    "Altcoins: Cardano, BNB, Solana, Tron i XRP cauen contra Bitcoin en aquest repunt, un patró que el canal considera normal un cop s'ha dissipat la por pel tema de la computació quàntica."
+   ]
   }
  },
- "actualitzat": "2026-12-24T11:46:33.002Z",
+ "actualitzat": "2026-12-25T11:46:34.061Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
