@@ -1,6 +1,128 @@
 {
  "videos": [
   {
+   "id": "jfRnbJyNugU",
+   "titol": "Bitcoin. Aun no logra superar la resistencia de los 51.000. Robo a Coinbase. Entradas en los ETF.",
+   "data": "2026-12-26T10:11:46+00:00",
+   "canal": "btcdia",
+   "durada": 636,
+   "idioma": "es",
+   "resum": "Bitcoin segueix sense trencar la resistència dels 51.000 $ en uns dies de festa borsària, mentre el mercat espera l'obertura del dilluns per confirmar el rebot. L'autor comenta un robatori de 80 milions a Coinbase, entrades positives als ETF i el moviment de les principals altcoins.",
+   "punts": [
+    {
+     "text": "Amb els mercats dels EUA tancats per festius, bitcoin cau avui un 2,6% i continua sense superar la resistència clau dels 51.000 $.",
+     "t": 5
+    },
+    {
+     "text": "Glassnode preveu que el mínim del cicle arribarà en els pròxims 3 mesos; l'autor manté la seva previsió anterior d'un nou mínim cap a maig-juny de 2027, no tan aviat.",
+     "t": 66
+    },
+    {
+     "text": "Els ETF de bitcoin van rebre 282 milions de dòlars el dia de Nochebuena i van tancar la setmana en positiu després d'una setmana negativa.",
+     "t": 191
+    },
+    {
+     "text": "Han robat 80 milions de dòlars a Coinbase per un error de la plataforma; l'empresa diu que ja ho ha solucionat i que els clients no corren risc.",
+     "t": 222
+    },
+    {
+     "text": "La por relacionada amb la seguretat (robatoris, hackejos, IA) frena els inversors tot i que, segons l'autor, la criptografia de bitcoin segueix sent segura.",
+     "t": 284
+    },
+    {
+     "text": "La línia baixista accelerada ja s'ha trencat, però costa arrencar amunt; cal superar els 51.000 $ perquè el rebot agafi força, possiblement al voltant del 28 de desembre o a principis d'any.",
+     "t": 344
+    },
+    {
+     "text": "Altcoins: Cardano -0,76% cap al suport dels 258, BGB +1,29%, BNB +1,17%, Ethereum +0,26%, Solana -0,50%, Tron +2,27%, XRP -0,18%, ZK +0,68%.",
+     "t": 465
+    },
+    {
+     "text": "L'autor manté el seu avís sobre ZK i XRP, que considera sobrevalorats, i diu que seguirà advertint-ho el temps que calgui perquè ningú quedi atrapat en un màxim.",
+     "t": 525
+    }
+   ],
+   "dades": [
+    "Bitcoin: 48.859 $, -2,6% avui",
+    "Resistència clau: 51.000 $",
+    "Entrades ETF: +282 M $",
+    "Robatori Coinbase: 80 M $"
+   ],
+   "conclusio": "L'objectiu immediat és mantenir-se prop dels 49.500 $ i esperar l'obertura dels mercats el 28 de desembre per veure si bitcoin trenca els 51.000 $ i consolida el rebot; l'autor segueix caut davant la possibilitat d'un nou mínim l'any vinent.",
+   "temes": [
+    "bitcoin",
+    "criptomonedes",
+    "etf",
+    "coinbase",
+    "altcoins",
+    "mercats"
+   ],
+   "lot": "2026-12-26"
+  },
+  {
+   "id": "EtBVWGQ4VlE",
+   "titol": "El peor año del euro: ¿qué le está pasando?",
+   "data": "2026-12-25T18:00:15+00:00",
+   "canal": "rallo",
+   "durada": 870,
+   "idioma": "es",
+   "resum": "L'euro acaba el pitjor any en més d'una dècada, depreciant-se un 10% davant el dòlar tot i les pujades de tipus del BCE. Rallo explica que la causa és el diferencial de tipus d'interès esperats entre la Fed i el BCE, que reflecteix dues economies oposades: un boom d'inversió als EUA i una eurozona feble.",
+   "punts": [
+    {
+     "text": "L'euro ha passat d'1,175 dòlars a principis de 2026 a uns 1,07 ara, un -10% en un any; l'ensorrament real s'ha produït des de finals d'agost.",
+     "t": 32
+    },
+    {
+     "text": "No és només dòlar fort: l'euro també cau un 4% davant la lliura, un 5% davant el ien i més d'un 11% davant el iuan.",
+     "t": 94
+    },
+    {
+     "text": "La Fed té els tipus al 4-4,25% i el BCE al 2,75%; amb una inflació del 3,7% a banda i banda al novembre, el tipus real és positiu als EUA i negatiu a la eurozona.",
+     "t": 159
+    },
+    {
+     "text": "El mercat descompta dues o tres pujades de la Fed el 2027 davant d'una sola del BCE; PIMCO dubta que el BCE torni a pujar tipus.",
+     "t": 222
+    },
+    {
+     "text": "Als EUA els tipus alts són senyal de salut (boom d'inversió en centres de dades, xips i IA, +1-2 punts de PIB), mentre que a Europa són la medicina amarga contra la inflació energètica, sense boom d'inversió al darrere.",
+     "t": 314
+    },
+    {
+     "text": "Els temors d'agost sobre una possible dominància fiscal del Tresor nord-americà sobre la Fed s'han esvaït: la Fed manté independència.",
+     "t": 440
+    },
+    {
+     "text": "A França, Jean-Luc Mélenchon proposa que el BCE congeli deute públic francès i amenaça de destituir el governador del Banc de França, François Villeroy de Galhau, si guanya les presidencials d'abril.",
+     "t": 501
+    },
+    {
+     "text": "Pujar tipus a la eurozona és una arma de doble tall: frena la inflació però també el creixement i encareix el deute dels governs manirrots.",
+     "t": 565
+    },
+    {
+     "text": "La Fed no té aquest dilema: pujar tipus ajuda alhora a lluitar contra la inflació i a moderar un gran dèficit de finançament públic i privat als EUA, encara que hi ha risc per al finançament de la inversió en IA.",
+     "t": 685
+    }
+   ],
+   "dades": [
+    "Euro: -10% el 2026 (d'1,175 a 1,07 $)",
+    "Tipus Fed 4-4,25% vs BCE 2,75%",
+    "Inflació novembre: 3,7% als dos costats",
+    "Euro: -4% lliura, -5% ien, -11% iuan"
+   ],
+   "conclusio": "Rallo conclou que la caiguda de l'euro reflecteix una eurozona feble i sense projectes d'inversió, atrapada entre inflació i baix creixement, mentre els EUA viuen el major boom inversor de la història; atribueix aquest erm inversor europeu a dècades de mala política econòmica.",
+   "temes": [
+    "euro",
+    "tipus d'interès",
+    "bce",
+    "fed",
+    "inflació",
+    "inversió"
+   ],
+   "lot": "2026-12-26"
+  },
+  {
    "id": "t7cNSq3iPHg",
    "titol": "Bitcoin. Nos de una alegría en Navidad al romper al alza linea bajista y atacar los 51.000.",
    "data": "2026-12-25T10:40:56+00:00",
@@ -16734,9 +16856,18 @@
     "Bitcoin: segons Bitcoin al día, la criptomoneda ha trencat la línia baixista i s'acosta als 50.500-51.000 $, amb el camí relativament lliure fins als 55.000 $ si supera aquest nivell.",
     "Altcoins: Cardano, BNB, Solana, Tron i XRP cauen contra Bitcoin en aquest repunt, un patró que el canal considera normal un cop s'ha dissipat la por pel tema de la computació quàntica."
    ]
+  },
+  "2026-12-26": {
+   "titular": "L'euro tanca el seu pitjor any per la feblesa de la inversió europea, mentre bitcoin segueix atrapat sota els 51.000 $ a l'espera de l'obertura de mercats",
+   "punts": [
+    "Euro: Rallo explica que la moneda es deprecia un 10% el 2026 perquè el mercat espera més pujades de tipus de la Fed que del BCE, reflex d'un boom d'inversió als EUA i d'una eurozona feble i sense grans projectes.",
+    "Política: a França, Mélenchon amenaça de destituir el governador del Banc de França si guanya les presidencials d'abril, cosa que resta atractiu a l'euro als ulls dels inversors.",
+    "Bitcoin: amb els mercats tancats per festius, el preu cau un 2,6% i no aconsegueix trencar la resistència dels 51.000 $; caldrà esperar l'obertura del 28 de desembre.",
+    "Seguretat cripto: un robatori de 80 milions de dòlars a Coinbase reforça la por dels inversors, tot i que els ETF van rebre 282 milions el dia de Nochebuena."
+   ]
   }
  },
- "actualitzat": "2026-12-25T11:46:34.061Z",
+ "actualitzat": "2026-12-26T11:47:03.526Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
