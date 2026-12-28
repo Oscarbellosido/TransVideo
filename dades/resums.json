@@ -1,6 +1,164 @@
 {
  "videos": [
   {
+   "id": "xboNW0AxYYo",
+   "titol": "Apúntate a la pre-lista de Bitget EU. Bitcoin; precios retroceden en el primer intento de ruptura.",
+   "data": "2026-12-28T10:47:37+00:00",
+   "canal": "btcdia",
+   "durada": 608,
+   "idioma": "es",
+   "resum": "Anàlisi tècnica diària: Bitcoin recula un 2% després de xocar contra la resistència dels 51.000 $, en una figura similar a la del mínim anterior però més ràpida. El presentador espera que la ruptura es produeixi entre finals d'any i els primers dies de gener.",
+   "punts": [
+    {
+     "text": "Bitcoin recula un 2,04% avui després de xocar contra la resistència, sense poder-la trencar en el dia que tocava; el patró és similar al del darrer mínim, però més ràpid perquè la caiguda prèvia va ser més vertical.",
+     "t": 66
+    },
+    {
+     "text": "La zona clau és als 51.000 $, on en pocs dies també hi coincidirà la línia baixista principal des del màxim de maig; espera la ruptura abans del 13 de gener, idealment en els primers dies de l'any.",
+     "t": 188
+    },
+    {
+     "text": "En el gràfic mensual, si tanca com està ara quedaria just al suport, cosa que podria iniciar un rebot al gener; en el setmanal, es manté per sobre de la línia taronja de suport.",
+     "t": 310
+    },
+    {
+     "text": "Ha buscat suport a la zona dels 47.500 $ sense arribar-hi del tot; les resistències properes són 48.835 $, 49.192 $ i 49.656 $, i superar els 50.000 $ faria saltar stops en curt i acceleraria cap als 55.000 $.",
+     "t": 371
+    },
+    {
+     "text": "Entre les altcoins, Cardano puja un 1,19% però porta dies perdent força contra Bitcoin; Ethereum baixa un 0,69% i la majoria es troben en correcció relativa davant Bitcoin.",
+     "t": 463
+    },
+    {
+     "text": "Bitcoin tanca la sessió en 48.243 $; és un primer rebuig de la resistència, no el definitiu, i espera la ruptura dels 51.000 $ entre finals de desembre i els primers dies de gener.",
+     "t": 555
+    }
+   ],
+   "dades": [
+    "Bitcoin recula un 2,04% avui",
+    "Zona clau de ruptura: 51.000 $",
+    "Suport buscat: 47.500 $",
+    "Bitcoin tanca en 48.243 $"
+   ],
+   "conclusio": "El presentador espera que Bitcoin acabi trencant la resistència dels 51.000 $ entre finals de desembre i els primers dies de gener, cosa que obriria el camí cap a la zona dels 55.000 $.",
+   "temes": [
+    "bitcoin",
+    "anàlisi tècnica",
+    "criptomonedes",
+    "altcoins"
+   ],
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "0t3aj4Ndkvo",
+   "titol": "Te quedan pocos años para ahorrar: el aviso del inversor estrella de la IA",
+   "data": "2026-12-27T18:00:38+00:00",
+   "canal": "rallo",
+   "durada": 1717,
+   "idioma": "es",
+   "resum": "Juan Ramón Rallo explica la tesi de l'inversor Leopold Aschenbrenner: mentre a la IA li falti alguna cosa, el treballador que l'hi aporta es converteix en un coll d'ampolla ben pagat, però quan la màquina ho aprengui tot, el seu valor s'esfondra. Això passarà primer amb matemàtics i programadors, després amb oficinistes i, finalment, amb els treballs manuals. Moltes grans empreses també perdran gran part del seu valor, i només alguns actius molt concrets es revaloritzaran.",
+   "punts": [
+    {
+     "text": "Teoria del coll d'ampolla: mentre a la IA li falti una part d'una tasca (p. ex. l'últim toc d'un contracte), el treballador que la fa es torna imprescindible i cobra més, fins que la màquina també aprèn a fer-la.",
+     "t": 0
+    },
+    {
+     "text": "Ordre de substitució previst: primer els matemàtics (la IA ja ha resolt 3 dels 7 problemes del mil·lenni), 6-9 mesos després els programadors, el 2027 els oficinistes (analistes, consultors, administratius) i el 2028 professions de vendre, negociar o dirigir.",
+     "t": 369
+    },
+    {
+     "text": "Els treballs manuals (paleta, lampista, operari) seran els últims a caure: trigarà anys a fabricar-se prou robots, i mentrestant la IA els guiarà amb ulleres intel·ligents.",
+     "t": 541
+    },
+    {
+     "text": "De les 500 empreses de l'S&P 500, Aschenbrenner calcula que més de 400 perdran gran part del seu valor en 5 anys, entre elles Nvidia, Microsoft, Apple, ASML o Eli Lilly, perquè el seu valor és sobretot 'goodwill' (talent i tecnologia) que la IA abaratirà.",
+     "t": 644
+    },
+    {
+     "text": "Només els actius veritablement irreproduïbles conservaran valor: no l'or ni l'habitatge (la IA els abaratirà), sinó objectes únics per la seva història (la Mona Lisa, un Stradivarius, el Quixot) i, potser, Bitcoin si manté la seva seguretat algorítmica.",
+     "t": 830
+    },
+    {
+     "text": "Consell pràctic: aprofitar els propers anys d'ingressos alts (mentre encara som un coll d'ampolla) per estalviar i invertir en actius que sobrevisquin a la depreciació del treball humà.",
+     "t": 1322
+    },
+    {
+     "text": "La bretxa entre rics i pobres es podria estrènyer: el patrimoni acumulat avui no garanteix encertar les inversions del futur, perquè tothom tindrà accés a una IA com a assessora financera.",
+     "t": 1477
+    }
+   ],
+   "dades": [
+    "3 dels 7 problemes del mil·lenni resolts per la IA des de setembre",
+    "77 bilions $ en valor de les empreses no financeres dels EUA, dels quals 45 bilions són 'goodwill'",
+    "2-3 anys és el termini que dona Aschenbrenner abans que la IA amortitzi els seus propis investigadors",
+    "Més de 400 de les 500 empreses de l'S&P 500 podrien perdre gran part del seu valor en 5 anys"
+   ],
+   "conclusio": "Si Aschenbrenner encerta, als propers anys cal estalviar i invertir mentre encara es cobra bé, perquè després el treball humà es depreciarà; no fer-ho deixaria molta gent en fragilitat patrimonial.",
+   "temes": [
+    "intel·ligència artificial",
+    "mercat laboral",
+    "inversió",
+    "estalvi",
+    "borsa"
+   ],
+   "lot": "2026-12-28"
+  },
+  {
+   "id": "N0peYcW6DFY",
+   "titol": "¿Viene una CRISIS en 2027? Bolsa, oro y Bitcoin",
+   "data": "2026-12-27T17:00:11+00:00",
+   "canal": "pablogil",
+   "durada": 2191,
+   "idioma": "es",
+   "resum": "Pablo Gil entrevista Héctor Chamizo sobre les perspectives per al 2027: la concentració extrema del mercat borsari, les tensions al crèdit, els riscos lligats a la bombolla de la IA i les seves previsions sobre or, coure i Bitcoin.",
+   "punts": [
+    {
+     "text": "Concentració del mercat: només 10 companyies han liderat la pujada borsària de l'any (més del 40% del moviment), i combinada amb un crèdit tensionat, Chamizo creu que el 2027 hi haurà ensurts i alguna fallida.",
+     "t": 154
+    },
+    {
+     "text": "La Reserva Federal va pujar tipus un 0,25%; Chamizo preveu potser una pujada més perquè la inflació segueix per sobre del 3%, però els diferencials de crèdit (triple C) ja comencen a mostrar tensió.",
+     "t": 216
+    },
+    {
+     "text": "Sobre la IA: la creu una disrupció real, però les fallades de seguretat recents a la NSA, Amazon, Google, Microsoft i l'aviació dels EUA mostren que s'ha anat massa de pressa; el govern nord-americà no deixarà que s'ajusti gaire perquè competeix tecnològicament amb la Xina.",
+     "t": 550
+    },
+    {
+     "text": "Compara amb la bombolla del 2000: ara Nvidia cotitza a 11 vegades beneficis, davant les 133 de Cisco l'any 2000; el risc actual és més de concentració i crèdit que de valoració, i n'hi hauria prou amb una pèrdua de confiança perquè tothom vulgui vendre alhora.",
+     "t": 613
+    },
+    {
+     "text": "Fora dels EUA: Europa no ha acompanyat la caiguda de Wall Street però té risc polític (eleccions franceses del 2027); la Xina està barata i torna a injectar liquiditat; Brasil i Xile (exposició a matèries primeres i coure) li semblen interessants.",
+     "t": 859
+    },
+    {
+     "text": "Sobre l'or: la correcció recent la considera sana després d'una pujada parabòlica; la tesi de fons (desglobalització, dèficits fiscals, deute dels estats) no ha canviat. Kathy Kristi (Invesco) veu l'or als 5.000 $ en any i mig, i Ed Yardeni als 10.000 $ el 2030.",
+     "t": 1590
+    },
+    {
+     "text": "Sobre Bitcoin i la computació quàntica: creu que s'ha exagerat el risc, perquè encara falta molta tecnologia i energia per trencar-lo, i perquè el sistema bancari cauria abans que Bitcoin si això passés.",
+     "t": 1747
+    }
+   ],
+   "dades": [
+    "10 companyies lideren més del 40% de la pujada borsària de l'any",
+    "Nvidia cotitza a 11 vegades beneficis, davant les 133 de Cisco el 2000",
+    "Kathy Kristi (Invesco): or als 5.000 $ en any i mig",
+    "Ed Yardeni: or als 10.000 $ el 2030"
+   ],
+   "conclusio": "Chamizo veu probable algun ensurt o fallida el 2027 per la concentració i el crèdit tensionat, però manté una visió positiva a mitjà termini en or i coure, i descarta que Bitcoin estigui en risc real per la computació quàntica.",
+   "temes": [
+    "borsa",
+    "intel·ligència artificial",
+    "or",
+    "bitcoin",
+    "matèries primeres",
+    "crisi 2027"
+   ],
+   "lot": "2026-12-28"
+  },
+  {
    "id": "o8Z_S5dkHKs",
    "titol": "Bitcoin. Se mantiene al borde de la resistencia de 51.000. Mañana puede ser el día que la rompa.",
    "data": "2026-12-27T10:09:25+00:00",
@@ -16979,9 +17137,18 @@
     "Bitcoin a prop de trencar: Bitcoin al día situa la resistència clau en 50.500-51.000 $ i espera que es trenqui entre avui i demà, amb un possible rebot cap als 55.000-60.000 $.",
     "Tancament d'any: l'analista destaca que el tancament mensual i setmanal de Bitcoin es manté positiu, cosa que donaria opcions d'un gener alcista."
    ]
+  },
+  "2026-12-28": {
+   "titular": "Entre l'avís d'Aschenbrenner sobre el treball i els dubtes dels analistes sobre un possible ensurt de mercat el 2027",
+   "punts": [
+    "Intel·ligència artificial: Juan Ramón Rallo explica la tesi de l'inversor Leopold Aschenbrenner, segons la qual els treballadors que encara completen el que li falta a la IA cobraran cada cop més fins que la màquina els substitueixi del tot, i recomana aprofitar aquests anys per estalviar i invertir.",
+    "Risc de 2027: Héctor Chamizo, entrevistat per Pablo Gil, preveu ensurts o alguna fallida el 2027 per la concentració extrema del mercat borsari i la tensió al crèdit, tot i mantenir una visió positiva a mitjà termini en or i coure.",
+    "Bitcoin i computació quàntica: Chamizo creu que s'ha exagerat molt el risc quàntic per a Bitcoin, perquè encara falta tecnologia i energia per trencar-lo i el sistema bancari cauria abans; Rallo, en un registre diferent, apunta que Bitcoin podria conservar valor com a actiu escàs sempre que mantingui la seva seguretat algorítmica.",
+    "Mercat de Bitcoin: el canal Bitcoin al día situa la criptomoneda en 48.243 $, amb un primer rebuig a la resistència dels 51.000 $ que espera veure superada entre finals de desembre i els primers dies de gener."
+   ]
   }
  },
- "actualitzat": "2026-12-27T11:47:32.148Z",
+ "actualitzat": "2026-12-28T11:47:32.316Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
