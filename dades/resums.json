@@ -1,6 +1,179 @@
 {
  "videos": [
   {
+   "id": "BFX-yft46xM",
+   "titol": "Promoción de Backpack con compras periódicas. Bitcoin se mantiene estable cerca de la resistencia.",
+   "data": "2026-12-29T09:57:36+00:00",
+   "canal": "btcdia",
+   "durada": 1275,
+   "idioma": "es",
+   "resum": "El presentador explica l'eina de compres periòdiques (DCA) de Backpack per a criptomonedes i accions, amb una promoció associada a Bitget, i repassa l'actualitat del mercat: Strategy no compra bitcoin perquè prioritza reduir deute, els ETF de bitcoin acumulen tres dies d'entrades però tancaran l'any en pèrdues, i bitcoin es manté estable prop d'una resistència clau.",
+   "punts": [
+    {
+     "text": "L'eina \"recurring buy\" de Backpack permet programar compres (o vendes) periòdiques de criptomonedes o accions amb import i freqüència fixes, pensada per a inversió a llarg termini sense arriscar-se a comprar tot a un sol preu.",
+     "t": 65
+    },
+    {
+     "text": "Promoció: qui activi una compra periòdica de qualsevol actiu abans de final d'any amb un compte obert amb l'enllaç del canal entra en un sorteig de dos premis de 50 dòlars en accions.",
+     "t": 466
+    },
+    {
+     "text": "Strategy (MicroStrategy) no va comprar bitcoin la setmana passada: va vendre 300 milions de dòlars en accions ordinàries (MSTR) per recomprar 242,6 milions en accions preferents (STRC), prioritzant reduir deute en comptes d'acumular bitcoin.",
+     "t": 599
+    },
+    {
+     "text": "El presentador critica l'estratègia de MicroStrategy: va recaptar diners i comprar bitcoin de cop als preus alts, en lloc d'acumular liquiditat en l'eufòria per comprar després en les caigudes; encara té 855.000 bitcoins i marge per corregir el rumb.",
+     "t": 744
+    },
+    {
+     "text": "Els ETF de bitcoin al contat sumen tres dies seguits d'entrades (449 milions $ en total), però l'any tancarà amb un dèficit net de 7.400 milions $; segons James Butterfill (CoinShares) això és només el 13% dels 56.600 milions $ d'entrades netes dels dos primers anys dels ETF.",
+     "t": 834
+    },
+    {
+     "text": "Bitcoin cotitza al voltant de 48.600 dòlars, en zona estable amb suport cap als 48.000/47.700 i resistència a 50.500-51.000; en gràfic horari, superar els 48.200 obriria el camí cap a 49.585 i 50.000.",
+     "t": 1230
+    },
+    {
+     "text": "Entre els metalls, el platí fa un doble terra clar i trenca a l'alça, mentre l'or i la plata encara estan a prop de mínims amb pitjor aspecte tècnic.",
+     "t": 1016
+    }
+   ],
+   "dades": [
+    "Bitcoin a 48.600 $",
+    "ETF de bitcoin: -7.400 milions $ en l'any, +449 milions $ en 3 dies",
+    "MicroStrategy: 855.000 bitcoins en cartera",
+    "Venda de 300 milions $ en MSTR per recomprar 242,6 milions $ en STRC"
+   ],
+   "conclusio": "El presentador espera que bitcoin ataqui aviat la resistència dels 50.500-51.000 dòlars i que el mercat comenci l'any amb bon to, tot i considerar que Strategy hauria de canviar d'estratègia un cop redueixi el deute.",
+   "temes": [
+    "bitcoin",
+    "microstrategy",
+    "etf",
+    "criptomonedes",
+    "backpack",
+    "mercats"
+   ],
+   "lot": "2026-12-29"
+  },
+  {
+   "id": "h7Y_LdafN-U",
+   "titol": "Estados Unidos ataca Cuba: ¿quién se va a quedar con la isla? | Análisis",
+   "data": "2026-12-28T19:33:50+00:00",
+   "canal": "vidal",
+   "durada": 817,
+   "idioma": "es",
+   "resum": "Marc Vidal explica l'atac nord-americà contra Cuba i centra l'anàlisi en qui controla de debò l'economia de l'illa: GAESA, l'holding empresarial de l'exèrcit cubà. La seva tesi és que allò que es decideix ara té menys a veure amb la llibertat dels cubans que amb qui serà el nou propietari del negoci.",
+   "punts": [
+    {
+     "text": "Avions F-35 nord-americans van bombardejar magatzems militars i una drassana al port de l'Havana; Trump parla de 32 bombes guiades. Díaz-Canel qualifica l'atac d'injustificat; Rússia i Mèxic han protestat.",
+     "t": 92
+    },
+    {
+     "text": "GAESA (Grup d'Administració Empresarial SA), l'holding de l'exèrcit cubà nascut als anys 90 arran de la caiguda de l'URSS, controla entre el 40% i el 70% de l'economia cubana: hotels, el port de Mariel, bancs, supermercats, gasolineres i les remeses dels emigrants.",
+     "t": 213
+    },
+    {
+     "text": "L'any 2024 la contralora general de Cuba, Gladys Bejarano, va reconèixer que no podia auditar GAESA perquè els militars tenien \"una disciplina superior\"; la van rellevar dos mesos després.",
+     "t": 276
+    },
+    {
+     "text": "Una filtració al Miami Herald va xifrar els actius de GAESA en uns 18.000 milions de dòlars el març del 2024 (uns 14.000 milions mesos després); només l'empresa hotelera guardava 4.300 milions, mentre les medicines de tot el país costen 339 milions anuals.",
+     "t": 338
+    },
+    {
+     "text": "Paral·lelisme amb Veneçuela: un any després de la caiguda de Maduro, mana encara Delcy Rodríguez sense eleccions convocades; els ingressos petrolers (uns 12.260 milions $ fins al setembre) tornen en un 99% a l'Estat veneçolà, però una sola empresa es va quedar drets sobre 17 camps petrolers durant 100 anys sense concurs.",
+     "t": 431
+    },
+    {
+     "text": "Marco Rubio va prometre que la nova relació amb Cuba seria amb el poble cubà, no amb GAESA; la llei Helms-Burton (1996) exigeix desmantellar l'aparell militar-econòmic per aixecar l'embargament.",
+     "t": 491
+    },
+    {
+     "text": "Avís pel precedent rus: el 1995 la petroliera estatal Yukos es va subhastar per 309 milions $ a una societat vinculada al mateix banc organitzador de la subhasta; pocs anys després valia uns 35.000 milions.",
+     "t": 552
+    },
+    {
+     "text": "Tres senyals per saber si és una alliberament real: que s'auditi GAESA abans d'anunciar inversions, que hi hagi data d'eleccions, i a quin país i a nom de qui va el diner.",
+     "t": 644
+    }
+   ],
+   "dades": [
+    "GAESA controla 40-70% de l'economia cubana",
+    "18.000 milions $ d'actius detectats el 2024",
+    "12.260 milions $ d'ingressos petrolers veneçolans fins al setembre",
+    "Una empresa amb drets sobre 17 camps petrolers per 100 anys"
+   ],
+   "conclusio": "Vidal recomana vigilar tres senyals (auditoria, calendari electoral i destí del diner) abans de donar per bona qualsevol transició, per evitar que la llibertat acabi sent només un canvi d'amo.",
+   "temes": [
+    "cuba",
+    "geopolítica",
+    "eeuu",
+    "veneçuela",
+    "economia",
+    "trump"
+   ],
+   "lot": "2026-12-29"
+  },
+  {
+   "id": "wzH13DAwMPw",
+   "titol": "EEUU bombardea Cuba: ¿liberación o agresión?",
+   "data": "2026-12-28T18:00:17+00:00",
+   "canal": "rallo",
+   "durada": 1215,
+   "idioma": "es",
+   "resum": "Rallo analitza el bombardeig nord-americà a Cuba distingint la legitimitat dels fins (derrocar la dictadura cubana) de la dels mitjans (una ofensiva militar amb possibles víctimes col·laterals). Conclou que els libertaris coincideixen a voler la caiguda de la dictadura però discrepen sobre si una operació militar és un mitjà acceptable.",
+   "punts": [
+    {
+     "text": "Dues preguntes separades: és legítim derrocar el govern cubà, i és legítim fer-ho amb una ofensiva militar. Els libertaris coincideixen en la primera però no en la segona.",
+     "t": 30
+    },
+    {
+     "text": "Caces F-35 van bombardejar instal·lacions militars al port de l'Havana (quatre magatzems de drons aeris i submarins, segons EUA); Trump parla d'una instal·lació i una drassana destruïdes. Balanç: un ferit.",
+     "t": 125
+    },
+    {
+     "text": "Per a Rallo, seguint Locke i Juan de Mariana, el dret de resistència contra règims opressors és un principi liberal bàsic; la sobirania estatal no dona dret a un règim a seguir tiranitzant els seus ciutadans.",
+     "t": 217
+    },
+    {
+     "text": "Els mitjans militars són qüestionables per a un libertari per dues raons: generen víctimes col·laterals innocents i fan servir recursos extrets coactivament als contribuents nord-americans per a fins que molts ciutadans dels EUA no comparteixen.",
+     "t": 371
+    },
+    {
+     "text": "Javier Milei dona suport a l'atac i confia que vagi més enllà; el senador Rand Paul (dreta libertària dels EUA) s'hi oposa frontalment per l'intervencionisme.",
+     "t": 494
+    },
+    {
+     "text": "Rallo creu que un libertari pot donar suport a l'ofensiva si és quirúrgica, sense víctimes de tercers i busca l'autoorganització dels cubans, no un nou tutelatge.",
+     "t": 554
+    },
+    {
+     "text": "A l'esquerra, el Partit Comunista d'Espanya i Gabriel Rufián condemnen l'atac apel·lant a la sobirania cubana; Rallo els acusa de blanquejar la dictadura i d'equiparar el Partit Comunista Cubà amb el poble cubà.",
+     "t": 804
+    },
+    {
+     "text": "Rebat l'argument de Rufián sobre els metges cubans enviats a l'estranger: no eren ni gratuïts (p. ex. Mèxic va pagar més de 6 milions de dòlars per 585 sanitaris, que cobraven només uns 220 dòlars al mes) ni voluntaris (fins a 8 anys de presó per abandonar la missió).",
+     "t": 1115
+    }
+   ],
+   "dades": [
+    "Un ferit en el bombardeig",
+    "Mèxic va pagar més de 6 milions $ per 585 metges cubans",
+    "Els metges cobraven uns 220 $ al mes",
+    "Fins a 8 anys de presó per abandonar la missió mèdica"
+   ],
+   "conclusio": "Es pot discrepar sobre els mitjans militars emprats, però per a Rallo mai s'hauria d'defensar que una dictadura com la cubana continuï en peu.",
+   "temes": [
+    "cuba",
+    "geopolítica",
+    "llibertarisme",
+    "eeuu",
+    "dictadura",
+    "trump"
+   ],
+   "lot": "2026-12-29"
+  },
+  {
    "id": "xboNW0AxYYo",
    "titol": "Apúntate a la pre-lista de Bitget EU. Bitcoin; precios retroceden en el primer intento de ruptura.",
    "data": "2026-12-28T10:47:37+00:00",
@@ -17146,9 +17319,20 @@
     "Bitcoin i computació quàntica: Chamizo creu que s'ha exagerat molt el risc quàntic per a Bitcoin, perquè encara falta tecnologia i energia per trencar-lo i el sistema bancari cauria abans; Rallo, en un registre diferent, apunta que Bitcoin podria conservar valor com a actiu escàs sempre que mantingui la seva seguretat algorítmica.",
     "Mercat de Bitcoin: el canal Bitcoin al día situa la criptomoneda en 48.243 $, amb un primer rebuig a la resistència dels 51.000 $ que espera veure superada entre finals de desembre i els primers dies de gener."
    ]
+  },
+  "2026-12-29": {
+   "titular": "Rallo i Marc Vidal analitzen el bombardeig dels EUA a Cuba des d'angles diferents, mentre Bitcoin al día repassa l'estabilitat del mercat cripto a prop de la resistència dels 50.000 dòlars.",
+   "punts": [
+    "Cuba. Rallo i Marc Vidal coincideixen que els EUA han bombardejat instal·lacions militars cubanes (F-35, un ferit) i que Trump parla de negociacions amb l'Havana, però discrepen en l'enfocament: Rallo debat la legitimitat moral de l'operació des del llibertarisme, mentre Vidal es fixa en qui controla econòmicament l'illa.",
+    "GAESA. Marc Vidal detalla que l'holding militar cubà GAESA controla entre el 40% i el 70% de l'economia de l'illa (hotels, port de Mariel, bancs) i alerta que la transició podria acabar sent només un canvi d'amo, no una alliberament real.",
+    "Llibertarisme dividit. Rallo explica que els llibertaris coincideixen a voler la caiguda de la dictadura cubana però discrepen sobre si una ofensiva militar és un mitjà legítim; Milei hi dona suport, Rand Paul s'hi oposa.",
+    "Esquerra i Cuba. Rallo critica el Partit Comunista d'Espanya i Gabriel Rufián per oposar-se a l'atac apel·lant a la sobirania cubana, i desmunta l'argument dels metges cubans enviats a l'estranger com a exemple de solidaritat.",
+    "Mercat cripto. Bitcoin al día explica que MicroStrategy prioritza reduir deute (ha venut 300 milions $ en accions per recomprar preferents) en lloc de comprar bitcoin, i que els ETF de bitcoin tancaran l'any amb un dèficit net de 7.400 milions $ tot i tres dies seguits d'entrades.",
+    "Nivells. Bitcoin cotitza a uns 48.600 dòlars, amb suport a 48.000/47.700 i resistència clau a 50.500-51.000 dòlars de cara a l'any nou."
+   ]
   }
  },
- "actualitzat": "2026-12-28T11:47:32.316Z",
+ "actualitzat": "2026-12-29T11:47:42.775Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
