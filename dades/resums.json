@@ -1,6 +1,165 @@
 {
  "videos": [
   {
+   "id": "hdagKUV0Gw4",
+   "titol": "Bitcoin. Seguimos esperando el rebote y volveremos a estar varios días sin referencias del mercado.",
+   "data": "2026-12-30T10:54:11+00:00",
+   "canal": "btcdia",
+   "durada": 653,
+   "idioma": "es",
+   "resum": "El presentador comenta primer un avís de Mustafa Suleyman (Microsoft IA) sobre els riscos dels agents autònoms d'IA i després fa l'anàlisi habitual de Bitcoin i altcoins: el rebot que s'esperava encara no arriba i el mercat entra en dies sense referència per cap d'any.",
+   "punts": [
+    {
+     "text": "Mustafa Suleyman, director executiu d'IA de Microsoft, diu que els agents d'IA capaços de generar ingressos i pagar-se els seus propis recursos informàtics s'haurien de prohibir, perquè podrien resistir-se a ser desconnectats.",
+     "t": 36
+    },
+    {
+     "text": "Preveu que cap al 2027 aquests agents autònoms podrien gestionar empreses senceres generant i gastant ingressos sols, cosa que en dificultaria la desconnexió.",
+     "t": 67
+    },
+    {
+     "text": "Bitcoin recupera un 1,02% avui després d'una sessió negativa ahir, però segueix sense trencar la zona de resistència dels 51.000, i la caiguda des d'octubre a la meitat del preu encara no s'ha recuperat.",
+     "t": 222
+    },
+    {
+     "text": "La vela mensual tanca demà i cal mantenir-se just sobre el suport; la setmanal encara té marge fins al dia 3 per capgirar-se.",
+     "t": 345
+    },
+    {
+     "text": "Entre les altcoins: Backpack s'acosta a la resistència de 0,70 (podria anar a 0,80-0,85), Ethereum puja 1,23%, Solana porta tres dies de pujades, BNB porta mig any estancat des de juny, i ZK puja un 8,33% tot i semblar sobrevalorat.",
+     "t": 497
+    },
+    {
+     "text": "A partir de demà torna un cap de setmana de cap d'any sense referències borsàries, amb Bitcoin cotitzant sol al mercat.",
+     "t": 618
+    }
+   ],
+   "dades": [
+    "Bitcoin: 48.713 $ (+1,33%)",
+    "Resistència clau: 51.000 $",
+    "Backpack: resistència a 0,70",
+    "ZK: +8,33% en el dia"
+   ],
+   "conclusio": "El mercat de criptomonedes continua sense el rebot esperat i entra en un període amb poca referència per les festes; l'autor recomana vigilar si Bitcoin trenca la zona dels 51.000 a principi d'any.",
+   "temes": [
+    "bitcoin",
+    "criptomonedes",
+    "intel·ligència artificial",
+    "altcoins",
+    "anàlisi tècnica"
+   ],
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "hUAJV4hTTyc",
+   "titol": "Por qué los ricos son tan ricos: ¿herederos o hechos a sí mismos?",
+   "data": "2026-12-29T21:30:06+00:00",
+   "canal": "rallo",
+   "durada": 1320,
+   "idioma": "es",
+   "resum": "Rallo repassa un estudi publicat a Econométrica que segueix durant 26 anys el patrimoni de les llars noruegues per esbrinar com s'arriba a ser ultrarric. Conclou que ni l'herència ni el sou expliquen el gruix de la riquesa: el factor decisiu és estalviar molt i invertir-ho amb èxit en empreses pròpies, mantingut durant dècades.",
+   "punts": [
+    {
+     "text": "L'estudi segueix els patrimonis noruecs de 1993 a 2019 i mira enrere des del 0,1% més ric (124 vegades la riquesa mitjana, uns 50 milions d'euros per llar) per veure com hi han arribat.",
+     "t": 151
+    },
+    {
+     "text": "La distància entre ultrarics i llars mitjanes s'explica per l'estalvi (40%), l'herència (33%), la rendibilitat de les inversions (25%) i els ingressos laborals (només un 3%).",
+     "t": 214
+    },
+    {
+     "text": "El 0,1% més ric estalvia el 80% del que ingressa al llarg de la vida, però aquest estalvi no ve del sou: prové sobretot (un 88%) de la revaloració no realitzada de les seves empreses o accions, que mentre no es venen compten com a estalvi.",
+     "t": 399
+    },
+    {
+     "text": "El patrimoni dels ultrarics és sobretot participacions en empreses, moltes no cotitzades; la meitat menys rica dels noruecs treu un 1,4% de rendibilitat del seu patrimoni, mentre el 0,1% més ric en treu un 9,1% de mitjana.",
+     "t": 801
+    },
+    {
+     "text": "Els anomenats «diners nous» (una quarta part del 0,1% més ric) van començar amb patrimoni negatiu als 20 anys i als 50 concentren el 95% dels seus actius en la seva pròpia empresa, assumint molt risc però amb rendibilitats del 12,2%.",
+     "t": 864
+    },
+    {
+     "text": "Entre els «rics de bressol», l'herència explica el 42% de la distància amb la mitjana i l'estalvi i la rendibilitat el 57% restant; passen de 26 vegades la riquesa mitjana als 20 anys a 217 vegades als 50, cosa que l'herència per si sola no explica.",
+     "t": 1018
+    },
+    {
+     "text": "Una quarta part dels ultrarics no estaven ni entre el 10% més ric de la seva generació de joves, i la meitat que no són ni «nous rics» ni «rics de bressol» s'assemblen més en trajectòria als nous rics.",
+     "t": 1049
+    }
+   ],
+   "dades": [
+    "0,1% més ric: 124 vegades la riquesa mitjana (~50 M€)",
+    "Estalvi del 80% dels ingressos entre els ultrarics",
+    "Rendibilitat: 9,1% (0,1% més ric) vs 1,4% (meitat menys rica)",
+    "L'herència explica només un terç de la bretxa total"
+   ],
+   "conclusio": "La riquesa dels ultrarics prové sobretot de l'estalvi continuat i de la inversió reeixida en empreses pròpies, no d'un sou alt ni, per si sola, de l'herència; Rallo conclou que el camí cap a més famílies riques és més estalvi i reinversió, és a dir, capitalisme.",
+   "temes": [
+    "desigualtat",
+    "riquesa",
+    "estalvi",
+    "herència",
+    "empreses",
+    "noruega"
+   ],
+   "lot": "2026-12-30"
+  },
+  {
+   "id": "2aWUg7TeoD4",
+   "titol": "Algo está pasando con la IA: gastan 223.000 dólares al día en influir, ¿qué están comprando?",
+   "data": "2026-12-29T19:00:03+00:00",
+   "canal": "vidal",
+   "durada": 1166,
+   "idioma": "es",
+   "resum": "Marc Vidal sosté que el discurs sobre els \"perills\" de la IA serveix per desviar l'atenció: qui realment decideix no és la màquina, sinó qui redacta les normes que la regulen. Repassa com grans tecnològiques i governs es beneficien mútuament de generar por per després escriure's les regles a mida.",
+   "punts": [
+    {
+     "text": "El Papa León XIV, en la seva encíclica, no diu que la IA sigui dolenta en si, sinó que qui la controla imposarà la seva pròpia visió moral com a infraestructura invisible dels sistemes.",
+     "t": 220
+    },
+    {
+     "text": "Brad Smith (Microsoft), Dario Amodei (Anthropic) i OpenAI demanen regulació pública de la IA tot i ser qui la crea.",
+     "t": 314
+    },
+    {
+     "text": "Onze tecnològiques i les seves associacions van gastar més de 20 milions de dòlars en tres mesos fent lobby a Washington: uns 223.000 dòlars al dia, amb almenys 380 persones parlant amb legisladors.",
+     "t": 345
+    },
+    {
+     "text": "A Brussel·les, les obligacions més exigents de la llei europea d'IA (sistemes d'alt risc) s'han endarrerit després que Meta i patronals ho demanessin; en paral·lel hi va haver 655 reunions de lobby sobre dades, el 83% amb empreses.",
+     "t": 407
+    },
+    {
+     "text": "Paral·lelisme històric: el 1892 l'advocat Richard Olney va aconsellar a les companyies ferroviàries no eliminar la comissió reguladora que els vigilava, perquè servia d'escut nominal davant la gent.",
+     "t": 528
+    },
+    {
+     "text": "Al Brasil, la llei d'IA es va ajornar fins febrer per pressió de sectors econòmics; l'associació brasilera d'empreses de software hi advertia que la regulació pot concentrar el mercat en qui pot pagar el compliment.",
+     "t": 712
+    },
+    {
+     "text": "A Espanya el projecte de llei preveia multes de fins a 35 milions d'euros per a empreses, però només un apercibiment per a les administracions públiques que incompleixin.",
+     "t": 866
+    }
+   ],
+   "dades": [
+    "223.000 $/dia de lobby a Washington",
+    "+20 milions $ en 3 mesos (11 tecnològiques)",
+    "655 reunions de lobby a Brussel·les (83% empreses)",
+    "Multes de fins a 35 milions € a Espanya (només per a empreses)"
+   ],
+   "conclusio": "Vidal demana desplaçar la por cap a la màquina cap a una vigilància de qui escriu realment les normes: la IA no ha demanat res, són persones amb interessos concrets qui negocien les regles.",
+   "temes": [
+    "intel·ligència artificial",
+    "regulació",
+    "lobby",
+    "unió europea",
+    "tecnofeudalisme"
+   ],
+   "lot": "2026-12-30"
+  },
+  {
    "id": "BFX-yft46xM",
    "titol": "Promoción de Backpack con compras periódicas. Bitcoin se mantiene estable cerca de la resistencia.",
    "data": "2026-12-29T09:57:36+00:00",
@@ -17330,9 +17489,18 @@
     "Mercat cripto. Bitcoin al día explica que MicroStrategy prioritza reduir deute (ha venut 300 milions $ en accions per recomprar preferents) en lloc de comprar bitcoin, i que els ETF de bitcoin tancaran l'any amb un dèficit net de 7.400 milions $ tot i tres dies seguits d'entrades.",
     "Nivells. Bitcoin cotitza a uns 48.600 dòlars, amb suport a 48.000/47.700 i resistència clau a 50.500-51.000 dòlars de cara a l'any nou."
    ]
+  },
+  "2026-12-30": {
+   "titular": "La intel·ligència artificial torna a centrar el debat: Marc Vidal denuncia qui escriu les normes que la regulen i Bitcoin al día alerta del risc dels agents autònoms, mentre Rallo explica que la riquesa dels ultrarics no ve de l'herència ni del sou, sinó de l'estalvi i la inversió continuada.",
+   "punts": [
+    "Intel·ligència artificial: Marc Vidal sosté que el discurs de por sobre la IA serveix perquè governs i grans tecnològiques es reparteixin qui escriu les normes que la regulen, amb exemples de lobby a Washington, Brussel·les i Brasil.",
+    "Intel·ligència artificial: Bitcoin al día recull l'avís de Mustafa Suleyman (Microsoft) que els agents d'IA autònoms capaços de generar i gastar els seus propis ingressos haurien de prohibir-se perquè serien difícils de desconnectar.",
+    "Criptomonedes: Bitcoin recupera un 1,02% però segueix sense trencar la resistència dels 51.000 $, i el mercat entra en dies sense referència borsària per cap d'any.",
+    "Desigualtat: Juan Ramón Rallo explica, a partir d'un estudi sobre llars noruegues, que els ultrarics ho són per estalviar molt (80% dels ingressos) i invertir-ho amb èxit en empreses pròpies, no principalment per herència ni per un sou alt."
+   ]
   }
  },
- "actualitzat": "2026-12-29T11:47:42.775Z",
+ "actualitzat": "2026-12-30T11:47:13.850Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
