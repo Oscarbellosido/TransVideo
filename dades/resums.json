@@ -1,6 +1,233 @@
 {
  "videos": [
   {
+   "id": "47LCIJ1rgy4",
+   "titol": "Marx, Keynes y Hayek cenan en mi casa: ¿de quién será la IA?",
+   "data": "2026-12-31T11:30:26+00:00",
+   "canal": "rallo",
+   "durada": 1128,
+   "idioma": "es",
+   "resum": "Rallo imagina un sopar de Nochevieja on Marx, Keynes i Hayek discuteixen, a través d'un robot domèstic, de qui és i per a qui treballa la intel·ligència artificial. El diàleg repassa valor-treball, reducció de la jornada, planificació central versus mercat i la propietat de les màquines.",
+   "punts": [
+    {
+     "text": "Hayek argumenta que la IA no és una simple enciclopèdia: rep senyals, els classifica segons l'experiència i produeix coneixement genuïnament nou, com faria qualsevol agent cibernètic.",
+     "t": 123
+    },
+    {
+     "text": "Keynes recorda la seva predicció de 1930 (15 hores setmanals d'aquí 100 anys); Marx li retreu que avui qui té feina treballa 43 hores i que sota el capitalisme la IA no redueix la jornada, sinó que posa l'obrer a competir amb la màquina.",
+     "t": 184
+    },
+    {
+     "text": "Hayek respon que la IA no enfonsa el capitalisme sinó el rendista: quan l'estalvi fa abundant el capital, els tipus d'interès baixen i s'obren horitzons d'inversió més llargs («l'eutanàsia del rendista»), sense necessitat de revolució.",
+     "t": 341
+    },
+    {
+     "text": "Exemple dels asados: un preu alt (60€) fa que tothom en produeixi i el preu cau a 6€; per a Marx és «anarquia de la producció», per a Hayek és el mercat corregint-se sol i generant un «dinar gratis» per als qui compren barat després.",
+     "t": 432
+    },
+    {
+     "text": "Marx proposa planificar el barri sencer amb una IA que calculi més ràpid; Hayek contraargumenta que com més intel·ligències hi ha a la societat, més ràpid canvien els plans de tothom i cap IA pot preveure's a si mateixa dins el conjunt.",
+     "t": 598
+    },
+    {
+     "text": "Sobre l'abundància: Marx hi veu el final de l'alienació (poder caçar, pescar i fer de crític sense ser-ho de professió); Hayek respon que la llibertat de triar ofici (p. ex. obrir una pastisseria pròpia) exigeix mercat, no permís col·lectiu.",
+     "t": 776
+    },
+    {
+     "text": "Conclusió: la pregunta «de qui és el robot» es respon amb la propietat privada o cooperativa (el cuiner que es compra la màquina, sol o associat), no amb una única cooperativa de tot Madrid ni amb un pla central, perquè qui controla els mitjans acaba triant també els fins.",
+     "t": 962
+    }
+   ],
+   "dades": [
+    "Keynes va predir el 1930 quinze hores setmanals d'aquí cent anys",
+    "Avui qui té feina treballa 43 hores setmanals",
+    "L'asado es ven primer a 60€ i després, per excés d'oferta, a 6€"
+   ],
+   "conclusio": "Rallo fa dir a Hayek la tesi final: la IA no resol per si sola qui és propietari de les màquines; calen regles abstractes i mercat perquè cadascú pugui decidir per a qui treballa la seva eina, en lloc d'un pla únic que, controlant els mitjans, acabi també controlant els fins de cadascú.",
+   "temes": [
+    "intel·ligència artificial",
+    "capitalisme",
+    "planificació central",
+    "mercat",
+    "jornada laboral",
+    "propietat"
+   ],
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "Z0Uw5zjVvxU",
+   "titol": "Bitcoin. Rompe la resistencia tras conocerse mayor consenso entre las soluciones criptográficas.",
+   "data": "2026-12-31T09:59:07+00:00",
+   "canal": "btcdia",
+   "durada": 1026,
+   "idioma": "es",
+   "resum": "Bitcoin supera breument els 51.000$ gràcies a la liquidació de curts i a l'acostament entre les dues propostes rivals (Waystone i Hashtone) per protegir Bitcoin contra atacs criptogràfics. L'autor manté l'escenari de rebot tècnic fins als 58.000$ i repassa altcoins i mercats tradicionals.",
+   "punts": [
+    {
+     "text": "Bitcoin va pujar més d'un 7% dijous i va superar breument els 51.500$ després d'una liquidació de posicions curtes de 350 milions de dòlars; no és encara la gran liquidació que l'autor espera per al màxim del rebot.",
+     "t": 36
+    },
+    {
+     "text": "El desenvolupador Matt Corallo va anunciar un acord que acosta la proposta Waystone a la rival Hashtone: totes dues passen a plantejar la migració com a opcional, i no obligatòria, cosa que obre la porta a un consens definitiu en els primers mesos de l'any.",
+     "t": 68
+    },
+    {
+     "text": "El problema urgent no és l'ordinador quàntic (encara a llarg termini) sinó que la intel·ligència artificial ha abaratit els atacs clàssics contra la criptografia actual; mentre aquest atac segueixi sent car, Bitcoin està segur.",
+     "t": 190
+    },
+    {
+     "text": "El rebot s'ha produït en un context de caiguda de la borsa (S&P 500 -0,45%, Dow Jones també a la baixa, tots dos tocant la seva línia de tendència), cosa que l'autor interpreta com Bitcoin desmarcant-se finalment de la renda variable.",
+     "t": 313
+    },
+    {
+     "text": "Si el gràfic mensual tanca per sobre de la línia clau (i el setmanal i el diari es mantenen per sobre de ~50.460-51.000$), l'escenari de rebot cap als 58.000$ segueix en marxa; per sobre d'aquest nivell hi hauria moltes liquidacions més de curts.",
+     "t": 561
+    },
+    {
+     "text": "L'autor avisa que no prendrà decisions precipitades encara que el preu arribi ràpid a 58.000$: espera fins al 25 de gener per valorar la situació del mercat.",
+     "t": 590
+    },
+    {
+     "text": "Advertència sobre l'altcoin ZK: la compara amb el recorregut de XRP (que va distribuir entre novembre 2024 i març 2026 i després va caure amb força, -42% contra Bitcoin per als qui hi van comprar); preveu que ZK acabarà seguint el mateix patró tard o d'hora, tot i la pujada recent i el marketing positiu.",
+     "t": 813
+    }
+   ],
+   "dades": [
+    "Bitcoin supera breument els 51.500$ (+7% dijous)",
+    "Liquidació de curts: 350 milions de dòlars",
+    "Zona de rebot objectiu: 58.000$",
+    "XRP va caure un 42% contra Bitcoin des de la zona de distribució"
+   ],
+   "conclusio": "L'autor manté el biaix alcista a curt termini mentre Bitcoin aguanti per sobre dels suports (~50.400-51.000$) i avisa de no precipitar-se fins al 25 de gener; en altcoins recomana prudència amb ZK, que veu repetint el patró baixista de XRP.",
+   "temes": [
+    "bitcoin",
+    "anàlisi tècnica",
+    "criptografia",
+    "altcoins",
+    "mercats",
+    "xrp"
+   ],
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "Q7K-QOpyZik",
+   "titol": "Algo está pasando con la noche en medio mundo: los jóvenes se van a dormir, ¿a quién le viene bien?",
+   "data": "2026-12-30T19:00:03+00:00",
+   "canal": "vidal",
+   "durada": 1183,
+   "idioma": "es",
+   "resum": "Marc Vidal mostra, amb dades de diversos països, que els joves han deixat de sortir de nit de matinada i dormen molt més que fa vint anys, un canvi que no s'explica només pel mòbil. L'anàlisi connecta aquest buidatge de la nit amb la vigilància constant (geolocalització, xarxes) i es pregunta qui en surt guanyat.",
+   "punts": [
+    {
+     "text": "A Espanya, segons l'INE, el 48% dels de 20-40 anys estava d'oci al carrer un dissabte a la 1 de la matinada el 2003; el 2025 és només el 17%. El que ha pujat és dormir: del 37% al 71% a aquesta hora.",
+     "t": 184
+    },
+    {
+     "text": "El consell delegat de Netflix, Reed Hastings, va dir el 2017 que la seva competència real és la son; però la caiguda d'oci nocturn als EUA, Europa i Xile també afecta els més grans de 24 anys (-62%) gairebé igual que als joves (-65%), cosa que debilita l'explicació de \"és culpa del mòbil\".",
+     "t": 275
+    },
+    {
+     "text": "No és un tema de renda (a Espanya cau igual en llars riques i pobres) ni només d'internet: a l'OCDE (21 països) el percentatge de joves que veu amics en persona cada dia baixa del 53% (2006) al 36% (2022), i a Zúric els que anaven a discoteca cada setmana passen d'un terç (2007) a menys d'un de cada deu.",
+     "t": 461
+    },
+    {
+     "text": "A Xile set de cada deu joves diuen que surten abans per inseguretat als carrers, no per son: un factor diferent que, tot i així, porta al mateix resultat.",
+     "t": 500
+    },
+    {
+     "text": "El sector de la nit es redueix a tot arreu: discoteques a França de ~4.000 a la meitat, locals nocturns al Regne Unit de 3.026 (2020) a 2.131 (2025), tavernes a Corea del Sud de ~52.000 a ~28.000 en vuit anys; a Espanya el \"tardeo\" ja és el 26,5% de la facturació de l'oci nocturn i el client mitjà té 39 anys.",
+     "t": 554
+    },
+    {
+     "text": "Repàs històric: el 1667 Lluís XIV va instal·lar fanals a París per controlar qui circulava de nit, i joves i criats els trencaven per recuperar l'anonimat; Vidal hi veu un paral·lelisme amb el mòbil d'avui, que portem tots a la butxaca com un \"fanal\" que ens vigila constantment.",
+     "t": 707
+    },
+    {
+     "text": "La geolocalització s'ha normalitzat: aplicacions com Life360 (100 milions d'usuaris al mes) permeten a les famílies veure on és cadascú, tot i que el 2021 The Markup va destapar que l'empresa venia dades d'ubicació a intermediaris; avui molts joves instal·len ells mateixos l'app als pares.",
+     "t": 925
+    },
+    {
+     "text": "Contrapunt positiu: menys sortides nocturnes coincideix amb menys morts de joves en accident de trànsit a Espanya (de 1.512 l'any 2000 a 230 el 2025) i menys consum d'alcohol adolescent a Mèxic (del 16,1% al 7,5%), però Vidal dubta quant d'aquesta prudència és lliure i quant és por a quedar enregistrat.",
+     "t": 1046
+    }
+   ],
+   "dades": [
+    "Oci nocturn 20-40 anys a Espanya: del 48% (2003) al 17% (2025)",
+    "Dormir a la 1 de la matinada: del 37% al 71%",
+    "Discoteques a Corea del Sud: de ~52.000 a ~28.000 en 8 anys",
+    "Morts de joves en accident de trànsit a Espanya: de 1.512 (2000) a 230 (2025)"
+   ],
+   "conclusio": "Vidal no reivindica la nit de festa, però alerta que una societat que ja no pot \"equivocar-se a les fosques\" perquè tot queda registrat i localitzat acaba sent més dòcil i callada, i es pregunta qui surt guanyant amb uns carrers buits i una generació sempre vigilada.",
+   "temes": [
+    "sociologia",
+    "joventut",
+    "privacitat",
+    "vigilància",
+    "oci nocturn",
+    "demografia"
+   ],
+   "lot": "2026-12-31"
+  },
+  {
+   "id": "y0TMKTmcduI",
+   "titol": "2027, ¿el año que lo cambiará todo? Con Miguel Anxo Bastos",
+   "data": "2026-12-30T13:06:23+00:00",
+   "canal": "rallo",
+   "durada": 3619,
+   "idioma": "es",
+   "resum": "Rallo conversa amb el professor Miguel Anxo Bastos sobre les perspectives per al 2027: si Vox entrarà finalment al govern amb el PP, les conseqüències de l'atac dels EUA a Cuba i el repliegament nord-americà, la posició exterior de Milei, i el potencial real de la intel·ligència artificial davant els colls d'ampolla materials i reguladors.",
+   "punts": [
+    {
+     "text": "Bastos intueix que Vox finalment no entrarà al govern amb el PP, perquè l'experiència d'altres governs autonòmics mostra que entrar-hi erosiona electoralment la il·lusió de ser una alternativa diferent del PP; compara amb el cas de Chega a Portugal, que es manté fora del govern i hi guanya influència puntual.",
+     "t": 220
+    },
+    {
+     "text": "Un govern de coalició PP-Vox seria estructuralment inestable perquè són dos partits que competeixen pel mateix espai electoral i, a diferència d'una coalició amb nacionalistes, cap dels dos vol realment sostenir l'altre a llarg termini; Abascal quedaria, a més, en una posició subordinada a Feijóo.",
+     "t": 707
+    },
+    {
+     "text": "Sobre l'atac dels EUA a Cuba, Bastos es declara contrari per principi a les intervencions exteriors (igual que fa amb Venezuela i Iran): els resultats solen ser dolents, generen un efecte \"blowback\" (cita el llibre de Chalmers Johnson) i normalment acaben pujant els sectors més durs del règim, no els més moderats, com ha passat a l'Iran.",
+     "t": 1066
+    },
+    {
+     "text": "Bastos interpreta els atacs a Veneçuela i Cuba com un repliegament dels EUA cap al seu propi hemisferi, ja que ha perdut la capacitat de derrocar règims llunyans amb èxit (cap operació de canvi de règim ha sortit bé des de l'Afganistan de 2001), i adverteix que aquesta mateixa lògica (seguretat davant veïns hostils) podria fer servir-la la Xina amb Taiwan.",
+     "t": 1507
+    },
+    {
+     "text": "Sobre Javier Milei, Bastos el critica per alinear-se totalment amb la política exterior de Trump (Israel, Iran) tot i no tenir-hi cap interès directe, cosa que el deixa vulnerable si canvia el govern nord-americà; hi veu una aposta per convertir l'Argentina en una mena d'\"estat 51\" per obtenir suport a les seves reformes internes, una política que creu impopular entre els argentins.",
+     "t": 2280
+    },
+    {
+     "text": "Sobre la IA de cara al 2027, Bastos es mostra prudent: no creu en l'extinció de la humanitat ni en canvis catastròfics immediats, i compara l'alarma actual amb pors passades (l'ordinador, l'electricitat, el ferrocarril) que finalment només van augmentar la productivitat a mitjà termini.",
+     "t": 2822
+    },
+    {
+     "text": "El seu argument central és que la IA topa amb colls d'ampolla físics i reguladors: els centres de dades necessiten capital, electricitat i aigua reals; passar de resoldre matemàtiques a avenços en biologia o fabricació requereix experimentació física (cita l'exemple dels micos per a medicaments) i anys d'aprovacions regulatòries, que no s'acceleren al ritme de la IA.",
+     "t": 2953
+    },
+    {
+     "text": "Presenta el seu nou llibre \"Trabajo, ahorro y capitalismo\" (Deusto), centrat en defensar els valors morals que sustenten el capitalisme —el treball i l'estalvi— davant un corrent cultural que, segons ell, ja no ataca el capitalisme directament sinó aquests valors previs.",
+     "t": 3349
+    }
+   ],
+   "dades": [
+    "Suport inicial a Trump a Veneçuela per la caiguda de Maduro: >90%, després <10%",
+    "Operacions de canvi de règim dels EUA des de 2001: cap ha sortit bé, segons Bastos",
+    "Llibre nou de Rallo i Bastos: \"Trabajo, ahorro y capitalismo\" (editorial Deusto)"
+   ],
+   "conclusio": "Bastos convida a mirar més enllà de l'efecte immediat: a política exterior, les intervencions solen tenir conseqüències a mitjà termini pitjors que el problema que pretenien resoldre; en IA, el potencial cognitiu és enorme però la seva materialització depèn de capital, energia i regulació, factors que no es mouen al ritme dels algorismes.",
+   "temes": [
+    "política espanyola",
+    "vox",
+    "política internacional",
+    "cuba",
+    "milei",
+    "intel·ligència artificial",
+    "capitalisme"
+   ],
+   "lot": "2026-12-31"
+  },
+  {
    "id": "hdagKUV0Gw4",
    "titol": "Bitcoin. Seguimos esperando el rebote y volveremos a estar varios días sin referencias del mercado.",
    "data": "2026-12-30T10:54:11+00:00",
@@ -17498,9 +17725,19 @@
     "Criptomonedes: Bitcoin recupera un 1,02% però segueix sense trencar la resistència dels 51.000 $, i el mercat entra en dies sense referència borsària per cap d'any.",
     "Desigualtat: Juan Ramón Rallo explica, a partir d'un estudi sobre llars noruegues, que els ultrarics ho són per estalviar molt (80% dels ingressos) i invertir-ho amb èxit en empreses pròpies, no principalment per herència ni per un sou alt."
    ]
+  },
+  "2026-12-31": {
+   "titular": "Tancament d'any amb la IA com a fil conductor: de qui és, com amenaça Bitcoin i on té límits reals",
+   "punts": [
+    "Intel·ligència artificial: Rallo hi dedica dos vídeos (un diàleg de ficció entre Marx, Keynes i Hayek sobre la propietat de la IA, i una conversa amb Miguel Anxo Bastos sobre el seu potencial real pel 2027) mentre Bitcoin al día alerta que els avenços de la IA ja abareixen els atacs contra la criptografia clàssica, el motiu de fons del darrer rebot de Bitcoin.",
+    "Control i vigilància: Marc Vidal mostra com els joves surten menys de nit i viuen cada cop més geolocalitzats i vigilats pel mòbil, un tema que ressona amb el debat de Rallo i Bastos sobre qui acaba controlant les eines, ja siguin robots, plans col·lectius o aplicacions familiars.",
+    "Política espanyola: Bastos (amb Rallo) intueix que Vox no entrarà al govern amb el PP malgrat la pressió, perquè entrar-hi erosionaria la seva imatge d'alternativa diferent, com ja ha passat a altres governs autonòmics.",
+    "Política internacional: l'atac dels EUA a Cuba s'interpreta com un repliegament cap al propi hemisferi més que una ofensiva global, amb el risc que altres potències (Xina-Taiwan) facin servir la mateixa lògica de seguretat; Bastos també critica l'alineament exterior de Milei amb Trump.",
+    "Mercats: Bitcoin al día manté l'escenari de rebot tècnic cap als 58.000$ aprofitant la caiguda de la borsa (S&P 500, Dow Jones), amb avís de prudència sobre l'altcoin ZK, que compara amb la caiguda posterior de XRP."
+   ]
   }
  },
- "actualitzat": "2026-12-30T11:47:13.850Z",
+ "actualitzat": "2026-12-31T11:47:24.361Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
