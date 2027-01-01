@@ -1,6 +1,64 @@
 {
  "videos": [
   {
+   "id": "XJyU2qChfaw",
+   "titol": "Bitcoin. Dos años seguidos en rojo. Estamos en una situación nueva, requiere decisiones distintas.",
+   "data": "2027-01-01T09:33:24+00:00",
+   "canal": "btcdia",
+   "durada": 1212,
+   "idioma": "es",
+   "resum": "Bitcoin tanca el segon any consecutiu en negatiu, fet inèdit en la seva història, perquè la demanda s'ha desplaçat cap a la intel·ligència artificial i el cicle clàssic de 4 anys ja no aplica. L'autor creu que cal adaptar l'estratègia d'inversió en lloc de limitar-se a holdejar, amb objectius més modestos a curt termini.",
+   "punts": [
+    {
+     "text": "El mercat es va girar ahir sense trencar la resistència, arrossegat per la caiguda de les borses: S&P 500 -1,30%, Dow Jones -1,23%, Nasdaq -0,96%, amb pujada del petroli (+6,91%) i del dòlar.",
+     "t": 6
+    },
+    {
+     "text": "Si es confirma el consens per millorar la criptografia de bitcoin, la part de la caiguda causada per FUD es podria desfer i el preu podria arribar als 66.000 $ aquest any (un 34% des dels 49.500 $).",
+     "t": 99
+    },
+    {
+     "text": "És el segon any seguit en negatiu de bitcoin, una cosa que mai havia passat: ni tota l'entrada d'ETFs i empreses el 2025 va evitar tancar en vermell, i s'ha confirmat el 2026.",
+     "t": 191
+    },
+    {
+     "text": "La demanda institucional s'ha alentit perquè els grans diners s'han desviat cap a la intel·ligència artificial; actors com MicroStrategy tenen poc marge per comprar més bitcoin.",
+     "t": 222
+    },
+    {
+     "text": "El clàssic cicle de 4 anys de bitcoin ha desaparegut: l'últim va durar 4 anys per pura casualitat, coincidint amb la pujada de tipus d'interès i la caiguda de Terra i FTX, no per cap patró real.",
+     "t": 345
+    },
+    {
+     "text": "Amb el mercat borsari en risc de corregir en els pròxims dos anys, convé que bitcoin surti de la zona actual perqure, si torna a caure, no es perdin els 41.000 $.",
+     "t": 528
+    },
+    {
+     "text": "L'estratègia de limitar-se a holdejar ja no funciona igual: cal prendre beneficis parcials en certs punts i recomprar després, adaptant-se a un mercat que ja no està en adopció contínua.",
+     "t": 679
+    },
+    {
+     "text": "Gràficament, cal superar la línia de tendència que uneix els màxims d'octubre de 2025 i 2026 perquè el mercat arrenqui de veritat cap a la zona dels 87.000 $.",
+     "t": 924
+    }
+   ],
+   "dades": [
+    "S&P 500 -1,30%, Dow Jones -1,23%, Nasdaq -0,96% el dia anterior",
+    "Objectiu realista a curt termini: zona dels 66.000 $ (un 34% des dels 49.500 $)",
+    "Segon any consecutiu en negatiu, inèdit en la història de bitcoin",
+    "Resistència horària clau als 49.600 $, amb suport als 49.100 $"
+   ],
+   "conclusio": "Cal adaptar l'estratègia d'inversió en bitcoin: prendre beneficis parcials i recomprar en lloc de holdejar sense més, i acceptar objectius més modestos durant els pròxims 2-3 anys mentre la demanda institucional no torni a créixer amb força.",
+   "temes": [
+    "bitcoin",
+    "cicles de mercat",
+    "macroeconomia",
+    "altcoins",
+    "estrategia d'inversio"
+   ],
+   "lot": "2027-01-01"
+  },
+  {
    "id": "47LCIJ1rgy4",
    "titol": "Marx, Keynes y Hayek cenan en mi casa: ¿de quién será la IA?",
    "data": "2026-12-31T11:30:26+00:00",
@@ -17735,9 +17793,17 @@
     "Política internacional: l'atac dels EUA a Cuba s'interpreta com un repliegament cap al propi hemisferi més que una ofensiva global, amb el risc que altres potències (Xina-Taiwan) facin servir la mateixa lògica de seguretat; Bastos també critica l'alineament exterior de Milei amb Trump.",
     "Mercats: Bitcoin al día manté l'escenari de rebot tècnic cap als 58.000$ aprofitant la caiguda de la borsa (S&P 500, Dow Jones), amb avís de prudència sobre l'altcoin ZK, que compara amb la caiguda posterior de XRP."
    ]
+  },
+  "2027-01-01": {
+   "titular": "Bitcoin al día obre l'any constatant el segon any seguit en negatiu de bitcoin i demana canviar d'estratègia.",
+   "punts": [
+    "Bitcoin: Segon any consecutiu en vermell, fet inèdit, perquè la demanda institucional s'ha desviat cap a la intel·ligència artificial i el clàssic cicle de 4 anys ja no aplica.",
+    "Objectiu a curt termini: si es resol el consens tècnic sobre la criptografia de bitcoin, el preu podria apropar-se als 66.000 $ aquest any, encara lluny dels 126.000 $ del cicle anterior.",
+    "Estratègia: l'autor recomana deixar de limitar-se a holdejar i prendre beneficis parcials per recomprar després, assumint objectius més modestos els pròxims anys."
+   ]
   }
  },
- "actualitzat": "2026-12-31T11:47:24.361Z",
+ "actualitzat": "2027-01-01T11:45:53.297Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
