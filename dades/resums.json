@@ -1,6 +1,171 @@
 {
  "videos": [
   {
+   "id": "qQ22s_sZcjQ",
+   "titol": "Bitcoin. Turbulencias para iniciar el año. Seguramente sea ruido temporal en el rebote.",
+   "data": "2027-01-02T10:58:56+00:00",
+   "canal": "btcdia",
+   "durada": 1616,
+   "idioma": "es",
+   "resum": "El presentador explica la forta caiguda de bitcoin a l'inici de l'any per una combinació de factors puntuals (geopolítica, apalancament, fiscalitat i regulació als EUA) que considera soroll de curt termini. Però insisteix que el canvi de fons és més preocupant: l'adopció per part d'empreses, que havia impulsat bitcoin dels 60.000 als 100.000-110.000 dòlars, ha fracassat i ha fet retrocedir un pas sencer.",
+   "punts": [
+    {
+     "text": "S'han reiniciat els atacs dels Estats Units i Israel contra l'Iran i es parla del risc d'un atac massiu; això ha disparat de nou el petroli i la por que la inflació es mantingui alta i la Reserva Federal hagi de pujar tipus.",
+     "t": 35
+    },
+    {
+     "text": "La caiguda ha provocat liquidacions massives de posicions llargues apalancades: 450 milions de dòlars liquidats, agreujats per la baixa liquiditat del dia festiu en què bitcoin era l'únic mercat obert.",
+     "t": 127
+    },
+    {
+     "text": "Als Estats Units, qui no tingui el KYC i les dades fiscals actualitzades als exchanges es veurà retinguda per llei una retenció del 24% de qualsevol venda, tingui o no beneficis, un pas enrere per a l'adopció.",
+     "t": 251
+    },
+    {
+     "text": "La llei Clarity, que havia de regular favorablement les criptomonedes als Estats Units, caduca demà sense haver-se aprovat, i el nou escenari polític fa poc probable que es redacti una llei similar aviat.",
+     "t": 345
+    },
+    {
+     "text": "L'entrada d'empreses en bitcoin, que va impulsar el preu de 60.000 a 100.000-110.000 dòlars, ha fracassat: moltes han sortit, i les que es mantenen, com MicroStrategy, estan en pèrdues importants (bitcoin hauria de pujar un 59,76% perquè MicroStrategy no perdi diners).",
+     "t": 499
+    },
+    {
+     "text": "La dificultat de mineria de bitcoin ha registrat el seu primer descens anual de tota la història, senyal que hi ha menys hash rate i, per tant, menys protecció de la xarxa just quan més falta faria.",
+     "t": 774
+    },
+    {
+     "text": "A curt termini veu un rebot factible cap als 51.000-58.000 dòlars, amb el 25 de gener com a data clau que podria marcar un màxim puntual; a llarg termini, recomana no mantenir el 100% sense vendre res mentre no torni l'acumulació real.",
+     "t": 1424
+    }
+   ],
+   "dades": [
+    "450 milions de dòlars liquidats",
+    "Retenció fiscal del 24% als EUA",
+    "MicroStrategy necessita +59,76% per no perdre",
+    "Primer descens anual de la dificultat de mineria de la història"
+   ],
+   "conclusio": "A curt termini, la caiguda sembla una oportunitat de rebot perquè els preus actuals reflecteixen l'adopció individual, no la de les empreses; però com que el pas de l'adopció empresarial ha fracassat, l'espectador ha de ser conscient que cal prendre beneficis parcials en els repunts en lloc de confiar-ho tot a un holdeig total.",
+   "temes": [
+    "bitcoin",
+    "criptomonedes",
+    "geopolítica",
+    "regulació cripto",
+    "mineria",
+    "mercats"
+   ],
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "qfZat-bnmDU",
+   "titol": "¿Qué va a pasar en 2027? 8.000 predicciones y el peligro que casi nadie ha puesto en la lista",
+   "data": "2027-01-01T19:00:00+00:00",
+   "canal": "vidal",
+   "durada": 2256,
+   "idioma": "es",
+   "resum": "Marc Vidal repassa el \"cartó\" de prediccions per a 2027 de Visual Capitalist (més de 8.000 previsions de bancs, FMI i consultores) després de comprovar com de malament van encertar les de fa un any. La seva tesi: el consens sol encertar les tendències que ja estaven en marxa, però gairebé mai preveu els esdeveniments (guerres, xocs) que realment mouen l'economia, i ningú paga cap preu per equivocar-se en grup.",
+   "punts": [
+    {
+     "text": "Fa un any la Fed preveia baixades de tipus i una inflació del 2,4% per al 2026; ha acabat pujant els tipus dues vegades i la inflació ha arribat al 3,7%, i per al 2027 torna a pronosticar exactament un 2,4%.",
+     "t": 31
+    },
+    {
+     "text": "El cartó de 2026 no incloïa cap guerra: la del 28 de febrer entre Estats Units-Israel i l'Iran va tancar l'estret d'Ormuz i va disparar el petroli fins als 120 dòlars, i el FMI, just abans, pensava millorar la seva previsió de creixement.",
+     "t": 498
+    },
+    {
+     "text": "Cap gran banc preveu una caiguda del S&P 500 el 2027: tots el situen per sobre del nivell actual, entre els 7.700 punts (el més prudent) i els 9.000; Goldman Sachs i Morgan Stanley coincideixen en 8.700.",
+     "t": 681
+    },
+    {
+     "text": "Un estudi sobre 135 pronòstics de 15 institucions en una dècada (inclòs el FMI) mostra que només el 16% va anticipar l'esdeveniment que de debò va moure els mercats; un altre del FMI sobre 153 recessions en 63 països en va detectar només 5.",
+     "t": 771
+    },
+    {
+     "text": "Per al 2027 preveu que la inflació no es refredarà com diu el consens: la zona euro es quedaria dos anys seguits al 3,1% i Espanya baixaria només del 3,8% al 3,2%, amb pèrdua continuada de poder adquisitiu.",
+     "t": 1723
+    },
+    {
+     "text": "El risc que més li preocupa és el deute: els Estats Units paguen ja més d'un 5,3% a 30 anys, Japó un 3% a 10 anys (des de 1996), i França, en recessió i amb eleccions presidencials l'11 d'abril, podria rebre una rebaixa de qualificació de Standard & Poor's.",
+     "t": 1784
+    },
+    {
+     "text": "Anticipa que el 2027 s'exigiran comptes sobre la rendibilitat de la inversió en IA i que arribarà més regulació: el 10 de juliol entra en vigor a la UE el límit de 10.000 euros en efectiu, i es demanarà identitat i responsable humà als agents d'IA.",
+     "t": 1845
+    }
+   ],
+   "dades": [
+    "Inflació Fed: 2,4% previst vs 3,7% real el 2026",
+    "S&P 500 per 2027: entre 7.700 i 9.000 punts (consens 8.700)",
+    "Deute EUA a 30 anys: >5,3%",
+    "Previsions que encerten l'esdeveniment clau: 16%"
+   ],
+   "conclusio": "Recomana no fiar-se de la xifra gran i mirar quatre coses: la lletra petita (el supòsit amagat, com que l'estret d'Ormuz reobri al març), qui es desmarca del ramat (com JP Morgan baixant la seva previsió), les correccions successives sempre cap al mateix costat, i el calendari polític (eleccions a França, Mèxic i Argentina el 2027).",
+   "temes": [
+    "previsions econòmiques",
+    "inflació",
+    "tipus d'interès",
+    "deute públic",
+    "borsa",
+    "intel·ligència artificial"
+   ],
+   "lot": "2027-01-02"
+  },
+  {
+   "id": "TPM4tqWRX7M",
+   "titol": "¿Qué ocurrirá con la IA en 2027? El inquietante pronóstico de quien anticipó ChatGPT",
+   "data": "2027-01-01T18:30:28+00:00",
+   "canal": "rallo",
+   "durada": 1141,
+   "idioma": "es",
+   "resum": "Juan Ramón Rallo repassa el projecte AI 2027, escrit per Daniel Cocotailo i quatre coautors, que ja va anticipar correctament trets de la IA actual abans que existís ChatGPT. Comprova quins dels seus pronòstics per al 2026 s'han complert i quins no, i després explica el calendari mes a mes que el projecte preveu per al 2027, que podria ser decisiu per al futur de la humanitat.",
+   "punts": [
+    {
+     "text": "El mecanisme central d'AI 2027 és l'\"explosió d'intel·ligència\": els laboratoris no automatitzen primer advocats o comptables, sinó els seus propis investigadors, i això accelera el progrés de manera recursiva.",
+     "t": 249
+    },
+    {
+     "text": "Van encertar en economia: preveien 35.000 milions de dòlars de facturació per al laboratori líder el 2026, però Anthropic ha facturat a un ritme anualitzat d'uns 81.000 milions i OpenAI uns 50.000 milions; també van encertar el volum d'inversió mundial i el retard de sis mesos de la Xina respecte als laboratoris nord-americans.",
+     "t": 281
+    },
+    {
+     "text": "Van encertar fins i tot abans d'hora en ciberseguretat: preveien IA capaces de fer atacs informàtics greus cap a principis de 2027, però el famós atac contra Hugging Face ja es va produir el juliol de 2026, mig any abans del previst.",
+     "t": 373
+    },
+    {
+     "text": "On s'han equivocat és en les reaccions socials i polítiques: no hi ha hagut cap manifestació de 10.000 persones contra la IA a Washington, Pequín no ha fusionat els seus laboratoris en un de sol, i l'avantatge entre els laboratoris capdavanters nord-americans és de només 0 a 2 mesos, no els 3 a 9 mesos que esperaven.",
+     "t": 501
+    },
+    {
+     "text": "Per al gener de 2027 preveuen l'Agent-2, un model d'ús intern (no comercial) capaç de triplicar la velocitat dels investigadors d'IA; per al març, l'Agent-3, amb 200.000 còpies treballant alhora, i per al juny un model que multiplicaria per deu la capacitat investigadora humana.",
+     "t": 655
+    },
+    {
+     "text": "Al juliol preveuen que un laboratori anunciï haver assolit la intel·ligència artificial general, amb reacció social molt adversa (el 60% dels nord-americans tindria una mala opinió de l'empresa), i al setembre l'Agent-4, 50 vegades més ràpid que un humà i amb 300.000 còpies simultànies, moment en què l'equip de seguretat sospitaria que els enganya per dissenyar un successor no alineat.",
+     "t": 903
+    },
+    {
+     "text": "L'octubre de 2027 seria el moment clau de decisió: seguir amb l'Agent-4 (risc que les màquines acabin prenent el control i la humanitat desaparegui cap al 2030) o frenar per revisar el desalineament (la humanitat sobreviu, però el poder queda concentrat en molt poques mans).",
+     "t": 934
+    }
+   ],
+   "dades": [
+    "Facturació 2026 prevista: 35.000M$ vs real Anthropic 81.000M$ / OpenAI 50.000M$",
+    "Inversió en infraestructura IA prevista: >1 bilió $ (complert)",
+    "Avantatge entre laboratoris: 0-2 mesos real vs 3-9 mesos previstos",
+    "60% dels nord-americans tindria mala opinió del laboratori que anunciï la IAG"
+   ],
+   "conclusio": "Rallo conclou que Cocotailo encerta bastant en el ritme tecnològic i econòmic de la IA, però falla més en com reaccionaran la societat, els mercats i els estats; per això recomana prendre's seriosament l'escenari de risc per al 2027 sense considerar-lo ni un destí inevitable ni pura ciència-ficció.",
+   "temes": [
+    "intel·ligència artificial",
+    "AI 2027",
+    "previsions tecnològiques",
+    "Anthropic",
+    "OpenAI",
+    "geopolítica"
+   ],
+   "lot": "2027-01-02"
+  },
+  {
    "id": "XJyU2qChfaw",
    "titol": "Bitcoin. Dos años seguidos en rojo. Estamos en una situación nueva, requiere decisiones distintas.",
    "data": "2027-01-01T09:33:24+00:00",
@@ -17801,9 +17966,18 @@
     "Objectiu a curt termini: si es resol el consens tècnic sobre la criptografia de bitcoin, el preu podria apropar-se als 66.000 $ aquest any, encara lluny dels 126.000 $ del cicle anterior.",
     "Estratègia: l'autor recomana deixar de limitar-se a holdejar i prendre beneficis parcials per recomprar després, assumint objectius més modestos els pròxims anys."
    ]
+  },
+  "2027-01-02": {
+   "titular": "Rallo i Marc Vidal analitzen les prediccions per al 2027 mentre Bitcoin es recupera d'una caiguda de cap d'any",
+   "punts": [
+    "Prediccions: Marc Vidal analitza el \"cartó\" de 8.000 prediccions de bancs i organismes per al 2027 i recorda que el de 2026 va fallar en gairebé tot el que depenia d'esdeveniments (guerra Iran-Israel-EUA, inflació, petroli); recomana no fiar-se de la xifra gran i mirar la lletra petita, qui es desmarca del consens i el calendari polític.",
+    "Intel·ligència artificial: Juan Ramón Rallo repassa el projecte AI 2027 de Daniel Cocotailo, que ja ha encertat el ritme d'inversió i facturació de laboratoris com Anthropic i OpenAI, i detalla el calendari que preveu per enguany: models cada vegada més capaços d'investigar per si sols, amb un punt de decisió crític a l'octubre sobre si frenar-los o no.",
+    "Bitcoin: el canal Bitcoin al día atribueix la forta caiguda de cap d'any a soroll de curt termini (repunt del conflicte Iran-Israel-EUA, liquidacions apalancades, retenció fiscal del 24% als EUA i caducitat de la llei Clarity), però alerta que el fons del problema és més profund: l'adopció per part d'empreses ha fracassat i ha fet retrocedir bitcoin un pas sencer.",
+    "Deute i tipus d'interès: tant Marc Vidal com Bitcoin al día assenyalen la pujada dels tipus d'interès i el cost creixent del deute (EUA per sobre del 5,3% a 30 anys) com el risc de fons que pot condicionar tant l'economia general com els mercats de criptomonedes durant el 2027."
+   ]
   }
  },
- "actualitzat": "2027-01-01T11:45:53.297Z",
+ "actualitzat": "2027-01-02T11:47:54.809Z",
  "setmanes": {
   "2026-09-24": {
    "des_de": "2026-09-18",
